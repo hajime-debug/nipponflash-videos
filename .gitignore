@@ -1,0 +1,4 @@
+studio/build_*/
+studio/chk/
+studio/node_modules/
+studio/out/
