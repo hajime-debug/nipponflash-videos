@@ -1,0 +1,1011 @@
+{
+ "name": "konbini",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "set": "konbini",
+   "text": "Dans cette supérette au Japon, tout le monde sait exactement quoi acheter… sauf moi !",
+   "overlay": "SUPÉRETTE JAPONAISE",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -3,
+      3.5
+     ],
+     "ry": 0,
+     "act": "think",
+     "face": "surprised"
+    },
+    {
+     "id": "sal0",
+     "style": "salary2",
+     "pos": [
+      -4.6,
+      -1.1758629124430025
+     ],
+     "to": [
+      -4.6,
+      4.8241370875569975
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": "onigiri"
+    },
+    {
+     "id": "sal1",
+     "style": "crowd3",
+     "pos": [
+      -1.6,
+      -4.633660850379705
+     ],
+     "to": [
+      -1.6,
+      2.366339149620295
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.5,
+     "prop": "bag"
+    },
+    {
+     "id": "sal2",
+     "style": "salary2",
+     "pos": [
+      -5.4,
+      -1.6580044874822017
+     ],
+     "to": [
+      -5.4,
+      6.341995512517798
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.0,
+     "prop": "onigiri"
+    },
+    {
+     "id": "sal3",
+     "style": "crowd9",
+     "pos": [
+      -2.4,
+      -1.7641518214425327
+     ],
+     "to": [
+      -2.4,
+      5.235848178557467
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.5,
+     "prop": "bag"
+    }
+   ],
+   "cam": {
+    "type": "shot",
+    "name": "wide"
+   },
+   "sfx": [
+    [
+     "ding",
+     0.1
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "konbini",
+   "text": "Au Japon, il y a plus de 50 000 supérettes ouvertes vingt-quatre heures sur vingt-quatre !",
+   "say": "Au Japon, il y a plus de cinquante mille supérettes, ouvertes vingt-quatre heures sur vingt-quatre !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -3,
+      4
+     ],
+     "ry": -20,
+     "act": "idle",
+     "face": "surprised"
+    },
+    {
+     "id": "sal0",
+     "style": "salary2",
+     "pos": [
+      -4.6,
+      -2.5083932204411923
+     ],
+     "to": [
+      -4.6,
+      5.491606779558808
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": "onigiri"
+    },
+    {
+     "id": "sal1",
+     "style": "crowd3",
+     "pos": [
+      -1.6,
+      -3.565857952976419
+     ],
+     "to": [
+      -1.6,
+      4.434142047023581
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.5,
+     "prop": "bag"
+    },
+    {
+     "id": "sal2",
+     "style": "salary2",
+     "pos": [
+      -5.4,
+      -1.2301988648917987
+     ],
+     "to": [
+      -5.4,
+      6.769801135108201
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.0,
+     "prop": "onigiri"
+    },
+    {
+     "id": "sal3",
+     "style": "crowd9",
+     "pos": [
+      -2.4,
+      -2.3918732129834597
+     ],
+     "to": [
+      -2.4,
+      5.60812678701654
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.5,
+     "prop": "bag"
+    },
+    {
+     "id": "sal4",
+     "style": "salary2",
+     "pos": [
+      6.2,
+      -4.883979086865541
+     ],
+     "to": [
+      6.2,
+      2.1160209131344594
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.0,
+     "prop": "onigiri"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -11,
+     8.5,
+     15
+    ],
+    "to": [
+     -7,
+     8.5,
+     13
+    ],
+    "look": [
+     2,
+     4.2,
+     -4
+    ]
+   },
+   "sfx": [
+    [
+     "bell_shrine",
+     0.1
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "konbini",
+   "text": "Quand on entre, tout le personnel crie : « Irasshaimase ! », c'est-à-dire : bienvenue !",
+   "say": "Quand on entre, tout le personnel crie : « Iraçaïmassé ! », c'est-à-dire : bienvenue !",
+   "overlay": "IRASSHAIMASE !",
+   "actors": [
+    {
+     "id": "clerk",
+     "style": "clerk",
+     "pos": [
+      12.2,
+      8
+     ],
+     "ry": -90,
+     "act": "wave",
+     "face": "laugh"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      6.6,
+      8.5
+     ],
+     "ry": 90,
+     "act": "wave",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -1,
+     8,
+     17
+    ],
+    "to": [
+     2,
+     7.6,
+     16
+    ],
+    "look": [
+     9.5,
+     4,
+     8
+    ]
+   },
+   "sfx": [
+    [
+     "ding",
+     0.05
+    ],
+    [
+     "cheer",
+     0.3
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "konbini",
+   "text": "Ici, on trouve de tout : des repas chauds, des sandwichs aux œufs, des desserts… et même des parapluies !",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -3.2,
+      4.5
+     ],
+     "to": [
+      -3.2,
+      -4
+     ],
+     "move": [
+      0,
+      0.9
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "stars",
+     "prop": "bag"
+    },
+    {
+     "id": "sal0",
+     "style": "salary2",
+     "pos": [
+      -4.6,
+      -4.093176562475804
+     ],
+     "to": [
+      -4.6,
+      2.9068234375241957
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": "onigiri"
+    },
+    {
+     "id": "sal1",
+     "style": "crowd3",
+     "pos": [
+      -1.6,
+      -4.494676405396562
+     ],
+     "to": [
+      -1.6,
+      3.5053235946034382
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.5,
+     "prop": "bag"
+    },
+    {
+     "id": "sal2",
+     "style": "salary2",
+     "pos": [
+      -5.4,
+      -4.824886170471154
+     ],
+     "to": [
+      -5.4,
+      1.1751138295288461
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.0,
+     "prop": "onigiri"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -0.5,
+     7.5,
+     14
+    ],
+    "to": [
+     -4.5,
+     7,
+     13
+    ],
+    "look": [
+     -4,
+     3.8,
+     -2
+    ]
+   },
+   "sfx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "konbini",
+   "text": "Je choisis un onigiri : une boule de riz triangulaire. Mais comment on l'ouvre ?",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -3,
+      3
+     ],
+     "ry": 0,
+     "act": "think",
+     "face": "surprised",
+     "prop": "onigiri"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     14,
+     -8
+    ],
+    "dist": [
+     10.8,
+     9.0
+    ],
+    "height": [
+     4.4,
+     4.6
+    ],
+    "lookY": 4.6
+   },
+   "fov": 60
+  },
+  {
+   "set": "konbini",
+   "text": "Essai numéro un : je tire sur l'emballage… et j'écrase tout le riz !",
+   "overlay": "ESSAI 1 : RATÉ",
+   "overlay_at": 0.62,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -3,
+      3
+     ],
+     "ry": 0,
+     "act": "pose",
+     "act2": "shock",
+     "act2At": 0.55,
+     "face": "determined",
+     "face2": "shock",
+     "faceAt": 0.55,
+     "prop": "onigiri"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -12,
+     6
+    ],
+    "dist": [
+     10.8,
+     9.6
+    ],
+    "height": [
+     4.5,
+     4.6
+    ],
+    "lookY": 4.4
+   },
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    [
+     "tick",
+     0.2
+    ],
+    [
+     "crash",
+     0.5
+    ],
+    [
+     "fail",
+     0.64
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "konbini",
+   "lines": [
+    {
+     "text": "Attention ! Il faut suivre les numéros : un, deux, trois !",
+     "voice": "mid",
+     "who": "L'employé"
+    }
+   ],
+   "overlay": "1 – 2 – 3",
+   "overlay_green": true,
+   "overlay_at": 0.45,
+   "actors": [
+    {
+     "id": "clerk",
+     "style": "clerk",
+     "pos": [
+      -0.4,
+      4.6
+     ],
+     "ry": -85,
+     "act": "point",
+     "face": "happy"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -3.6,
+      4.4
+     ],
+     "ry": 90,
+     "act": "shock",
+     "face": "surprised",
+     "prop": "onigiri"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "clerk",
+    "angle": [
+     -8,
+     8
+    ],
+    "dist": [
+     12.0,
+     10.2
+    ],
+    "height": [
+     4.6,
+     4.6
+    ],
+    "lookY": 4.4,
+    "lookX": -1.2
+   },
+   "sfx": [
+    [
+     "ding",
+     0.45
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "konbini",
+   "text": "Cet emballage astucieux sépare l'algue du riz, pour qu'elle reste croustillante jusqu'à la première bouchée !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -3,
+      3
+     ],
+     "ry": 0,
+     "act": "eat",
+     "face": "love",
+     "prop": "onigiri"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     10,
+     0
+    ],
+    "dist": [
+     10.2,
+     8.6
+    ],
+    "height": [
+     4.5,
+     4.7
+    ],
+    "lookY": 4.5
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "target": "yuki"
+    },
+    {
+     "type": "sparkle",
+     "target": "yuki",
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.7
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "konbini",
+   "text": "Essai numéro deux : je réchauffe mon repas. Je tape deux minutes au lieu de vingt secondes… et ça explose !",
+   "overlay": "ESSAI 2 : RATÉ",
+   "overlay_at": 0.64,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      7,
+      6.6
+     ],
+     "ry": 90,
+     "act": "idle",
+     "act2": "cough",
+     "act2At": 0.58,
+     "face": "determined",
+     "face2": "cry",
+     "faceAt": 0.58,
+     "prop": "bag"
+    },
+    {
+     "id": "clerk",
+     "style": "clerk",
+     "pos": [
+      12.4,
+      8.5
+     ],
+     "ry": -90,
+     "act": "idle",
+     "act2": "shock",
+     "act2At": 0.58,
+     "face": "happy",
+     "face2": "shock",
+     "faceAt": 0.58
+    }
+   ],
+   "fx": [
+    {
+     "type": "smoke",
+     "at": [
+      9.5,
+      4.8,
+      6.8
+     ],
+     "time": 0.58,
+     "n": 26,
+     "size": 4
+    },
+    "shake"
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     2.5,
+     7,
+     12.5
+    ],
+    "to": [
+     3.5,
+     6.8,
+     11.5
+    ],
+    "look": [
+     9,
+     4.2,
+     6.8
+    ]
+   },
+   "sfx": [
+    [
+     "tick",
+     0.2
+    ],
+    [
+     "tick",
+     0.4
+    ],
+    [
+     "crash",
+     0.58
+    ],
+    [
+     "fail",
+     0.68
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "konbini",
+   "lines": [
+    {
+     "text": "Ça arrive ! Tiens, un nouveau repas : il est offert !",
+     "voice": "mid",
+     "who": "L'employé"
+    }
+   ],
+   "actors": [
+    {
+     "id": "clerk",
+     "style": "clerk",
+     "pos": [
+      8.2,
+      8.6
+     ],
+     "ry": -60,
+     "act": "cheer",
+     "face": "laugh",
+     "prop": "bag"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      5.4,
+      9.2
+     ],
+     "ry": 80,
+     "act": "shock",
+     "act2": "jump",
+     "act2At": 0.55,
+     "face": "shock",
+     "face2": "stars",
+     "faceAt": 0.55
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "clerk",
+    "angle": [
+     -25,
+     -10
+    ],
+    "dist": [
+     12.0,
+     10.2
+    ],
+    "height": [
+     4.6,
+     4.6
+    ],
+    "lookY": 4.4,
+    "lookX": -1.5
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki",
+     "at": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.1
+    ],
+    [
+     "cheer",
+     0.55
+    ]
+   ],
+   "min": 2.6,
+   "fov": 60
+  },
+  {
+   "set": "konbini",
+   "text": "Dans ces supérettes, on peut aussi payer ses factures, retirer de l'argent… et même envoyer un colis !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "sal0",
+     "style": "salary2",
+     "pos": [
+      -4.6,
+      -3.1017172852458077
+     ],
+     "to": [
+      -4.6,
+      4.898282714754192
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": "onigiri"
+    },
+    {
+     "id": "sal1",
+     "style": "crowd3",
+     "pos": [
+      -1.6,
+      -2.883476893114732
+     ],
+     "to": [
+      -1.6,
+      4.116523106885268
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.5,
+     "prop": "bag"
+    },
+    {
+     "id": "sal2",
+     "style": "salary2",
+     "pos": [
+      -5.4,
+      -4.4295985882985285
+     ],
+     "to": [
+      -5.4,
+      1.5704014117014715
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.0,
+     "prop": "onigiri"
+    },
+    {
+     "id": "sal3",
+     "style": "crowd9",
+     "pos": [
+      -2.4,
+      -1.0135110803021643
+     ],
+     "to": [
+      -2.4,
+      5.986488919697836
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.5,
+     "prop": "bag"
+    },
+    {
+     "id": "clerk",
+     "style": "clerk",
+     "pos": [
+      12.2,
+      9
+     ],
+     "ry": -90,
+     "act": "serve",
+     "face": "happy"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      6.8,
+      9
+     ],
+     "ry": 90,
+     "act": "idle",
+     "face": "surprised",
+     "prop": "bag"
+    }
+   ],
+   "cam": {
+    "type": "shot",
+    "name": "wide"
+   },
+   "sfx": [
+    [
+     "bell_shrine",
+     0.2
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "konbini",
+   "text": "Au Japon, même la supérette est un petit paradis ! Abonne-toi pour la suite de mon voyage !",
+   "overlay": "ABONNE-TOI !",
+   "overlay_at": 0.55,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -3,
+      -3
+     ],
+     "to": [
+      -3,
+      9
+     ],
+     "move": [
+      0,
+      0.7
+     ],
+     "ry": 0,
+     "act": "walk",
+     "act2": "wave",
+     "act2At": 0.72,
+     "face": "laugh",
+     "prop": "bag"
+    },
+    {
+     "id": "sal0",
+     "style": "salary2",
+     "pos": [
+      -4.6,
+      -1.1390314337915082
+     ],
+     "to": [
+      -4.6,
+      4.860968566208491
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": "onigiri"
+    },
+    {
+     "id": "sal1",
+     "style": "crowd3",
+     "pos": [
+      -1.6,
+      -2.9147324044706937
+     ],
+     "to": [
+      -1.6,
+      3.0852675955293063
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.5,
+     "prop": "bag"
+    },
+    {
+     "id": "sal2",
+     "style": "salary2",
+     "pos": [
+      -5.4,
+      -4.367949100941008
+     ],
+     "to": [
+      -5.4,
+      1.6320508990589921
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.0,
+     "prop": "onigiri"
+    },
+    {
+     "id": "sal3",
+     "style": "crowd9",
+     "pos": [
+      -2.4,
+      -4.932477383168095
+     ],
+     "to": [
+      -2.4,
+      3.067522616831905
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.5,
+     "prop": "bag"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -10,
+     8
+    ],
+    "dist": [
+     14.4,
+     11.4
+    ],
+    "height": [
+     5,
+     4.8
+    ],
+    "lookY": 4.5
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.6
+    ]
+   ],
+   "fov": 60
+  }
+ ]
+}

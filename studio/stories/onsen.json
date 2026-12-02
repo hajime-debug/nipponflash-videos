@@ -1,0 +1,936 @@
+{
+ "name": "onsen",
+ "music": "island",
+ "scenes": [
+  {
+   "set": "onsen",
+   "time": "night",
+   "text": "Dans ces bains chauds au Japon, tout le monde pose une serviette sur la tête… sauf moi !",
+   "overlay": "ONSEN",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_yukata",
+     "pos": [
+      -3,
+      6
+     ],
+     "ry": 150,
+     "act": "idle",
+     "face": "surprised"
+    },
+    {
+     "id": "b0",
+     "style": "bather_a",
+     "pos": [
+      -6,
+      -6.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 0.0,
+     "hat": "towel"
+    },
+    {
+     "id": "b1",
+     "style": "bather_b",
+     "pos": [
+      5.5,
+      -8.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 0.8,
+     "hat": "towel"
+    },
+    {
+     "id": "b2",
+     "style": "bather_c",
+     "pos": [
+      -2.5,
+      -10.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 1.6,
+     "hat": "towel"
+    },
+    {
+     "id": "b3",
+     "style": "bather_a",
+     "pos": [
+      7.5,
+      -4.2
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 2.4000000000000004,
+     "hat": "towel"
+    }
+   ],
+   "cam": {
+    "type": "shot",
+    "name": "wide"
+   },
+   "fx": [
+    "snow"
+   ],
+   "sfx": [
+    [
+     "wave",
+     0.05
+    ]
+   ],
+   "fov": 52
+  },
+  {
+   "set": "onsen",
+   "time": "night",
+   "text": "Un onsen, c'est un bain d'eau chaude naturelle, chauffée par les volcans. Le Japon en compte des milliers !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "b0",
+     "style": "bather_a",
+     "pos": [
+      -6,
+      -6.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 0.0,
+     "hat": "towel"
+    },
+    {
+     "id": "b1",
+     "style": "bather_b",
+     "pos": [
+      5.5,
+      -8.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 0.8,
+     "hat": "towel"
+    },
+    {
+     "id": "b2",
+     "style": "bather_c",
+     "pos": [
+      -2.5,
+      -10.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 1.6,
+     "hat": "towel"
+    },
+    {
+     "id": "b3",
+     "style": "bather_a",
+     "pos": [
+      7.5,
+      -4.2
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 2.4000000000000004,
+     "hat": "towel"
+    },
+    {
+     "id": "b4",
+     "style": "bather_b",
+     "pos": [
+      -7.8,
+      -9.8
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 3.2,
+     "hat": "towel"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -6,
+     12,
+     20
+    ],
+    "to": [
+     5,
+     9.5,
+     18
+    ],
+    "look": [
+     0,
+     3,
+     -9
+    ]
+   },
+   "fx": [
+    "snow"
+   ],
+   "sfx": [
+    [
+     "bell_shrine",
+     0.15
+    ]
+   ],
+   "fov": 52
+  },
+  {
+   "set": "onsen",
+   "time": "night",
+   "text": "Essai numéro un : je cours et je saute directement dans le bain… tout le monde me regarde !",
+   "overlay": "ESSAI 1 : RATÉ",
+   "overlay_at": 0.62,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_yukata",
+     "pos": [
+      0,
+      12
+     ],
+     "to": [
+      0,
+      3.5
+     ],
+     "move": [
+      0,
+      0.5
+     ],
+     "ry": 180,
+     "act": "run",
+     "act2": "shock",
+     "act2At": 0.52,
+     "face": "laugh",
+     "face2": "shock",
+     "faceAt": 0.52
+    },
+    {
+     "id": "b0",
+     "style": "bather_a",
+     "pos": [
+      -6,
+      -6.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.0,
+     "hat": "towel",
+     "face2": "shock",
+     "faceAt": 0.52
+    },
+    {
+     "id": "b1",
+     "style": "bather_b",
+     "pos": [
+      5.5,
+      -8.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.8,
+     "hat": "towel",
+     "face2": "shock",
+     "faceAt": 0.52
+    },
+    {
+     "id": "b2",
+     "style": "bather_c",
+     "pos": [
+      -2.5,
+      -10.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 1.6,
+     "hat": "towel",
+     "face2": "shock",
+     "faceAt": 0.52
+    },
+    {
+     "id": "b3",
+     "style": "bather_a",
+     "pos": [
+      7.5,
+      -4.2
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 2.4000000000000004,
+     "hat": "towel",
+     "face2": "shock",
+     "faceAt": 0.52
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     8,
+     9.5,
+     20
+    ],
+    "to": [
+     6,
+     8.5,
+     17
+    ],
+    "look": [
+     -1,
+     3.8,
+     -2
+    ]
+   },
+   "fx": [
+    "snow"
+   ],
+   "sfx": [
+    [
+     "swish",
+     0.2
+    ],
+    [
+     "gasp",
+     0.55
+    ],
+    [
+     "fail",
+     0.66
+    ]
+   ],
+   "fov": 52
+  },
+  {
+   "set": "onsen",
+   "time": "night",
+   "lines": [
+    {
+     "text": "Stop ! Avant d'entrer dans l'eau, il faut d'abord se laver !",
+     "voice": "high",
+     "who": "La gérante"
+    }
+   ],
+   "actors": [
+    {
+     "id": "okami",
+     "style": "okami",
+     "pos": [
+      2.5,
+      6
+     ],
+     "ry": -70,
+     "act": "point",
+     "face": "determined"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_yukata",
+     "pos": [
+      -1.5,
+      6.4
+     ],
+     "ry": 90,
+     "act": "shock",
+     "face": "shock"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "okami",
+    "angle": [
+     -20,
+     -8
+    ],
+    "dist": [
+     11,
+     9.5
+    ],
+    "height": [
+     4.8,
+     4.8
+    ],
+    "lookY": 4.4,
+    "lookX": -1.4
+   },
+   "fx": [
+    "snow"
+   ],
+   "sfx": [
+    [
+     "gasp",
+     0.1
+    ]
+   ],
+   "fov": 52
+  },
+  {
+   "set": "onsen",
+   "time": "night",
+   "text": "Règle numéro un : se laver entièrement avant d'entrer. Le bain sert à se détendre, pas à se nettoyer !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_yukata",
+     "pos": [
+      4.2,
+      9
+     ],
+     "ry": 0,
+     "act": "sitfloor",
+     "face": "happy",
+     "prop": "bucket"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -12,
+     8
+    ],
+    "dist": [
+     8.5,
+     7
+    ],
+    "height": [
+     3.6,
+     4.0
+    ],
+    "lookY": 3.2
+   },
+   "fx": [
+    "snow",
+    {
+     "type": "sparkle",
+     "target": "yuki",
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "splash",
+     0.2
+    ],
+    [
+     "ding",
+     0.7
+    ]
+   ],
+   "fov": 52
+  },
+  {
+   "set": "onsen",
+   "time": "night",
+   "text": "Essai numéro deux : je mets ma serviette dans l'eau, pour qu'elle reste bien au chaud.",
+   "overlay": "ESSAI 2 : RATÉ",
+   "overlay_at": 0.62,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_bath",
+     "y": -1.0,
+     "pos": [
+      0,
+      -5.5
+     ],
+     "ry": 0,
+     "act": "idle",
+     "act2": "shock",
+     "act2At": 0.5,
+     "face": "happy",
+     "face2": "shock",
+     "faceAt": 0.5,
+     "prop": "towel"
+    },
+    {
+     "id": "b0",
+     "style": "bather_a",
+     "pos": [
+      -6,
+      -6.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.0,
+     "hat": "towel",
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "b1",
+     "style": "bather_b",
+     "pos": [
+      5.5,
+      -8.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.8,
+     "hat": "towel",
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "b2",
+     "style": "bather_c",
+     "pos": [
+      -2.5,
+      -10.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 1.6,
+     "hat": "towel",
+     "face2": "shock",
+     "faceAt": 0.5
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     4,
+     7,
+     8
+    ],
+    "to": [
+     3,
+     6.6,
+     6.5
+    ],
+    "look": [
+     -0.5,
+     3.4,
+     -7
+    ]
+   },
+   "fx": [
+    "snow"
+   ],
+   "sfx": [
+    [
+     "splash",
+     0.3
+    ],
+    [
+     "gasp",
+     0.5
+    ],
+    [
+     "fail",
+     0.66
+    ]
+   ],
+   "fov": 52
+  },
+  {
+   "set": "onsen",
+   "time": "night",
+   "lines": [
+    {
+     "text": "Non, non, non ! La serviette ne touche jamais l'eau !",
+     "voice": "high",
+     "who": "La gérante"
+    }
+   ],
+   "actors": [
+    {
+     "id": "okami",
+     "style": "okami",
+     "pos": [
+      1.5,
+      2.6
+     ],
+     "ry": 0,
+     "act": "point",
+     "face": "determined"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_bath",
+     "y": -1.0,
+     "pos": [
+      -0.5,
+      -5.5
+     ],
+     "ry": 0,
+     "act": "idle",
+     "face": "sad",
+     "prop": "towel"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     6,
+     7.5,
+     12
+    ],
+    "to": [
+     5,
+     7.2,
+     10.5
+    ],
+    "look": [
+     0.5,
+     3.6,
+     -2
+    ]
+   },
+   "fx": [
+    "snow"
+   ],
+   "sfx": [
+    [
+     "scratch",
+     0.1
+    ]
+   ],
+   "fov": 52
+  },
+  {
+   "set": "onsen",
+   "time": "night",
+   "text": "Alors on la plie, et on la pose sur la tête ! Comme ça, elle reste bien au sec.",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_bath",
+     "y": -1.0,
+     "pos": [
+      0,
+      -5.5
+     ],
+     "ry": 0,
+     "act": "cheer",
+     "face": "happy",
+     "hat": "towel"
+    },
+    {
+     "id": "b0",
+     "style": "bather_a",
+     "pos": [
+      -6,
+      -6.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.0,
+     "hat": "towel"
+    },
+    {
+     "id": "b1",
+     "style": "bather_b",
+     "pos": [
+      5.5,
+      -8.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.8,
+     "hat": "towel"
+    },
+    {
+     "id": "b2",
+     "style": "bather_c",
+     "pos": [
+      -2.5,
+      -10.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 1.6,
+     "hat": "towel"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     8,
+     -6
+    ],
+    "dist": [
+     10,
+     8
+    ],
+    "height": [
+     4.5,
+     4.4
+    ],
+    "lookY": 3.8
+   },
+   "fx": [
+    "snow",
+    {
+     "type": "sparkle",
+     "target": "yuki"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.2
+    ],
+    [
+     "cheer",
+     0.45
+    ]
+   ],
+   "fov": 52
+  },
+  {
+   "set": "onsen",
+   "time": "night",
+   "text": "Ahhh… l'eau chaude, la neige qui tombe, la lune… c'est le paradis !",
+   "min": 3.6,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_bath",
+     "y": -1.0,
+     "pos": [
+      0,
+      -6
+     ],
+     "ry": 0,
+     "act": "idle",
+     "face": "love",
+     "hat": "towel"
+    },
+    {
+     "id": "b0",
+     "style": "bather_a",
+     "pos": [
+      -6,
+      -6.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 0.0,
+     "hat": "towel"
+    },
+    {
+     "id": "b1",
+     "style": "bather_b",
+     "pos": [
+      5.5,
+      -8.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 0.8,
+     "hat": "towel"
+    },
+    {
+     "id": "b2",
+     "style": "bather_c",
+     "pos": [
+      -2.5,
+      -10.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep",
+     "phase": 1.6,
+     "hat": "towel"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -25,
+     25
+    ],
+    "dist": [
+     12,
+     9
+    ],
+    "height": [
+     3.8,
+     4.6
+    ],
+    "lookY": 3.6
+   },
+   "fx": [
+    "snow",
+    {
+     "type": "hearts",
+     "target": "yuki",
+     "at": 0.2
+    }
+   ],
+   "sfx": [
+    [
+     "wave",
+     0.1
+    ]
+   ],
+   "fov": 52
+  },
+  {
+   "set": "onsen",
+   "time": "night",
+   "text": "Dans ce bain, tout le monde a une serviette sur la tête… même moi ! Abonne-toi pour la suite de mon voyage !",
+   "overlay": "ABONNE-TOI !",
+   "overlay_at": 0.55,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_bath",
+     "y": -1.0,
+     "pos": [
+      0,
+      -6
+     ],
+     "ry": 0,
+     "act": "wave",
+     "face": "laugh",
+     "hat": "towel"
+    },
+    {
+     "id": "b0",
+     "style": "bather_a",
+     "pos": [
+      -6,
+      -6.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.0,
+     "hat": "towel"
+    },
+    {
+     "id": "b1",
+     "style": "bather_b",
+     "pos": [
+      5.5,
+      -8.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.8,
+     "hat": "towel"
+    },
+    {
+     "id": "b2",
+     "style": "bather_c",
+     "pos": [
+      -2.5,
+      -10.5
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 1.6,
+     "hat": "towel"
+    },
+    {
+     "id": "b3",
+     "style": "bather_a",
+     "pos": [
+      7.5,
+      -4.2
+     ],
+     "y": -1.0,
+     "ry": 0,
+     "act": "idle",
+     "face": "happy",
+     "phase": 2.4000000000000004,
+     "hat": "towel"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     8,
+     -10
+    ],
+    "dist": [
+     13,
+     11
+    ],
+    "height": [
+     4.6,
+     4.8
+    ],
+    "lookY": 3.6
+   },
+   "fx": [
+    "snow",
+    {
+     "type": "confetti",
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "cheer",
+     0.55
+    ],
+    [
+     "sparkle",
+     0.6
+    ]
+   ],
+   "fov": 52
+  }
+ ]
+}

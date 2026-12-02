@@ -1,0 +1,1539 @@
+{
+ "name": "ninja",
+ "music": "ninja",
+ "scenes": [
+  {
+   "set": "ninja_village",
+   "text": "Dans cette ville au Japon, tout le monde est habillé en ninja… sauf moi !",
+   "overlay": "VILLE NINJA",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      6
+     ],
+     "to": [
+      0,
+      12
+     ],
+     "act": "walk",
+     "face": "happy"
+    },
+    {
+     "id": "nj0",
+     "style": "ninja",
+     "pos": [
+      -3.1444244748973036,
+      -2.203873944672866
+     ],
+     "ry": -10.403586676153658,
+     "act": "walk",
+     "face": "happy",
+     "phase": 0.0,
+     "to": [
+      -3.1444244748973036,
+      2.796126055327134
+     ]
+    },
+    {
+     "id": "nj1",
+     "style": "ninja_red",
+     "pos": [
+      1.2470404631543337,
+      -0.7370345260550284
+     ],
+     "ry": -34.75769126081495,
+     "act": "walk",
+     "face": "happy",
+     "phase": 0.6,
+     "to": [
+      1.2470404631543337,
+      4.262965473944972
+     ]
+    },
+    {
+     "id": "nj2",
+     "style": "ninja",
+     "pos": [
+      -5.84198410134151,
+      3.0744434777362795
+     ],
+     "ry": -19.251678853759387,
+     "act": "walk",
+     "face": "happy",
+     "phase": 1.2,
+     "to": [
+      -5.84198410134151,
+      8.07444347773628
+     ]
+    },
+    {
+     "id": "nj3",
+     "style": "ninja_red",
+     "pos": [
+      -3.1880284674396435,
+      5.921607039188331
+     ],
+     "ry": -2.378919398204161,
+     "act": "walk",
+     "face": "happy",
+     "phase": 1.7999999999999998,
+     "to": [
+      -3.1880284674396435,
+      10.92160703918833
+     ]
+    },
+    {
+     "id": "nj4",
+     "style": "ninja",
+     "pos": [
+      4.037537415292665,
+      -3.4256422434119713
+     ],
+     "ry": 11.125451243532957,
+     "act": "walk",
+     "face": "happy",
+     "phase": 2.4,
+     "to": [
+      4.037537415292665,
+      1.5743577565880287
+     ]
+    },
+    {
+     "id": "nj5",
+     "style": "ninja_red",
+     "pos": [
+      -4.192602911717713,
+      -0.5725081508666072
+     ],
+     "ry": 29.443624571463744,
+     "act": "walk",
+     "face": "happy",
+     "phase": 3.0,
+     "to": [
+      -4.192602911717713,
+      4.427491849133393
+     ]
+    },
+    {
+     "id": "nj6",
+     "style": "ninja",
+     "pos": [
+      0.2781745245996161,
+      1.3425334116268246
+     ],
+     "ry": 13.712918029567405,
+     "act": "walk",
+     "face": "happy",
+     "phase": 3.5999999999999996,
+     "to": [
+      0.2781745245996161,
+      6.342533411626825
+     ]
+    },
+    {
+     "id": "nj7",
+     "style": "ninja_red",
+     "pos": [
+      -5.231622741276032,
+      1.648144433162713
+     ],
+     "ry": 7.287966634505409,
+     "act": "walk",
+     "face": "happy",
+     "phase": 4.2,
+     "to": [
+      -5.231622741276032,
+      6.648144433162713
+     ]
+    },
+    {
+     "id": "nj8",
+     "style": "ninja",
+     "pos": [
+      -2.384788085811452,
+      -11.4417884735445
+     ],
+     "ry": 29.242178958315648,
+     "act": "walk",
+     "face": "happy",
+     "phase": 4.8,
+     "to": [
+      -2.384788085811452,
+      -6.4417884735445
+     ]
+    },
+    {
+     "id": "nj9",
+     "style": "ninja_red",
+     "pos": [
+      -0.327010936014398,
+      0.9388306331844554
+     ],
+     "ry": 30.305024020438537,
+     "act": "walk",
+     "face": "happy",
+     "phase": 5.3999999999999995,
+     "to": [
+      -0.327010936014398,
+      5.938830633184455
+     ]
+    },
+    {
+     "id": "nj10",
+     "style": "ninja",
+     "pos": [
+      2.569553803334431,
+      4.57977601650974
+     ],
+     "ry": -8.402927679940486,
+     "act": "walk",
+     "face": "happy",
+     "phase": 6.0,
+     "to": [
+      2.569553803334431,
+      9.57977601650974
+     ]
+    },
+    {
+     "id": "nj11",
+     "style": "ninja_red",
+     "pos": [
+      3.6109052518227394,
+      -3.9968209910863095
+     ],
+     "ry": 34.84693773636168,
+     "act": "walk",
+     "face": "happy",
+     "phase": 6.6,
+     "to": [
+      3.6109052518227394,
+      1.0031790089136905
+     ]
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -15,
+     10
+    ],
+    "dist": [
+     15,
+     11
+    ],
+    "height": [
+     5.5,
+     5.2
+    ],
+    "lookY": 4.8
+   },
+   "fx": [
+    "petals"
+   ],
+   "sfx": [
+    [
+     "drum",
+     0.05
+    ]
+   ]
+  },
+  {
+   "set": "ninja_village",
+   "text": "Bienvenue à Iga, la ville des ninjas. Pendant le festival, tout le monde se déguise. Même le boulanger !",
+   "overlay": "IGA, JAPON",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "boul",
+     "style": "ninja",
+     "pos": [
+      2,
+      4
+     ],
+     "ry": -20,
+     "act": "wave",
+     "face": "laugh",
+     "prop": "bowl"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      6.5
+     ],
+     "ry": 140,
+     "act": "shock",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "boul",
+    "angle": [
+     28,
+     18
+    ],
+    "dist": [
+     13,
+     11.5
+    ],
+    "height": [
+     5,
+     5
+    ],
+    "lookY": 4.4,
+    "lookX": -1.6
+   },
+   "sfx": [
+    [
+     "bell_shrine",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "ninja_village",
+   "text": "Les ninjas sautent des toits… et disparaissent dans un nuage de fumée !",
+   "actors": [
+    {
+     "id": "nj0",
+     "style": "ninja",
+     "pos": [
+      3.5,
+      2.5
+     ],
+     "y": 9,
+     "yTo": 0,
+     "yMove": [
+      0.05,
+      0.3
+     ],
+     "ry": -30,
+     "act": "jump",
+     "act2": "pose",
+     "act2At": 0.3,
+     "face": "determined",
+     "hideAt": 0.72,
+     "prop": "star"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.8,
+      4.5
+     ],
+     "ry": 70,
+     "act": "shock",
+     "face": "shock"
+    }
+   ],
+   "fx": [
+    {
+     "type": "smoke",
+     "at": [
+      3.5,
+      0,
+      2.5
+     ],
+     "time": 0.68,
+     "n": 24,
+     "size": 4
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0.8,
+     7,
+     17
+    ],
+    "to": [
+     0.8,
+     6.4,
+     15.5
+    ],
+    "look": [
+     0.8,
+     4.2,
+     3
+    ]
+   },
+   "sfx": [
+    [
+     "swish",
+     0.1
+    ],
+    [
+     "punch",
+     0.3
+    ],
+    [
+     "poof",
+     0.68
+    ]
+   ]
+  },
+  {
+   "set": "ninja_village",
+   "lines": [
+    {
+     "text": "Moi aussi, je veux être une ninja !",
+     "voice": "excited"
+    }
+   ],
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      6
+     ],
+     "ry": 0,
+     "act": "cheer",
+     "face": "stars"
+    }
+   ],
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     10,
+     -5
+    ],
+    "dist": [
+     9,
+     7.5
+    ],
+    "height": [
+     4.4,
+     4.6
+    ],
+    "lookY": 4.8
+   },
+   "min": 2.0
+  },
+  {
+   "set": "dojo",
+   "text": "Alors je file au dojo. Le vieux maître me prête une tenue… et l'entraînement commence.",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_ninja",
+     "pos": [
+      0,
+      2
+     ],
+     "ry": 0,
+     "act": "pose",
+     "face": "determined"
+    },
+    {
+     "id": "sensei",
+     "style": "sensei",
+     "pos": [
+      3.2,
+      -3.5
+     ],
+     "ry": -30,
+     "act": "armscross",
+     "face": "neutral"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     25,
+     5
+    ],
+    "dist": [
+     11,
+     8.5
+    ],
+    "height": [
+     4.4,
+     4.8
+    ],
+    "lookY": 4.6
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki"
+    }
+   ],
+   "sfx": [
+    [
+     "drum",
+     0.1
+    ],
+    [
+     "swish",
+     0.5
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "dojo",
+   "lines": [
+    {
+     "text": "Une ninja doit être silencieuse, rapide et invisible. Montre-moi !",
+     "voice": "old",
+     "who": "Le maître"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sensei",
+     "style": "sensei",
+     "pos": [
+      0,
+      -5.6
+     ],
+     "ry": 0,
+     "act": "point",
+     "face": "neutral"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_ninja",
+     "pos": [
+      3.2,
+      -1
+     ],
+     "ry": -150,
+     "act": "bow",
+     "face": "determined"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "sensei",
+    "angle": [
+     -18,
+     -10
+    ],
+    "dist": [
+     9,
+     7.6
+    ],
+    "height": [
+     5,
+     5
+    ],
+    "lookY": 4.8
+   },
+   "fov": 58
+  },
+  {
+   "set": "dojo",
+   "text": "Essai numéro un : marcher sans faire de bruit. Je marche sur la queue du chat.",
+   "overlay": "ESSAI 1 : RATÉ",
+   "overlay_at": 0.62,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_ninja",
+     "pos": [
+      -3,
+      0
+     ],
+     "to": [
+      0.4,
+      0.4
+     ],
+     "move": [
+      0,
+      0.55
+     ],
+     "ry": 80,
+     "act": "tiptoe",
+     "act2": "shock",
+     "act2At": 0.58,
+     "face": "determined",
+     "face2": "shock",
+     "faceAt": 0.58
+    },
+    {
+     "id": "cat#3",
+     "pos": [
+      1.9,
+      1.5
+     ],
+     "ry": -90,
+     "act": "sleep",
+     "act2": "jump",
+     "act2At": 0.58,
+     "scale": 1.5
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     3.5,
+     5.2,
+     10.5
+    ],
+    "to": [
+     3.2,
+     5,
+     9.5
+    ],
+    "look": [
+     0.2,
+     2.6,
+     0.8
+    ]
+   },
+   "sfx": [
+    [
+     "tick",
+     0.15
+    ],
+    [
+     "tick",
+     0.35
+    ],
+    [
+     "meow",
+     0.58
+    ],
+    [
+     "fail",
+     0.66
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "dojo",
+   "text": "Essai numéro deux : disparaître dans la fumée. Je tousse pendant trois minutes.",
+   "overlay": "ESSAI 2 : RATÉ",
+   "overlay_at": 0.6,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_ninja",
+     "pos": [
+      0,
+      1
+     ],
+     "ry": 10,
+     "act": "pose",
+     "act2": "cough",
+     "act2At": 0.4,
+     "face": "determined",
+     "face2": "cry",
+     "faceAt": 0.4
+    }
+   ],
+   "fx": [
+    {
+     "type": "smoke",
+     "target": "yuki",
+     "time": 0.32,
+     "n": 26,
+     "size": 3.6,
+     "dur": 2.2
+    },
+    "shake"
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -10,
+     5
+    ],
+    "dist": [
+     10,
+     9
+    ],
+    "height": [
+     4.6,
+     4.6
+    ],
+    "lookY": 4.2
+   },
+   "sfx": [
+    [
+     "poof",
+     0.32
+    ],
+    [
+     "sneeze",
+     0.5
+    ],
+    [
+     "fail",
+     0.64
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "dojo",
+   "lines": [
+    {
+     "text": "Ha ha ! Tu sais, les vrais ninjas ne s'habillaient même pas en noir !",
+     "voice": "old",
+     "who": "Le maître"
+    }
+   ],
+   "overlay": "QUOI ?!",
+   "overlay_at": 0.7,
+   "actors": [
+    {
+     "id": "sensei",
+     "style": "sensei",
+     "pos": [
+      -1.6,
+      -1.5
+     ],
+     "ry": 40,
+     "act": "cheer",
+     "face": "laugh"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_ninja",
+     "pos": [
+      3,
+      -2.4
+     ],
+     "ry": -100,
+     "act": "none",
+     "act2": "shock",
+     "act2At": 0.68,
+     "face": "neutral",
+     "face2": "shock",
+     "faceAt": 0.68
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "sensei",
+    "angle": [
+     -12,
+     -4
+    ],
+    "dist": [
+     11,
+     10
+    ],
+    "height": [
+     4.8,
+     4.8
+    ],
+    "lookY": 4.4,
+    "lookX": 1.8
+   },
+   "sfx": [
+    [
+     "boing",
+     0.7
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "ninja_village",
+   "text": "C'est vrai : les vrais ninjas étaient surtout des espions, habillés comme tout le monde. Le costume noir vient… du théâtre !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "spy",
+     "style": "crowd4",
+     "pos": [
+      3,
+      -6
+     ],
+     "to": [
+      3,
+      2
+     ],
+     "act": "sneak",
+     "face": "determined",
+     "ry": 0
+    },
+    {
+     "id": "nj0",
+     "style": "ninja",
+     "pos": [
+      -0.4439117062197422,
+      -8.266880686049578
+     ],
+     "ry": -28.91684699884358,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.0
+    },
+    {
+     "id": "nj1",
+     "style": "ninja_red",
+     "pos": [
+      4.3987421998360965,
+      -11.935649459188767
+     ],
+     "ry": 0.22256640417666773,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.6
+    },
+    {
+     "id": "nj2",
+     "style": "ninja",
+     "pos": [
+      4.779575640383257,
+      -11.19185352816999
+     ],
+     "ry": 4.341637454262887,
+     "act": "idle",
+     "face": "happy",
+     "phase": 1.2
+    },
+    {
+     "id": "nj3",
+     "style": "ninja_red",
+     "pos": [
+      1.3998005122034218,
+      -11.591042345151884
+     ],
+     "ry": -9.678431648365144,
+     "act": "idle",
+     "face": "happy",
+     "phase": 1.7999999999999998
+    },
+    {
+     "id": "nj4",
+     "style": "ninja",
+     "pos": [
+      2.441764707524964,
+      -7.479790795499743
+     ],
+     "ry": 18.005229486576724,
+     "act": "idle",
+     "face": "happy",
+     "phase": 2.4
+    },
+    {
+     "id": "nj5",
+     "style": "ninja_red",
+     "pos": [
+      -4.11411406084049,
+      -9.619877975334672
+     ],
+     "ry": -31.12419776175883,
+     "act": "idle",
+     "face": "happy",
+     "phase": 3.0
+    }
+   ],
+   "cam": {
+    "type": "shot",
+    "name": "wide"
+   },
+   "sfx": [
+    [
+     "bell_shrine",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "ninja_village",
+   "text": "Donc pour être invisible… il faut ressembler à tout le monde. Et ici, tout le monde est en ninja !",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_ninja",
+     "pos": [
+      0,
+      4
+     ],
+     "ry": 0,
+     "act": "think",
+     "act2": "pose",
+     "act2At": 0.6,
+     "face": "surprised",
+     "face2": "proud",
+     "faceAt": 0.6
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -20,
+     10
+    ],
+    "dist": [
+     9.5,
+     8
+    ],
+    "height": [
+     4.4,
+     4.8
+    ],
+    "lookY": 4.8
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki",
+     "at": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "ninja_village",
+   "text": "Alors je me glisse au milieu de la foule… et le maître ne me trouve plus du tout !",
+   "overlay": "INVISIBLE !",
+   "overlay_green": true,
+   "overlay_at": 0.5,
+   "actors": [
+    {
+     "id": "nj0",
+     "style": "ninja",
+     "pos": [
+      1.4748203386764231,
+      2.901443871128752
+     ],
+     "ry": 23.615485245255734,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.0
+    },
+    {
+     "id": "nj1",
+     "style": "ninja_red",
+     "pos": [
+      5.309403405324604,
+      2.8787828968791693
+     ],
+     "ry": 33.78599973323335,
+     "act": "idle",
+     "face": "happy",
+     "phase": 0.6
+    },
+    {
+     "id": "nj2",
+     "style": "ninja",
+     "pos": [
+      -5.651937260596624,
+      -0.41252814746273536
+     ],
+     "ry": 35.468537359865095,
+     "act": "idle",
+     "face": "happy",
+     "phase": 1.2
+    },
+    {
+     "id": "nj3",
+     "style": "ninja_red",
+     "pos": [
+      1.7876946376430904,
+      4.810805901007473
+     ],
+     "ry": -30.943522827748453,
+     "act": "idle",
+     "face": "happy",
+     "phase": 1.7999999999999998
+    },
+    {
+     "id": "nj4",
+     "style": "ninja",
+     "pos": [
+      -0.3711714266140351,
+      -3.041126008562036
+     ],
+     "ry": 3.5008687388744306,
+     "act": "idle",
+     "face": "happy",
+     "phase": 2.4
+    },
+    {
+     "id": "nj5",
+     "style": "ninja_red",
+     "pos": [
+      0.8872942551372098,
+      -5.842629724933174
+     ],
+     "ry": -22.66161596289215,
+     "act": "idle",
+     "face": "happy",
+     "phase": 3.0
+    },
+    {
+     "id": "nj6",
+     "style": "ninja",
+     "pos": [
+      -2.646211607866676,
+      4.996144461702624
+     ],
+     "ry": 21.25803613033134,
+     "act": "idle",
+     "face": "happy",
+     "phase": 3.5999999999999996
+    },
+    {
+     "id": "nj7",
+     "style": "ninja_red",
+     "pos": [
+      -4.084749451703541,
+      3.5657638971744543
+     ],
+     "ry": -28.898606528087747,
+     "act": "idle",
+     "face": "happy",
+     "phase": 4.2
+    },
+    {
+     "id": "nj8",
+     "style": "ninja",
+     "pos": [
+      1.4094302455934002,
+      -4.479609209396763
+     ],
+     "ry": -39.85801102379723,
+     "act": "idle",
+     "face": "happy",
+     "phase": 4.8
+    },
+    {
+     "id": "nj9",
+     "style": "ninja_red",
+     "pos": [
+      4.456856936691384,
+      -3.4865234100585853
+     ],
+     "ry": -22.76150646202142,
+     "act": "idle",
+     "face": "happy",
+     "phase": 5.3999999999999995
+    },
+    {
+     "id": "nj10",
+     "style": "ninja",
+     "pos": [
+      5.789053305911104,
+      4.4688931852416225
+     ],
+     "ry": -16.85558658024588,
+     "act": "idle",
+     "face": "happy",
+     "phase": 6.0
+    },
+    {
+     "id": "nj11",
+     "style": "ninja_red",
+     "pos": [
+      5.537735867401002,
+      0.47068162644972755
+     ],
+     "ry": 14.226438180047381,
+     "act": "idle",
+     "face": "happy",
+     "phase": 6.6
+    },
+    {
+     "id": "nj12",
+     "style": "ninja",
+     "pos": [
+      -3.542645825594486,
+      5.291712013055989
+     ],
+     "ry": 15.25135528855266,
+     "act": "idle",
+     "face": "happy",
+     "phase": 7.199999999999999
+    },
+    {
+     "id": "nj13",
+     "style": "ninja_red",
+     "pos": [
+      5.598771747806346,
+      4.724900130917742
+     ],
+     "ry": -16.09688817169058,
+     "act": "idle",
+     "face": "happy",
+     "phase": 7.8
+    },
+    {
+     "id": "nj14",
+     "style": "ninja",
+     "pos": [
+      -1.6657207833313903,
+      -4.008527314443053
+     ],
+     "ry": -28.343847236745397,
+     "act": "idle",
+     "face": "happy",
+     "phase": 8.4
+    },
+    {
+     "id": "nj15",
+     "style": "ninja_red",
+     "pos": [
+      -5.2183234394918845,
+      -2.38369079076645
+     ],
+     "ry": 8.248799792612346,
+     "act": "idle",
+     "face": "happy",
+     "phase": 9.0
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_ninja",
+     "pos": [
+      1.2,
+      0.5
+     ],
+     "ry": 10,
+     "act": "idle",
+     "face": "proud"
+    },
+    {
+     "id": "sensei",
+     "style": "sensei",
+     "pos": [
+      5,
+      8.5
+     ],
+     "ry": 200,
+     "act": "think",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     4,
+     11,
+     19
+    ],
+    "to": [
+     3,
+     10.5,
+     17
+    ],
+    "look": [
+     0,
+     2.5,
+     0
+    ]
+   },
+   "sfx": [
+    [
+     "tick",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "ninja_village",
+   "lines": [
+    {
+     "text": "Incroyable ! Tu es une vraie ninja !",
+     "voice": "old",
+     "who": "Le maître"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sensei",
+     "style": "sensei",
+     "pos": [
+      -2,
+      5
+     ],
+     "ry": 40,
+     "act": "clap",
+     "face": "laugh"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_ninja",
+     "pos": [
+      1.5,
+      6
+     ],
+     "ry": -30,
+     "act": "pose",
+     "face": "laugh"
+    },
+    {
+     "id": "nj0",
+     "style": "ninja",
+     "pos": [
+      3.5200810051399554,
+      -0.24632170376191276
+     ],
+     "ry": -1.1972297655243764,
+     "act": "cheer",
+     "face": "happy",
+     "phase": 0.0
+    },
+    {
+     "id": "nj1",
+     "style": "ninja_red",
+     "pos": [
+      -2.860542204664105,
+      -5.996837995804503
+     ],
+     "ry": 13.025485030701411,
+     "act": "cheer",
+     "face": "happy",
+     "phase": 0.6
+    },
+    {
+     "id": "nj2",
+     "style": "ninja",
+     "pos": [
+      -0.35694891522665984,
+      -0.6818855543147482
+     ],
+     "ry": -10.147170234092677,
+     "act": "cheer",
+     "face": "happy",
+     "phase": 1.2
+    },
+    {
+     "id": "nj3",
+     "style": "ninja_red",
+     "pos": [
+      3.2416780312558817,
+      -4.091113400296205
+     ],
+     "ry": 24.153238653008287,
+     "act": "cheer",
+     "face": "happy",
+     "phase": 1.7999999999999998
+    },
+    {
+     "id": "nj4",
+     "style": "ninja",
+     "pos": [
+      2.7578979914641923,
+      -3.1019549118428764
+     ],
+     "ry": 3.0644175644221505,
+     "act": "cheer",
+     "face": "happy",
+     "phase": 2.4
+    },
+    {
+     "id": "nj5",
+     "style": "ninja_red",
+     "pos": [
+      2.184620895464141,
+      -4.649105869651388
+     ],
+     "ry": 4.28921323986274,
+     "act": "cheer",
+     "face": "happy",
+     "phase": 3.0
+    },
+    {
+     "id": "nj6",
+     "style": "ninja",
+     "pos": [
+      3.6614885981876792,
+      -4.141352618930486
+     ],
+     "ry": 24.26922476890506,
+     "act": "cheer",
+     "face": "happy",
+     "phase": 3.5999999999999996
+    },
+    {
+     "id": "nj7",
+     "style": "ninja_red",
+     "pos": [
+      2.2282785852052918,
+      -0.09002372642684531
+     ],
+     "ry": -13.153438573934856,
+     "act": "cheer",
+     "face": "happy",
+     "phase": 4.2
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -5,
+     10
+    ],
+    "dist": [
+     11,
+     9.5
+    ],
+    "height": [
+     5,
+     5
+    ],
+    "lookY": 4.4,
+    "lookX": -1.2
+   },
+   "fx": [
+    {
+     "type": "confetti"
+    }
+   ],
+   "sfx": [
+    [
+     "cheer",
+     0.05
+    ],
+    [
+     "drum",
+     0.1
+    ]
+   ],
+   "min": 2.6
+  },
+  {
+   "set": "ninja_village",
+   "text": "Dans cette ville, tout le monde est ninja… même moi ! Abonne-toi pour la suite de mon voyage au Japon !",
+   "overlay": "ABONNE-TOI !",
+   "overlay_at": 0.55,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_ninja",
+     "pos": [
+      0,
+      0
+     ],
+     "to": [
+      0,
+      9
+     ],
+     "move": [
+      0,
+      0.65
+     ],
+     "act": "run",
+     "act2": "wave",
+     "act2At": 0.68,
+     "face": "laugh"
+    },
+    {
+     "id": "nj0",
+     "style": "ninja",
+     "pos": [
+      -3.2795296874274142,
+      -2.452459569987406
+     ],
+     "ry": -29.893528107931235,
+     "act": "run",
+     "face": "happy",
+     "phase": 0.0,
+     "to": [
+      -3.2795296874274142,
+      5.547540430012594
+     ]
+    },
+    {
+     "id": "nj1",
+     "style": "ninja_red",
+     "pos": [
+      2.457803074459296,
+      -12.977776783390969
+     ],
+     "ry": -20.204721205673195,
+     "act": "run",
+     "face": "happy",
+     "phase": 0.6,
+     "to": [
+      2.457803074459296,
+      -4.9777767833909685
+     ]
+    },
+    {
+     "id": "nj2",
+     "style": "ninja",
+     "pos": [
+      5.989542469950948,
+      -11.487228417333046
+     ],
+     "ry": 11.349474805768558,
+     "act": "run",
+     "face": "happy",
+     "phase": 1.2,
+     "to": [
+      5.989542469950948,
+      -3.4872284173330463
+     ]
+    },
+    {
+     "id": "nj3",
+     "style": "ninja_red",
+     "pos": [
+      -0.49039484673124,
+      -8.562410826342287
+     ],
+     "ry": -0.40138448886578715,
+     "act": "run",
+     "face": "happy",
+     "phase": 1.7999999999999998,
+     "to": [
+      -0.49039484673124,
+      -0.5624108263422869
+     ]
+    },
+    {
+     "id": "nj4",
+     "style": "ninja",
+     "pos": [
+      -3.693229893087814,
+      -4.033744716404339
+     ],
+     "ry": -32.83475012475283,
+     "act": "run",
+     "face": "happy",
+     "phase": 2.4,
+     "to": [
+      -3.693229893087814,
+      3.966255283595661
+     ]
+    },
+    {
+     "id": "nj5",
+     "style": "ninja_red",
+     "pos": [
+      -3.1898044861235357,
+      -13.76010432530983
+     ],
+     "ry": -18.658603119744175,
+     "act": "run",
+     "face": "happy",
+     "phase": 3.0,
+     "to": [
+      -3.1898044861235357,
+      -5.760104325309831
+     ]
+    },
+    {
+     "id": "nj6",
+     "style": "ninja",
+     "pos": [
+      -1.1080336444685148,
+      -3.1752283950604596
+     ],
+     "ry": -9.673966332672876,
+     "act": "run",
+     "face": "happy",
+     "phase": 3.5999999999999996,
+     "to": [
+      -1.1080336444685148,
+      4.82477160493954
+     ]
+    },
+    {
+     "id": "nj7",
+     "style": "ninja_red",
+     "pos": [
+      -4.635228872630401,
+      -10.899719527617048
+     ],
+     "ry": 39.32819176568543,
+     "act": "run",
+     "face": "happy",
+     "phase": 4.2,
+     "to": [
+      -4.635228872630401,
+      -2.899719527617048
+     ]
+    },
+    {
+     "id": "nj8",
+     "style": "ninja",
+     "pos": [
+      -5.242935831573378,
+      -6.557984456759789
+     ],
+     "ry": -9.823589260739737,
+     "act": "run",
+     "face": "happy",
+     "phase": 4.8,
+     "to": [
+      -5.242935831573378,
+      1.4420155432402106
+     ]
+    },
+    {
+     "id": "nj9",
+     "style": "ninja_red",
+     "pos": [
+      1.9301180593419893,
+      -9.938736954234315
+     ],
+     "ry": 15.304045728477782,
+     "act": "run",
+     "face": "happy",
+     "phase": 5.3999999999999995,
+     "to": [
+      1.9301180593419893,
+      -1.9387369542343151
+     ]
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -12,
+     12
+    ],
+    "dist": [
+     13,
+     10
+    ],
+    "height": [
+     5.2,
+     5
+    ],
+    "lookY": 4.6
+   },
+   "fx": [
+    "petals"
+   ],
+   "sfx": [
+    [
+     "swish",
+     0.1
+    ],
+    [
+     "sparkle",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

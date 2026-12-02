@@ -1,0 +1,1738 @@
+{
+ "name": "train",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "set": "train",
+   "text": "Dans ce train à Tokyo, tout le monde dort… sauf moi !",
+   "overlay": "TRAIN DE TOKYO",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      2.5
+     ],
+     "ry": 0,
+     "act": "idle",
+     "face": "surprised"
+    },
+    {
+     "id": "p0",
+     "style": "crowd2",
+     "pos": [
+      -4.9,
+      -18
+     ],
+     "face": "sleep",
+     "phase": 0.0,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p1",
+     "style": "crowd7",
+     "pos": [
+      -4.9,
+      -15.6
+     ],
+     "face": "sleep",
+     "phase": 0.7,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p2",
+     "style": "crowd0",
+     "pos": [
+      -4.9,
+      -13.2
+     ],
+     "face": "sleep",
+     "phase": 1.4,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p3",
+     "style": "crowd5",
+     "pos": [
+      -4.9,
+      -1.8
+     ],
+     "face": "sleep",
+     "phase": 2.0999999999999996,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p4",
+     "style": "crowd10",
+     "pos": [
+      -4.9,
+      0.6
+     ],
+     "face": "sleep",
+     "phase": 2.8,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p5",
+     "style": "crowd3",
+     "pos": [
+      -4.9,
+      12
+     ],
+     "face": "sleep",
+     "phase": 3.5,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p6",
+     "style": "crowd8",
+     "pos": [
+      -4.9,
+      15
+     ],
+     "face": "sleep",
+     "phase": 4.199999999999999,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p7",
+     "style": "crowd1",
+     "pos": [
+      4.9,
+      -18
+     ],
+     "face": "sleep",
+     "phase": 4.8999999999999995,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p8",
+     "style": "crowd6",
+     "pos": [
+      4.9,
+      -15.2
+     ],
+     "face": "sleep",
+     "phase": 5.6,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p9",
+     "style": "crowd11",
+     "pos": [
+      4.9,
+      -12.4
+     ],
+     "face": "sleep",
+     "phase": 6.3,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p10",
+     "style": "crowd4",
+     "pos": [
+      4.9,
+      -1.2
+     ],
+     "face": "sleep",
+     "phase": 7.0,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p11",
+     "style": "crowd9",
+     "pos": [
+      4.9,
+      1.6
+     ],
+     "face": "sleep",
+     "phase": 7.699999999999999,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p12",
+     "style": "crowd2",
+     "pos": [
+      4.9,
+      11
+     ],
+     "face": "sleep",
+     "phase": 8.399999999999999,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p13",
+     "style": "crowd7",
+     "pos": [
+      4.9,
+      14
+     ],
+     "face": "sleep",
+     "phase": 9.1,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p14",
+     "style": "crowd0",
+     "pos": [
+      4.9,
+      17
+     ],
+     "face": "sleep",
+     "phase": 9.799999999999999,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "p15",
+     "style": "crowd5",
+     "pos": [
+      -1.8,
+      -8
+     ],
+     "face": "sleep",
+     "phase": 10.5,
+     "ry": 0,
+     "act": "idle"
+    },
+    {
+     "id": "p16",
+     "style": "crowd10",
+     "pos": [
+      1.8,
+      -10
+     ],
+     "face": "sleep",
+     "phase": 11.2,
+     "ry": 0,
+     "act": "idle"
+    },
+    {
+     "id": "p17",
+     "style": "crowd3",
+     "pos": [
+      -1.8,
+      -3
+     ],
+     "face": "sleep",
+     "phase": 11.899999999999999,
+     "ry": 0,
+     "act": "idle"
+    },
+    {
+     "id": "p18",
+     "style": "crowd8",
+     "pos": [
+      1.8,
+      -4.5
+     ],
+     "face": "sleep",
+     "phase": 12.6,
+     "ry": 0,
+     "act": "idle"
+    },
+    {
+     "id": "p19",
+     "style": "crowd1",
+     "pos": [
+      -1.8,
+      9
+     ],
+     "face": "sleep",
+     "phase": 13.299999999999999,
+     "ry": 0,
+     "act": "idle"
+    },
+    {
+     "id": "p20",
+     "style": "crowd6",
+     "pos": [
+      1.8,
+      8
+     ],
+     "face": "sleep",
+     "phase": 14.0,
+     "ry": 0,
+     "act": "idle"
+    }
+   ],
+   "cam": {
+    "type": "shot",
+    "name": "wide"
+   },
+   "fx": [
+    {
+     "type": "zzz",
+     "target": "p3"
+    },
+    {
+     "type": "zzz",
+     "target": "p9"
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     0.3
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "train",
+   "text": "À l'heure de pointe, les trains sont tellement pleins que des employés poussent les passagers pour fermer les portes !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "staff",
+     "style": "stationstaff",
+     "pos": [
+      -5.4,
+      8.2
+     ],
+     "ry": 90,
+     "act": "punch",
+     "speed": 0.6,
+     "face": "determined"
+    },
+    {
+     "id": "pk0",
+     "style": "crowd0",
+     "pos": [
+      -3.9,
+      3.6
+     ],
+     "ry": 90,
+     "act": "idle",
+     "face": "shock",
+     "phase": 0.0
+    },
+    {
+     "id": "pk1",
+     "style": "crowd7",
+     "pos": [
+      -2.95,
+      3.6
+     ],
+     "ry": 115,
+     "act": "idle",
+     "face": "neutral",
+     "phase": 0.3
+    },
+    {
+     "id": "pk2",
+     "style": "crowd2",
+     "pos": [
+      -2.0,
+      3.6
+     ],
+     "ry": 140,
+     "act": "idle",
+     "face": "shock",
+     "phase": 0.6
+    },
+    {
+     "id": "pk3",
+     "style": "crowd9",
+     "pos": [
+      -1.0500000000000003,
+      3.6
+     ],
+     "ry": 90,
+     "act": "idle",
+     "face": "neutral",
+     "phase": 0.8999999999999999
+    },
+    {
+     "id": "pk4",
+     "style": "crowd4",
+     "pos": [
+      -3.9,
+      4.75
+     ],
+     "ry": 115,
+     "act": "idle",
+     "face": "shock",
+     "phase": 1.2
+    },
+    {
+     "id": "pk5",
+     "style": "crowd11",
+     "pos": [
+      -2.95,
+      4.75
+     ],
+     "ry": 140,
+     "act": "idle",
+     "face": "neutral",
+     "phase": 1.5
+    },
+    {
+     "id": "pk6",
+     "style": "crowd6",
+     "pos": [
+      -2.0,
+      4.75
+     ],
+     "ry": 90,
+     "act": "idle",
+     "face": "shock",
+     "phase": 1.7999999999999998
+    },
+    {
+     "id": "pk7",
+     "style": "crowd1",
+     "pos": [
+      -1.0500000000000003,
+      4.75
+     ],
+     "ry": 115,
+     "act": "idle",
+     "face": "neutral",
+     "phase": 2.1
+    },
+    {
+     "id": "pk8",
+     "style": "crowd8",
+     "pos": [
+      -3.9,
+      5.9
+     ],
+     "ry": 140,
+     "act": "idle",
+     "face": "shock",
+     "phase": 2.4
+    },
+    {
+     "id": "pk9",
+     "style": "crowd3",
+     "pos": [
+      -2.95,
+      5.9
+     ],
+     "ry": 90,
+     "act": "idle",
+     "face": "neutral",
+     "phase": 2.6999999999999997
+    },
+    {
+     "id": "pk10",
+     "style": "crowd10",
+     "pos": [
+      -2.0,
+      5.9
+     ],
+     "ry": 115,
+     "act": "idle",
+     "face": "shock",
+     "phase": 3.0
+    },
+    {
+     "id": "pk11",
+     "style": "crowd5",
+     "pos": [
+      -1.0500000000000003,
+      5.9
+     ],
+     "ry": 140,
+     "act": "idle",
+     "face": "neutral",
+     "phase": 3.3
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     8,
+     7.5,
+     17
+    ],
+    "to": [
+     7,
+     7.2,
+     15
+    ],
+    "look": [
+     -3,
+     4,
+     6
+    ]
+   },
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    [
+     "horn",
+     0.1
+    ],
+    [
+     "punch",
+     0.5
+    ]
+   ],
+   "min": 4.5,
+   "fov": 60
+  },
+  {
+   "set": "train",
+   "text": "Ici, la règle numéro un, c'est le silence. Personne ne téléphone, personne ne parle fort.",
+   "overlay": "SILENCE",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      2.5
+     ],
+     "ry": 0,
+     "act": "idle",
+     "face": "neutral"
+    },
+    {
+     "id": "q0",
+     "style": "crowd2",
+     "pos": [
+      -4.9,
+      -18
+     ],
+     "face": "neutral",
+     "phase": 0.0,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "q1",
+     "style": "crowd7",
+     "pos": [
+      -4.9,
+      -15.6
+     ],
+     "face": "neutral",
+     "phase": 0.7,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "q2",
+     "style": "crowd0",
+     "pos": [
+      -4.9,
+      -13.2
+     ],
+     "face": "neutral",
+     "phase": 1.4,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "q3",
+     "style": "crowd5",
+     "pos": [
+      4.9,
+      -18
+     ],
+     "face": "neutral",
+     "phase": 2.0999999999999996,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "q4",
+     "style": "crowd10",
+     "pos": [
+      4.9,
+      -15.2
+     ],
+     "face": "neutral",
+     "phase": 2.8,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "q5",
+     "style": "crowd3",
+     "pos": [
+      4.9,
+      -12.4
+     ],
+     "face": "neutral",
+     "phase": 3.5,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "q6",
+     "style": "crowd8",
+     "pos": [
+      -1.8,
+      -8
+     ],
+     "face": "neutral",
+     "phase": 4.199999999999999,
+     "ry": 0,
+     "act": "idle"
+    },
+    {
+     "id": "q7",
+     "style": "crowd1",
+     "pos": [
+      1.8,
+      -10
+     ],
+     "face": "neutral",
+     "phase": 4.8999999999999995,
+     "ry": 0,
+     "act": "idle"
+    },
+    {
+     "id": "q8",
+     "style": "crowd6",
+     "pos": [
+      -1.8,
+      -3
+     ],
+     "face": "neutral",
+     "phase": 5.6,
+     "ry": 0,
+     "act": "idle"
+    },
+    {
+     "id": "q9",
+     "style": "crowd11",
+     "pos": [
+      1.8,
+      -4.5
+     ],
+     "face": "neutral",
+     "phase": 6.3,
+     "ry": 0,
+     "act": "idle"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -20,
+     25
+    ],
+    "dist": [
+     10,
+     9
+    ],
+    "height": [
+     4.5,
+     4.6
+    ],
+    "lookY": 4.4
+   },
+   "fov": 60
+  },
+  {
+   "set": "train",
+   "text": "Essai numéro un : mon téléphone sonne. Je réponds… à voix haute !",
+   "overlay": "ESSAI 1 : RATÉ",
+   "overlay_at": 0.62,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      2.5
+     ],
+     "ry": 0,
+     "act": "wave",
+     "act2": "shock",
+     "act2At": 0.5,
+     "face": "laugh",
+     "face2": "shock",
+     "faceAt": 0.5,
+     "prop": "phone"
+    },
+    {
+     "id": "r0",
+     "style": "crowd2",
+     "pos": [
+      -4.9,
+      -18
+     ],
+     "face": "neutral",
+     "phase": 0.0,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "r1",
+     "style": "crowd7",
+     "pos": [
+      -4.9,
+      -15.6
+     ],
+     "face": "neutral",
+     "phase": 0.7,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "r2",
+     "style": "crowd0",
+     "pos": [
+      -4.9,
+      -13.2
+     ],
+     "face": "neutral",
+     "phase": 1.4,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "r3",
+     "style": "crowd5",
+     "pos": [
+      -4.9,
+      -1.8
+     ],
+     "face": "neutral",
+     "phase": 2.0999999999999996,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "r4",
+     "style": "crowd10",
+     "pos": [
+      4.9,
+      -18
+     ],
+     "face": "neutral",
+     "phase": 2.8,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "r5",
+     "style": "crowd3",
+     "pos": [
+      4.9,
+      -15.2
+     ],
+     "face": "neutral",
+     "phase": 3.5,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "r6",
+     "style": "crowd8",
+     "pos": [
+      4.9,
+      -12.4
+     ],
+     "face": "neutral",
+     "phase": 4.199999999999999,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "r7",
+     "style": "crowd1",
+     "pos": [
+      4.9,
+      -1.2
+     ],
+     "face": "neutral",
+     "phase": 4.8999999999999995,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "r8",
+     "style": "crowd6",
+     "pos": [
+      -1.8,
+      -8
+     ],
+     "face": "neutral",
+     "phase": 5.6,
+     "ry": 0,
+     "act": "idle",
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "r9",
+     "style": "crowd11",
+     "pos": [
+      1.8,
+      -10
+     ],
+     "face": "neutral",
+     "phase": 6.3,
+     "ry": 0,
+     "act": "idle",
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "r10",
+     "style": "crowd4",
+     "pos": [
+      -1.8,
+      -3
+     ],
+     "face": "neutral",
+     "phase": 7.0,
+     "ry": 0,
+     "act": "idle",
+     "face2": "shock",
+     "faceAt": 0.5
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     14,
+     -10
+    ],
+    "dist": [
+     9,
+     8
+    ],
+    "height": [
+     4.4,
+     4.6
+    ],
+    "lookY": 4.6
+   },
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.1
+    ],
+    [
+     "ding",
+     0.2
+    ],
+    [
+     "gasp",
+     0.5
+    ],
+    [
+     "fail",
+     0.66
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "train",
+   "text": "Essai numéro deux : je mange mon onigiri. Mauvaise idée : manger dans le train, c'est très mal vu !",
+   "overlay": "ESSAI 2 : RATÉ",
+   "overlay_at": 0.64,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      2.5
+     ],
+     "ry": 0,
+     "act": "eat",
+     "act2": "shock",
+     "act2At": 0.5,
+     "face": "happy",
+     "face2": "cry",
+     "faceAt": 0.5,
+     "prop": "onigiri"
+    },
+    {
+     "id": "s0",
+     "style": "crowd2",
+     "pos": [
+      -4.9,
+      -18
+     ],
+     "face": "neutral",
+     "phase": 0.0,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "determined",
+     "faceAt": 0.45
+    },
+    {
+     "id": "s1",
+     "style": "crowd7",
+     "pos": [
+      -4.9,
+      -15.6
+     ],
+     "face": "neutral",
+     "phase": 0.7,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "determined",
+     "faceAt": 0.45
+    },
+    {
+     "id": "s2",
+     "style": "crowd0",
+     "pos": [
+      -4.9,
+      -13.2
+     ],
+     "face": "neutral",
+     "phase": 1.4,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "determined",
+     "faceAt": 0.45
+    },
+    {
+     "id": "s3",
+     "style": "crowd5",
+     "pos": [
+      -4.9,
+      -1.8
+     ],
+     "face": "neutral",
+     "phase": 2.0999999999999996,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "determined",
+     "faceAt": 0.45
+    },
+    {
+     "id": "s4",
+     "style": "crowd10",
+     "pos": [
+      4.9,
+      -18
+     ],
+     "face": "neutral",
+     "phase": 2.8,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "determined",
+     "faceAt": 0.45
+    },
+    {
+     "id": "s5",
+     "style": "crowd3",
+     "pos": [
+      4.9,
+      -15.2
+     ],
+     "face": "neutral",
+     "phase": 3.5,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "determined",
+     "faceAt": 0.45
+    },
+    {
+     "id": "s6",
+     "style": "crowd8",
+     "pos": [
+      4.9,
+      -12.4
+     ],
+     "face": "neutral",
+     "phase": 4.199999999999999,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "determined",
+     "faceAt": 0.45
+    },
+    {
+     "id": "s7",
+     "style": "crowd1",
+     "pos": [
+      4.9,
+      -1.2
+     ],
+     "face": "neutral",
+     "phase": 4.8999999999999995,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1,
+     "face2": "determined",
+     "faceAt": 0.45
+    },
+    {
+     "id": "s8",
+     "style": "crowd6",
+     "pos": [
+      -1.8,
+      -8
+     ],
+     "face": "neutral",
+     "phase": 5.6,
+     "ry": 0,
+     "act": "idle",
+     "face2": "determined",
+     "faceAt": 0.45
+    },
+    {
+     "id": "s9",
+     "style": "crowd11",
+     "pos": [
+      1.8,
+      -10
+     ],
+     "face": "neutral",
+     "phase": 6.3,
+     "ry": 0,
+     "act": "idle",
+     "face2": "determined",
+     "faceAt": 0.45
+    },
+    {
+     "id": "s10",
+     "style": "crowd4",
+     "pos": [
+      -1.8,
+      -3
+     ],
+     "face": "neutral",
+     "phase": 7.0,
+     "ry": 0,
+     "act": "idle",
+     "face2": "determined",
+     "faceAt": 0.45
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -14,
+     10
+    ],
+    "dist": [
+     9,
+     8
+    ],
+    "height": [
+     4.4,
+     4.6
+    ],
+    "lookY": 4.6
+   },
+   "sfx": [
+    [
+     "tick",
+     0.2
+    ],
+    [
+     "scratch",
+     0.5
+    ],
+    [
+     "fail",
+     0.66
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "train",
+   "text": "Les trains japonais sont ultra-ponctuels. En 2017, un train est parti vingt secondes trop tôt… et la compagnie a présenté des excuses officielles !",
+   "say": "Les trains japonais sont ultra-ponctuels. En deux mille dix-sept, un train est parti vingt secondes trop tôt… et la compagnie a présenté des excuses officielles !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "staff",
+     "style": "stationstaff",
+     "pos": [
+      0,
+      -12
+     ],
+     "ry": 0,
+     "act": "bow",
+     "face": "sad"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      -3
+     ],
+     "ry": 180,
+     "act": "shock",
+     "face": "surprised"
+    },
+    {
+     "id": "t0",
+     "style": "crowd2",
+     "pos": [
+      -4.9,
+      -18
+     ],
+     "face": "neutral",
+     "phase": 0.0,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "t1",
+     "style": "crowd7",
+     "pos": [
+      -4.9,
+      -15.6
+     ],
+     "face": "neutral",
+     "phase": 0.7,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "t2",
+     "style": "crowd0",
+     "pos": [
+      -4.9,
+      -13.2
+     ],
+     "face": "neutral",
+     "phase": 1.4,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "t3",
+     "style": "crowd5",
+     "pos": [
+      4.9,
+      -18
+     ],
+     "face": "neutral",
+     "phase": 2.0999999999999996,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "t4",
+     "style": "crowd10",
+     "pos": [
+      4.9,
+      -15.2
+     ],
+     "face": "neutral",
+     "phase": 2.8,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "t5",
+     "style": "crowd3",
+     "pos": [
+      4.9,
+      -12.4
+     ],
+     "face": "neutral",
+     "phase": 3.5,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     6.5,
+     9
+    ],
+    "to": [
+     0,
+     6.2,
+     7
+    ],
+    "look": [
+     0,
+     4.2,
+     -14
+    ]
+   },
+   "sfx": [
+    [
+     "bell_shrine",
+     0.2
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "train",
+   "text": "Alors je fais comme tout le monde : je ferme les yeux, et je m'endors debout !",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      2.5
+     ],
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep"
+    },
+    {
+     "id": "u0",
+     "style": "crowd2",
+     "pos": [
+      -4.9,
+      -18
+     ],
+     "face": "sleep",
+     "phase": 0.0,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "u1",
+     "style": "crowd7",
+     "pos": [
+      -4.9,
+      -15.6
+     ],
+     "face": "sleep",
+     "phase": 0.7,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "u2",
+     "style": "crowd0",
+     "pos": [
+      -4.9,
+      -13.2
+     ],
+     "face": "sleep",
+     "phase": 1.4,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "u3",
+     "style": "crowd5",
+     "pos": [
+      4.9,
+      -18
+     ],
+     "face": "sleep",
+     "phase": 2.0999999999999996,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "u4",
+     "style": "crowd10",
+     "pos": [
+      4.9,
+      -15.2
+     ],
+     "face": "sleep",
+     "phase": 2.8,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "u5",
+     "style": "crowd3",
+     "pos": [
+      4.9,
+      -12.4
+     ],
+     "face": "sleep",
+     "phase": 3.5,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     20,
+     -15
+    ],
+    "dist": [
+     9,
+     7.5
+    ],
+    "height": [
+     4.3,
+     4.6
+    ],
+    "lookY": 4.6
+   },
+   "fx": [
+    {
+     "type": "zzz",
+     "target": "yuki"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0.3
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "train",
+   "text": "Dormir dans le train, ça s'appelle « inemuri » : dormir tout en étant présent. C'est même le signe d'un travail acharné !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      2
+     ],
+     "ry": 0,
+     "act": "idle",
+     "face": "sleep"
+    },
+    {
+     "id": "v0",
+     "style": "crowd2",
+     "pos": [
+      -4.9,
+      -18
+     ],
+     "face": "sleep",
+     "phase": 0.0,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "v1",
+     "style": "crowd7",
+     "pos": [
+      -4.9,
+      -15.6
+     ],
+     "face": "sleep",
+     "phase": 0.7,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "v2",
+     "style": "crowd0",
+     "pos": [
+      -4.9,
+      -13.2
+     ],
+     "face": "sleep",
+     "phase": 1.4,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "v3",
+     "style": "crowd5",
+     "pos": [
+      -4.9,
+      -1.8
+     ],
+     "face": "sleep",
+     "phase": 2.0999999999999996,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "v4",
+     "style": "crowd10",
+     "pos": [
+      -4.9,
+      0.6
+     ],
+     "face": "sleep",
+     "phase": 2.8,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "v5",
+     "style": "crowd3",
+     "pos": [
+      4.9,
+      -18
+     ],
+     "face": "sleep",
+     "phase": 3.5,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "v6",
+     "style": "crowd8",
+     "pos": [
+      4.9,
+      -15.2
+     ],
+     "face": "sleep",
+     "phase": 4.199999999999999,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "v7",
+     "style": "crowd1",
+     "pos": [
+      4.9,
+      -12.4
+     ],
+     "face": "sleep",
+     "phase": 4.8999999999999995,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "v8",
+     "style": "crowd6",
+     "pos": [
+      4.9,
+      -1.2
+     ],
+     "face": "sleep",
+     "phase": 5.6,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "v9",
+     "style": "crowd11",
+     "pos": [
+      4.9,
+      1.6
+     ],
+     "face": "sleep",
+     "phase": 6.3,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     6.4,
+     10
+    ],
+    "to": [
+     0,
+     6.2,
+     7
+    ],
+    "look": [
+     0,
+     4,
+     -12
+    ]
+   },
+   "fx": [
+    {
+     "type": "zzz",
+     "target": "v1"
+    },
+    {
+     "type": "zzz",
+     "target": "v7"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.7
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "train",
+   "text": "Quand je me réveille… le train est vide, et j'ai raté mon arrêt !",
+   "overlay": "TERMINUS !",
+   "overlay_at": 0.45,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      2
+     ],
+     "ry": 0,
+     "act": "idle",
+     "act2": "shock",
+     "act2At": 0.4,
+     "face": "sleep",
+     "face2": "shock",
+     "faceAt": 0.4
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     6.5,
+     14
+    ],
+    "to": [
+     0,
+     6.3,
+     11
+    ],
+    "look": [
+     0,
+     4,
+     -8
+    ]
+   },
+   "sfx": [
+    [
+     "gasp",
+     0.4
+    ],
+    [
+     "fail",
+     0.6
+    ]
+   ],
+   "min": 3.0,
+   "fov": 60
+  },
+  {
+   "set": "train",
+   "text": "Voilà comment survivre dans le train de Tokyo. Abonne-toi pour la suite de mon voyage !",
+   "overlay": "ABONNE-TOI !",
+   "overlay_at": 0.55,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      2
+     ],
+     "ry": 0,
+     "act": "wave",
+     "face": "laugh"
+    },
+    {
+     "id": "w0",
+     "style": "crowd2",
+     "pos": [
+      -4.9,
+      -18
+     ],
+     "face": "sleep",
+     "phase": 0.0,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "w1",
+     "style": "crowd7",
+     "pos": [
+      -4.9,
+      -15.6
+     ],
+     "face": "sleep",
+     "phase": 0.7,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "w2",
+     "style": "crowd0",
+     "pos": [
+      -4.9,
+      -13.2
+     ],
+     "face": "sleep",
+     "phase": 1.4,
+     "ry": 90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "w3",
+     "style": "crowd5",
+     "pos": [
+      4.9,
+      -18
+     ],
+     "face": "sleep",
+     "phase": 2.0999999999999996,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "w4",
+     "style": "crowd10",
+     "pos": [
+      4.9,
+      -15.2
+     ],
+     "face": "sleep",
+     "phase": 2.8,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    },
+    {
+     "id": "w5",
+     "style": "crowd3",
+     "pos": [
+      4.9,
+      -12.4
+     ],
+     "face": "sleep",
+     "phase": 3.5,
+     "ry": -90,
+     "act": "sit+none",
+     "y": 0.1
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -10,
+     12
+    ],
+    "dist": [
+     10,
+     8
+    ],
+    "height": [
+     4.6,
+     4.5
+    ],
+    "lookY": 4.6
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.6
+    ]
+   ],
+   "fov": 60
+  }
+ ]
+}

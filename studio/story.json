@@ -1,0 +1,20 @@
+{
+  "title": "dans_cette_ville_japon",
+  "voice": "ff_siwis",
+  "speed": 1.08,
+  "scenes": [
+    {"set": "street_intro", "text": "Dans cette ville, au Japon, tout le monde est à l'heure. Sauf moi.", "overlay": ""},
+    {"set": "station_clock", "text": "Le train part à huit heures, zéro minute, zéro seconde. Pas une de plus.", "overlay": "08:00:00"},
+    {"set": "neighbor", "text": "Mon voisin arrive au travail dix minutes en avance. Tous les jours. Depuis trente ans.", "overlay": "-10 MIN"},
+    {"set": "grandma", "text": "Ma grand-mère s'incline devant le distributeur de boissons, pour le remercier.", "overlay": ""},
+    {"set": "cat", "text": "Même le chat du quartier attend au passage piéton que le feu passe au vert.", "overlay": ""},
+    {"set": "missed", "text": "Et moi ? Moi, j'ai raté le train. Trois fois. Cette semaine.", "overlay": "RATÉ x3"},
+    {"set": "apology", "text": "La dernière fois, il est parti vingt secondes en avance. Et la compagnie s'est excusée. Auprès de moi. Tout le monde m'a regardée.", "overlay": "-20 SEC"},
+    {"set": "alarms", "text": "Alors j'ai décidé de changer. J'ai acheté trois réveils.", "overlay": ""},
+    {"set": "queue", "text": "J'ai appris à faire la queue, en ligne parfaitement droite.", "overlay": ""},
+    {"set": "sleep", "text": "J'ai même appris à dormir debout dans le métro, et à me réveiller pile à mon arrêt.", "overlay": ""},
+    {"set": "ontime", "text": "Et un matin, pour la première fois, je suis arrivée à l'heure. Huit heures, zéro minute, zéro seconde.", "overlay": "08:00:00"},
+    {"set": "master_bow", "text": "Le chef de gare m'a regardée. Il s'est incliné. J'ai failli pleurer.", "overlay": ""},
+    {"set": "street_outro", "text": "Parce que dans cette ville, tout le monde est à l'heure. Même moi. Abonne-toi pour la suite.", "overlay": ""}
+  ]
+}

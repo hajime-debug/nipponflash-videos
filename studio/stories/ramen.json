@@ -1,0 +1,2016 @@
+{
+ "name": "ramen",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "set": "ramen_shop",
+   "text": "Dans ce restaurant au Japon, tout le monde fait un bruit énorme en mangeant… sauf moi !",
+   "overlay": "SLUUURP !",
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "neutral",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      5,
+      -4.6
+     ],
+     "act": "serve",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     13,
+     10,
+     -6.4
+    ],
+    "to": [
+     12,
+     9.2,
+     -6.0
+    ],
+    "look": [
+     -6,
+     4.4,
+     0.6
+    ],
+    "look2": [
+     -6,
+     4.6,
+     0.6
+    ]
+   },
+   "sfx": [
+    [
+     "slurp",
+     0.1
+    ],
+    [
+     "slurp",
+     0.45
+    ],
+    [
+     "slurp",
+     0.75
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "text": "Le monsieur en costume aspire ses nouilles comme un aspirateur géant.",
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "neutral",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      6,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "sal",
+    "angle": [
+     160,
+     150
+    ],
+    "dist": [
+     7.6,
+     6.699999999999999
+    ],
+    "height": [
+     6.4,
+     6.2
+    ],
+    "lookY": 5.0
+   },
+   "sfx": [
+    [
+     "slurp",
+     0.2
+    ],
+    [
+     "slurp",
+     0.6
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "text": "Papi aussi. Et même le petit garçon, qui fait plus de bruit que tout le monde !",
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "neutral",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      6,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "happy"
+    }
+   ],
+   "fov": 58,
+   "cam": {
+    "type": "free",
+    "from": [
+     -6,
+     8.2,
+     -6.9
+    ],
+    "to": [
+     -6.4,
+     7.8,
+     -6.5
+    ],
+    "look": [
+     -6,
+     4.8,
+     0.6
+    ]
+   },
+   "sfx": [
+    [
+     "slurp",
+     0.15
+    ],
+    [
+     "slurp",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "ramen_shop",
+   "text": "Moi, je mange en silence, la bouche bien fermée. Comme on m'a appris en France.",
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "neutral",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      6,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     172,
+     182
+    ],
+    "dist": [
+     7.4,
+     6.6
+    ],
+    "height": [
+     6.5,
+     6.3
+    ],
+    "lookY": 5.3
+   },
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "lines": [
+    {
+     "text": "Hé, toi ! Tu n'aimes pas mes ramen ?!",
+     "voice": "deep",
+     "who": "Le chef"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "neutral",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      -1.5,
+      -4.6
+     ],
+     "act": "shock",
+     "face": "sad"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     1.6,
+     6.9,
+     0.4
+    ],
+    "to": [
+     0.9,
+     6.6,
+     -0.4
+    ],
+    "look": [
+     -1.5,
+     5.6,
+     -4.6
+    ]
+   },
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    [
+     "gasp",
+     0.05
+    ]
+   ],
+   "min": 2.2,
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "lines": [
+    {
+     "text": "Quoi ?! Mais si, ils sont délicieux, je vous jure !",
+     "voice": "excited"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+shock",
+     "face": "shock",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      -1.5,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "sad"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     150,
+     160
+    ],
+    "dist": [
+     7.0,
+     5.6
+    ],
+    "height": [
+     6.4,
+     6.2
+    ],
+    "lookY": 5.1
+   },
+   "sfx": [
+    [
+     "boing",
+     0.1
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "lines": [
+    {
+     "text": "Ici, faire du bruit, c'est dire merci au chef ! Plus c'est fort, plus c'est poli.",
+     "voice": "old",
+     "who": "Papi"
+    }
+   ],
+   "overlay": "BRUIT = MERCI",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 90,
+     "act": "sit+point",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 250,
+     "act": "sit+think",
+     "face": "surprised",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      6,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "neutral"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "papi",
+    "angle": [
+     28,
+     20
+    ],
+    "dist": [
+     10,
+     8.8
+    ],
+    "height": [
+     5.4,
+     5.4
+    ],
+    "lookY": 4.8
+   },
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "text": "En plus, aspirer de l'air, ça refroidit les nouilles brûlantes. Malin, non ?",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "neutral",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      2,
+      -4.6
+     ],
+     "act": "nod",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     12.5,
+     7.4,
+     -6.6
+    ],
+    "to": [
+     11.8,
+     7.0,
+     -6.0
+    ],
+    "look": [
+     6.0,
+     4.2,
+     -0.8
+    ]
+   },
+   "fx": [
+    {
+     "type": "steam",
+     "at": [
+      7.5,
+      4.3,
+      -1.5
+     ],
+     "n": 7
+    }
+   ],
+   "sfx": [
+    [
+     "slurp",
+     0.3
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "text": "Bon. Si c'est poli… alors je vais slurper. Pour l'honneur de la France !",
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 20,
+     "act": "sit+pose",
+     "face": "determined",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      2,
+      -4.6
+     ],
+     "act": "armscross",
+     "face": "neutral"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     30,
+     14
+    ],
+    "dist": [
+     9.5,
+     8
+    ],
+    "height": [
+     4.6,
+     5
+    ],
+    "lookY": 4.8
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki"
+    }
+   ],
+   "sfx": [
+    [
+     "drum",
+     0.7
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "text": "Essai numéro un… slurp. Personne ne m'a entendue.",
+   "overlay": "ESSAI 1 : RATÉ",
+   "overlay_at": 0.55,
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "neutral",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "neutral",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "determined",
+     "prop": "chopsticks",
+     "face2": "sad",
+     "faceAt": 0.55
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "neutral",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "neutral",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "neutral",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      2,
+      -4.6
+     ],
+     "act": "armscross",
+     "face": "neutral"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     170,
+     160
+    ],
+    "dist": [
+     7.6,
+     6.699999999999999
+    ],
+    "height": [
+     6.4,
+     6.2
+    ],
+    "lookY": 5.0
+   },
+   "sfx": [
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "fail",
+     0.55
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "text": "Essai numéro deux… je m'étouffe avec une nouille.",
+   "overlay": "ESSAI 2 : RATÉ",
+   "overlay_at": 0.4,
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+cough",
+     "face": "cry",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      2,
+      -4.6
+     ],
+     "act": "facepalm",
+     "face": "sad"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     150,
+     162
+    ],
+    "dist": [
+     7.2,
+     6.3
+    ],
+    "height": [
+     6.4,
+     6.2
+    ],
+    "lookY": 5.0
+   },
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.3
+    ],
+    [
+     "fail",
+     0.45
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "text": "Le chef me regarde. Tout le restaurant me regarde. Alors je prends une très, très grande inspiration…",
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 200,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "ryAt": 0
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 200,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 1,
+     "ryAt": 0
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "determined",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 160,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 160,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 160,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      -1.5,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     165,
+     172
+    ],
+    "dist": [
+     8.6,
+     5.2
+    ],
+    "height": [
+     6.4,
+     6.0
+    ],
+    "lookY": 5.4
+   },
+   "sfx": [
+    [
+     "rise",
+     0.15
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "text": "SLUUUUURP !",
+   "say": "Slurrrrrrp !",
+   "voice": "excited",
+   "min": 2.4,
+   "overlay": "MÉGA SLURP !!!",
+   "fx": [
+    "shake",
+    "flash",
+    {
+     "type": "smoke",
+     "target": "yuki",
+     "n": 22,
+     "size": 4
+    }
+   ],
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+shock",
+     "face": "shock",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+shock",
+     "face": "shock",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+slurp",
+     "face": "determined",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+shock",
+     "face": "shock",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+shock",
+     "face": "shock",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+shock",
+     "face": "shock",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      2,
+      -4.6
+     ],
+     "act": "shock",
+     "face": "shock"
+    }
+   ],
+   "fov": 60,
+   "cam": {
+    "type": "free",
+    "from": [
+     13,
+     10.5,
+     -6.4
+    ],
+    "to": [
+     11,
+     9.5,
+     -6.0
+    ],
+    "look": [
+     -4,
+     4.4,
+     0.6
+    ]
+   },
+   "sfx": [
+    [
+     "slurp",
+     0.02
+    ],
+    [
+     "slurp",
+     0.25
+    ],
+    [
+     "crash",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "ramen_shop",
+   "text": "C'était tellement fort que le petit garçon est tombé de sa chaise.",
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "fall",
+     "face": "shock",
+     "prop": "chopsticks",
+     "yTo": -0.2,
+     "yMove": [
+      0.1,
+      0.5
+     ]
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "shock",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "shock",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "shock",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "shock",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      2,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "shock"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -13,
+     6.5,
+     9
+    ],
+    "to": [
+     -11.5,
+     6,
+     7.5
+    ],
+    "look": [
+     -6,
+     3,
+     0.6
+    ]
+   },
+   "sfx": [
+    [
+     "boing",
+     0.25
+    ],
+    [
+     "crash",
+     0.4
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "lines": [
+    {
+     "text": "Le plus beau slurp de ma vie ! Ce bol est offert !",
+     "voice": "deep",
+     "who": "Le chef"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kid",
+     "style": "kid",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 1.6,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+cheer",
+     "face": "laugh",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "fb",
+     "style": "friend_b",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 4
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      -1.5,
+      -4.6
+     ],
+     "act": "cheer",
+     "face": "cry"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     1.6,
+     6.9,
+     0.4
+    ],
+    "to": [
+     0.9,
+     6.6,
+     -0.4
+    ],
+    "look": [
+     -1.5,
+     5.6,
+     -4.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti"
+    },
+    {
+     "type": "hearts",
+     "target": "chef"
+    }
+   ],
+   "sfx": [
+    [
+     "cheer",
+     0.05
+    ],
+    [
+     "ding",
+     0.2
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "text": "Au Japon, slurper ses ramen, c'est un compliment. Abonne-toi pour la prochaine leçon de politesse japonaise !",
+   "overlay": "ABONNE-TOI !",
+   "overlay_at": 0.55,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      -2
+     ],
+     "to": [
+      0,
+      9
+     ],
+     "act": "walk",
+     "face": "laugh",
+     "act2": "wave",
+     "act2At": 0.75
+    },
+    {
+     "crowd": 12,
+     "area": [
+      -8,
+      -40,
+      8,
+      -10
+     ],
+     "act": "walk",
+     "seed": 3,
+     "to": [
+      0,
+      6
+     ]
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -15,
+     10
+    ],
+    "dist": [
+     13,
+     10
+    ],
+    "height": [
+     5.5,
+     5
+    ],
+    "lookY": 4.6
+   },
+   "fx": [
+    "petals"
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.6
+    ]
+   ]
+  }
+ ]
+}
