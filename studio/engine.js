@@ -294,6 +294,9 @@ function act(ch, name, t, sp = 1) {
     case 'wave': arms[1].rotation.z = 2.6 + Math.sin(T * 9) * 0.35; idle(ch, T); break;
     case 'bow': upper.rotation.x = Math.sin(((T % 1.8) / 1.8) * Math.PI) * 0.9; break;
     case 'bowhold': upper.rotation.x = ease(T / 0.8) * 0.85; break;
+    case 'bow15': upper.rotation.x = ease(T / 0.6) * 0.26; break;
+    case 'bow30': upper.rotation.x = ease(T / 0.7) * 0.52; break;
+    case 'bow45': upper.rotation.x = ease(T / 0.8) * 0.79; break;
     case 'jump': { const j = Math.abs(Math.sin(T * 5)); body.position.y = j * 1.6; arms[0].rotation.z = -2.5 * j; arms[1].rotation.z = 2.5 * j; legs[0].rotation.x = -0.4 * j; legs[1].rotation.x = 0.3 * j; break; }
     case 'cheer': { arms[0].rotation.z = -2.6 + Math.sin(T * 12) * 0.25; arms[1].rotation.z = 2.6 - Math.sin(T * 12) * 0.25; body.position.y = Math.abs(Math.sin(T * 6)) * 0.6; break; }
     case 'clap': { arms[0].rotation.x = -1.3; arms[1].rotation.x = -1.3; const k = Math.abs(Math.sin(T * 10)); arms[0].rotation.z = 0.5 * k; arms[1].rotation.z = -0.5 * k; break; }
