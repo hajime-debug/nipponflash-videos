@@ -194,6 +194,8 @@ function makeProps(arm) {
   { const o = g('cake'); box(1.1, 0.5, 1.1, 0xffe9d6, 0, 0, 0.7, o); box(1.15, 0.12, 1.15, 0xffffff, 0, 0.3, 0.7, o, false); box(0.25, 0.25, 0.25, 0xe11d48, 0, 0.5, 0.7, o, false); }
   { const o = g('phone'); box(0.45, 0.8, 0.12, 0x111111, 0, 0.4, 0.8, o); box(0.36, 0.66, 0.03, glow(0x7dd3fc, 0.9), 0, 0.4, 0.88, o, false); }
   { const o = g('towel'); box(1.1, 0.35, 0.8, 0xffffff, 0, 0.1, 0.8, o); box(1.12, 0.1, 0.82, 0x3b6fd4, 0, 0.2, 0.8, o, false); }
+  { const o = g('can'); cyl(0.28, 0.28, 0.75, 0x1d9bf0, 0, 0.2, 0.7, o, 12); cyl(0.29, 0.29, 0.12, 0xdddddd, 0, 0.6, 0.7, o, 12, false); }
+  { const o = g('trash'); box(0.35, 0.12, 0.25, 0xe8e2d0, 0, 0.0, 0.7, o); box(0.3, 0.3, 0.3, 0xffffff, 0, 0.15, 0.75, o, false); }
   { const o = g('gift'); box(0.9, 0.8, 0.9, 0xe11d48, 0, 0, 0.7, o); box(0.95, 0.15, 0.2, 0xffd60a, 0, 0.2, 0.7, o, false); box(0.2, 0.15, 0.95, 0xffd60a, 0, 0.2, 0.7, o, false); }
   return P;
 }
@@ -400,6 +402,15 @@ const buildStreet = (g, opt = {}) => {
   // vending machines
   for (const [x, z] of [[8.8, -22], [-8.8, -44]]) { const front = canvasTex(128, 256, (c) => { c.fillStyle = '#d62828'; c.fillRect(0, 0, 128, 256); c.fillStyle = '#eaf6ff'; c.fillRect(10, 15, 108, 140); const cs = ['#2a9d8f', '#e9c46a', '#f4a261', '#264653', '#e76f51', '#8ab17d']; for (let r = 0; r < 3; r++) for (let k = 0; k < 6; k++) { c.fillStyle = cs[(r + k) % 6]; c.fillRect(15 + k * 17, 22 + r * 45, 12, 30); } c.fillStyle = '#222'; c.fillRect(35, 200, 58, 25); });
     const vm = new THREE.Mesh(new THREE.BoxGeometry(2.2, 6, 3), [mat(0xd62828), mat(0xd62828), mat(0xd62828), mat(0xd62828), mat(0xd62828), mat(0xd62828)]); vm.material[x > 0 ? 1 : 0] = new THREE.MeshBasicMaterial({ map: front }); vm.position.set(x, 3, z); vm.castShadow = true; g.add(vm); }
+  // poubelles de recyclage à côté du distributeur (bouteilles / canettes)
+  for (const [z, col, txt] of [[-24.5, 0x1d6fd6, 'かん'], [-26.6, 0x16a34a, 'びん']]) { box(1.8, 3, 1.8, col, 8.9, 1.5, z, g); box(1.9, 0.25, 1.9, 0xeeeeee, 8.9, 3.1, z, g, false);
+    cyl(0.42, 0.42, 0.1, 0x111111, 8.0, 2.7, z, g, 12, false).rotation.z = Math.PI / 2;
+    const lab = canvasTex(128, 64, (c) => { c.fillStyle = '#fff'; c.fillRect(0, 0, 128, 64); c.fillStyle = '#111'; c.font = `bold 44px ${JP}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(txt, 64, 34); });
+    texPlane(lab, 1.4, 0.7, g, 7.98, 1.7, z, -Math.PI / 2, false); }
+  // boîte aux lettres rouge
+  { cyl(0.85, 0.85, 3.4, 0xd62828, -8.6, 1.7, 2, g, 16); cyl(0.9, 0.9, 0.3, 0xb01e1e, -8.6, 3.5, 2, g, 16); box(1.0, 0.18, 0.2, 0x111111, -8.6, 2.8, 2.86, g, false);
+    const pm = canvasTex(64, 64, (c) => { c.fillStyle = '#fff'; c.fillRect(0, 0, 64, 64); c.fillStyle = '#d62828'; c.font = `bold 50px ${JP}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('〒', 32, 34); });
+    texPlane(pm, 0.8, 0.8, g, -8.6, 2.0, 2.87, 0, false); }
   return (t) => { lanterns.forEach((l, i) => l.rotation.z = Math.sin(t * 1.5 + i) * 0.05); };
 };
 defineSet('street', 'day', buildStreet, { wide: { from: [0, 8, 32], to: [0, 6.5, 18], look: [0, 4, -10], look2: [0, 4.5, 2] } });

@@ -1,0 +1,1138 @@
+{
+ "name": "poubelles",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Dans cette rue au Japon, tout le monde sait quoi faire de ses déchets… sauf moi !",
+   "overlay": "OÙ EST LA POUBELLE ?",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      6
+     ],
+     "ry": 0,
+     "act": "think",
+     "face": "surprised",
+     "prop": "can"
+    },
+    {
+     "id": "p0",
+     "style": "salary2",
+     "pos": [
+      -6.5,
+      -3.5715544654397586
+     ],
+     "to": [
+      -6.5,
+      -10.571554465439759
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": "bag"
+    },
+    {
+     "id": "p1",
+     "style": "crowd7",
+     "pos": [
+      5.0,
+      -14.809397763734044
+     ],
+     "to": [
+      5.0,
+      -7.809397763734044
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.7
+    },
+    {
+     "id": "p2",
+     "style": "crowd0",
+     "pos": [
+      -3.0,
+      -5.138514584317155
+     ],
+     "to": [
+      -3.0,
+      1.8614854156828446
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.4,
+     "prop": "bag"
+    },
+    {
+     "id": "p3",
+     "style": "salary2",
+     "pos": [
+      7.0,
+      -12.729417131265446
+     ],
+     "to": [
+      7.0,
+      -19.729417131265446
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.0999999999999996
+    },
+    {
+     "id": "p4",
+     "style": "crowd10",
+     "pos": [
+      -7.0,
+      -8.111577462669107
+     ],
+     "to": [
+      -7.0,
+      -15.111577462669107
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.8,
+     "prop": "bag"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     1,
+     7,
+     21
+    ],
+    "to": [
+     0.5,
+     6.4,
+     17
+    ],
+    "look": [
+     0,
+     4,
+     0
+    ]
+   },
+   "sfx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Je viens de finir ma canette. Je cherche une poubelle… mais il n'y en a nulle part !",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      1,
+      9
+     ],
+     "to": [
+      -1,
+      1
+     ],
+     "move": [
+      0,
+      0.9
+     ],
+     "ry": 180,
+     "ry2": 150,
+     "ryAt": 0.5,
+     "act": "walk",
+     "face": "surprised",
+     "prop": "can"
+    },
+    {
+     "id": "p0",
+     "style": "salary2",
+     "pos": [
+      -6.5,
+      -11.167422923150786
+     ],
+     "to": [
+      -6.5,
+      -18.167422923150788
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": "bag"
+    },
+    {
+     "id": "p1",
+     "style": "crowd9",
+     "pos": [
+      5.0,
+      -5.345397138948002
+     ],
+     "to": [
+      5.0,
+      1.6546028610519983
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.7
+    },
+    {
+     "id": "p2",
+     "style": "crowd2",
+     "pos": [
+      -3.0,
+      -12.140332750371076
+     ],
+     "to": [
+      -3.0,
+      -19.140332750371076
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.4,
+     "prop": "bag"
+    },
+    {
+     "id": "p3",
+     "style": "salary2",
+     "pos": [
+      7.0,
+      -13.762193882323116
+     ],
+     "to": [
+      7.0,
+      -6.762193882323116
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.0999999999999996
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     160,
+     200
+    ],
+    "dist": [
+     11,
+     10
+    ],
+    "height": [
+     4.6,
+     4.8
+    ],
+    "lookY": 4.4
+   },
+   "sfx": [
+    [
+     "whoosh",
+     0.2
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Au Japon, il n'y a presque aucune poubelle dans les rues. Et pourtant, elles sont parmi les plus propres du monde !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      7
+     ],
+     "ry": 0,
+     "act": "shock",
+     "face": "shock",
+     "prop": "can"
+    },
+    {
+     "id": "p0",
+     "style": "salary2",
+     "pos": [
+      -6.5,
+      -6.171010233003077
+     ],
+     "to": [
+      -6.5,
+      -13.171010233003077
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": "bag"
+    },
+    {
+     "id": "p1",
+     "style": "crowd0",
+     "pos": [
+      5.0,
+      -4.893177064382877
+     ],
+     "to": [
+      5.0,
+      -11.893177064382877
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.7
+    },
+    {
+     "id": "p2",
+     "style": "crowd5",
+     "pos": [
+      -3.0,
+      -10.69614683998423
+     ],
+     "to": [
+      -3.0,
+      -17.69614683998423
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.4,
+     "prop": "bag"
+    },
+    {
+     "id": "p3",
+     "style": "salary2",
+     "pos": [
+      7.0,
+      -5.4175994955734605
+     ],
+     "to": [
+      7.0,
+      -12.41759949557346
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.0999999999999996
+    },
+    {
+     "id": "p4",
+     "style": "crowd3",
+     "pos": [
+      -7.0,
+      4.37467313657584
+     ],
+     "to": [
+      -7.0,
+      -2.62532686342416
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.8,
+     "prop": "bag"
+    },
+    {
+     "id": "p5",
+     "style": "crowd8",
+     "pos": [
+      3.0,
+      -11.325078148044271
+     ],
+     "to": [
+      3.0,
+      -4.3250781480442715
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 3.5
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     14,
+     28
+    ],
+    "to": [
+     0,
+     11,
+     22
+    ],
+    "look": [
+     0,
+     3,
+     -20
+    ]
+   },
+   "sfx": [
+    [
+     "bell_shrine",
+     0.1
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Essai numéro un : je pose discrètement ma canette par terre… et une mamie me fixe très, très fort !",
+   "overlay": "ESSAI 1 : RATÉ",
+   "overlay_at": 0.62,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      5
+     ],
+     "ry": -20,
+     "act": "bowhold",
+     "act2": "shock",
+     "act2At": 0.55,
+     "face": "determined",
+     "face2": "shock",
+     "faceAt": 0.55,
+     "prop": "can"
+    },
+    {
+     "id": "mamie",
+     "style": "grandma",
+     "pos": [
+      -4.5,
+      2
+     ],
+     "ry": 60,
+     "act": "idle",
+     "act2": "armscross",
+     "act2At": 0.5,
+     "face": "neutral",
+     "face2": "angry",
+     "faceAt": 0.5
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     25,
+     10
+    ],
+    "dist": [
+     11,
+     9.5
+    ],
+    "height": [
+     4.6,
+     4.8
+    ],
+    "lookY": 4.2,
+    "lookX": -1.5
+   },
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    [
+     "tick",
+     0.2
+    ],
+    [
+     "gasp",
+     0.55
+    ],
+    [
+     "fail",
+     0.64
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "lines": [
+    {
+     "text": "On ne laisse jamais rien par terre, ma petite ! Ramasse ça tout de suite !",
+     "voice": "old",
+     "who": "La mamie"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mamie",
+     "style": "grandma",
+     "pos": [
+      -3.2,
+      4
+     ],
+     "ry": 70,
+     "act": "point",
+     "face": "angry"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0.6,
+      4.6
+     ],
+     "ry": -100,
+     "act": "cry",
+     "face": "cry",
+     "prop": "can"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -2.2,
+     5.6,
+     15
+    ],
+    "to": [
+     -1.6,
+     5.2,
+     12.5
+    ],
+    "look": [
+     -1.3,
+     3.6,
+     4.2
+    ]
+   },
+   "sfx": [
+    [
+     "scratch",
+     0.1
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Essai numéro deux : je trouve une jolie boîte rouge… mais c'est une boîte aux lettres !",
+   "overlay": "ESSAI 2 : RATÉ",
+   "overlay_at": 0.64,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -6.0,
+      2.4
+     ],
+     "ry": -90,
+     "act": "point",
+     "act2": "shock",
+     "act2At": 0.6,
+     "face": "happy",
+     "face2": "shock",
+     "faceAt": 0.6,
+     "prop": "can"
+    },
+    {
+     "id": "poste",
+     "style": "postwoman",
+     "pos": [
+      -4.5,
+      -3
+     ],
+     "to": [
+      -4.5,
+      0.5
+     ],
+     "move": [
+      0,
+      0.55
+     ],
+     "ry": 10,
+     "act": "walk",
+     "act2": "shock",
+     "act2At": 0.6,
+     "face": "neutral",
+     "face2": "angry",
+     "faceAt": 0.6
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0.5,
+     6,
+     15
+    ],
+    "to": [
+     -0.5,
+     5.6,
+     13
+    ],
+    "look": [
+     -6.5,
+     3.2,
+     2.5
+    ]
+   },
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "crash",
+     0.6
+    ],
+    [
+     "fail",
+     0.68
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "lines": [
+    {
+     "text": "Hé ! Ce n'est pas une poubelle ! C'est pour le courrier !",
+     "voice": "high",
+     "who": "La factrice"
+    }
+   ],
+   "actors": [
+    {
+     "id": "poste",
+     "style": "postwoman",
+     "pos": [
+      -3.2,
+      4.2
+     ],
+     "ry": -100,
+     "act": "point",
+     "face": "angry"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -6.2,
+      2.2
+     ],
+     "ry": 70,
+     "act": "facepalm",
+     "face": "sad",
+     "prop": "can"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -2.2,
+     6,
+     19
+    ],
+    "to": [
+     -2.8,
+     5.6,
+     16.5
+    ],
+    "look": [
+     -5.4,
+     3.4,
+     3
+    ]
+   },
+   "sfx": [
+    [
+     "boing",
+     0.1
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "En fait, ici, chacun garde ses déchets dans son sac… et les trie une fois rentré à la maison !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      7
+     ],
+     "ry": 0,
+     "act": "think",
+     "face": "surprised",
+     "prop": "can"
+    },
+    {
+     "id": "p0",
+     "style": "salary2",
+     "pos": [
+      -6.5,
+      -3.857168036823264
+     ],
+     "to": [
+      -6.5,
+      3.142831963176736
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": "bag"
+    },
+    {
+     "id": "p1",
+     "style": "crowd4",
+     "pos": [
+      5.0,
+      -3.867018229207824
+     ],
+     "to": [
+      5.0,
+      -10.867018229207824
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.7
+    },
+    {
+     "id": "p2",
+     "style": "crowd9",
+     "pos": [
+      -3.0,
+      -8.676113810612222
+     ],
+     "to": [
+      -3.0,
+      -1.6761138106122218
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.4,
+     "prop": "bag"
+    },
+    {
+     "id": "p3",
+     "style": "salary2",
+     "pos": [
+      7.0,
+      -0.6621110360975653
+     ],
+     "to": [
+      7.0,
+      -7.662111036097565
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.0999999999999996
+    },
+    {
+     "id": "p4",
+     "style": "crowd7",
+     "pos": [
+      -7.0,
+      -10.305777787874067
+     ],
+     "to": [
+      -7.0,
+      -3.3057777878740673
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.8,
+     "prop": "bag"
+    },
+    {
+     "id": "p5",
+     "style": "crowd0",
+     "pos": [
+      3.0,
+      -9.447687673329789
+     ],
+     "to": [
+      3.0,
+      -16.44768767332979
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 3.5
+    }
+   ],
+   "cam": {
+    "type": "shot",
+    "name": "wide"
+   },
+   "sfx": [
+    [
+     "ding",
+     0.3
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Mais il y a une astuce : à côté des distributeurs automatiques, on trouve souvent une poubelle… rien que pour les canettes et les bouteilles !",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      2,
+      -12
+     ],
+     "to": [
+      6,
+      -23.6
+     ],
+     "move": [
+      0,
+      0.8
+     ],
+     "ry": 160,
+     "ry2": 90,
+     "ryAt": 0.8,
+     "act": "walk",
+     "act2": "idle",
+     "act2At": 0.82,
+     "face": "stars",
+     "prop": "can"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -4,
+     7,
+     -6
+    ],
+    "to": [
+     -2.5,
+     6.4,
+     -14
+    ],
+    "look": [
+     8,
+     3.2,
+     -24
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki",
+     "at": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.8
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Je glisse ma canette dans le bon trou… et voilà ! Victoire !",
+   "overlay": "RÉUSSI !",
+   "overlay_green": true,
+   "overlay_at": 0.5,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      6.0,
+      -23.0
+     ],
+     "ry": 110,
+     "act": "point",
+     "act2": "cheer",
+     "act2At": 0.45,
+     "face": "determined",
+     "face2": "laugh",
+     "faceAt": 0.45
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0.5,
+     6,
+     -33
+    ],
+    "to": [
+     1.5,
+     5.6,
+     -31.5
+    ],
+    "look": [
+     7,
+     3.0,
+     -24
+    ]
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.45
+    },
+    {
+     "type": "sparkle",
+     "target": "yuki",
+     "at": 0.45
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.4
+    ],
+    [
+     "cheer",
+     0.5
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Et pendant la Coupe du monde de football, les supporters japonais ont même nettoyé les tribunes après les matchs !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "crowd": 9,
+     "area": [
+      -7,
+      -2,
+      7,
+      8
+     ],
+     "act": "clean",
+     "face": "happy",
+     "prop": "bag",
+     "styles": [
+      "crowd1",
+      "crowd2",
+      "crowd4",
+      "crowd7",
+      "crowd9",
+      "salary2"
+     ],
+     "seed": 3
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      10
+     ],
+     "ry": 0,
+     "act": "clap",
+     "face": "stars"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     12,
+     26
+    ],
+    "to": [
+     0,
+     10,
+     21
+    ],
+    "look": [
+     0,
+     3,
+     0
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki"
+    }
+   ],
+   "sfx": [
+    [
+     "cheer",
+     0.2
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Au Japon, ta poubelle, c'est ton sac ! Abonne-toi pour la suite de mon voyage !",
+   "overlay": "ABONNE-TOI !",
+   "overlay_at": 0.55,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      -4
+     ],
+     "to": [
+      0,
+      8
+     ],
+     "move": [
+      0,
+      0.7
+     ],
+     "ry": 0,
+     "act": "walk",
+     "act2": "wave",
+     "act2At": 0.72,
+     "face": "laugh",
+     "prop": "bag"
+    },
+    {
+     "id": "mamie",
+     "style": "grandma",
+     "pos": [
+      -4,
+      4
+     ],
+     "ry": 30,
+     "act": "wave",
+     "face": "happy",
+     "showFrom": 0.5
+    },
+    {
+     "id": "p0",
+     "style": "salary2",
+     "pos": [
+      -6.5,
+      5.374358547938215
+     ],
+     "to": [
+      -6.5,
+      -1.6256414520617852
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": "bag"
+    },
+    {
+     "id": "p1",
+     "style": "crowd8",
+     "pos": [
+      5.0,
+      -2.616295820118122
+     ],
+     "to": [
+      5.0,
+      -9.616295820118122
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.7
+    },
+    {
+     "id": "p2",
+     "style": "crowd1",
+     "pos": [
+      -3.0,
+      -9.155770954234534
+     ],
+     "to": [
+      -3.0,
+      -16.155770954234534
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.4,
+     "prop": "bag"
+    },
+    {
+     "id": "p3",
+     "style": "salary2",
+     "pos": [
+      7.0,
+      -11.696148224256428
+     ],
+     "to": [
+      7.0,
+      -18.696148224256426
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.0999999999999996
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -10,
+     8
+    ],
+    "dist": [
+     13,
+     11
+    ],
+    "height": [
+     5,
+     4.8
+    ],
+    "lookY": 4.5
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.6
+    ]
+   ],
+   "fov": 60
+  }
+ ]
+}
