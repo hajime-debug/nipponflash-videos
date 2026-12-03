@@ -1,14 +1,40 @@
 {
  "_info": "Planning NipponFlash : une entrée par jour (publication à 18:00 Europe/Brussels). youtube/tiktok = scheduled (programmé, confirmé à l'envoi) | probable (non vérifiable via vidIQ) | pending (pas encore envoyé) | failed. vidIQ n'affiche plus la date YouTube après l'envoi : ce fichier fait foi.",
  "days": {
-  "2026-12-03": {"video": "poubelles", "file": "videos/poubelles.mp4", "postId": "4f71d7c6-2a56-4d0d-b902-ecb30def1171",
-                 "tiktok": "scheduled", "youtube": "scheduled", "youtubeUrl": "https://www.youtube.com/watch?v=dI5xXr6Di28"},
-  "2026-12-04": {"video": "salut", "file": "videos/salut.mp4", "postId": "eb24aa06-5777-4630-b709-b6847d1e5353",
-                 "tiktok": "scheduled", "youtube": "pending",
-                 "note": "Quota YouTube vidIQ (3/jour) atteint le 2/12 : publier la destination YouTube 54337afb-40b0-434a-a2cb-fb57978ff350 après 08:00 UTC le 3/12."},
-  "2026-12-05": {"video": "noel", "postId": "29c200fe-78a7-4e72-b2d6-e0e3f538dc0d",
-                 "tiktok": "scheduled", "youtube": "probable", "youtubeUrl": "https://www.youtube.com/watch?v=vtxQwPPCGZ0"},
-  "2026-12-06": {"video": "konbini", "file": "videos/konbini.mp4", "postId": "230767ea-abe9-4ce6-ab88-dc84d3082776",
-                 "tiktok": "scheduled", "youtube": "probable", "youtubeUrl": "https://www.youtube.com/watch?v=kKuQB4kMqOE"}
+  "2026-12-03": {
+   "video": "poubelles",
+   "file": "videos/poubelles.mp4",
+   "postId": "4f71d7c6-2a56-4d0d-b902-ecb30def1171",
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=dI5xXr6Di28"
+  },
+  "2026-12-04": {
+   "video": "salut",
+   "file": "videos/salut.mp4",
+   "postId": "eb24aa06-5777-4630-b709-b6847d1e5353",
+   "tiktok": "scheduled",
+   "youtube": "pending",
+   "note": "Quota YouTube vidIQ (3/jour) encore atteint le 3/12 à 00:10 UTC : réouverture 2026-12-03T08:00Z. publishAt YouTube remis à 2026-12-04 18:00 Europe/Brussels (était vide). Rappel programmé à 08:20 UTC pour publier la destination 54337afb-40b0-434a-a2cb-fb57978ff350.",
+   "publicationIds": {
+    "youtube": "54337afb-40b0-434a-a2cb-fb57978ff350",
+    "tiktok": "90dfc2c4-63cd-428f-8f1c-f57ed5c4a859"
+   }
+  },
+  "2026-12-05": {
+   "video": "noel",
+   "postId": "29c200fe-78a7-4e72-b2d6-e0e3f538dc0d",
+   "tiktok": "scheduled",
+   "youtube": "probable",
+   "youtubeUrl": "https://www.youtube.com/watch?v=vtxQwPPCGZ0"
+  },
+  "2026-12-06": {
+   "video": "konbini",
+   "file": "videos/konbini.mp4",
+   "postId": "230767ea-abe9-4ce6-ab88-dc84d3082776",
+   "tiktok": "scheduled",
+   "youtube": "probable",
+   "youtubeUrl": "https://www.youtube.com/watch?v=kKuQB4kMqOE"
+  }
  }
 }
