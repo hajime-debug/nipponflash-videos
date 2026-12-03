@@ -14,12 +14,12 @@
    "file": "videos/salut.mp4",
    "postId": "eb24aa06-5777-4630-b709-b6847d1e5353",
    "tiktok": "scheduled",
-   "youtube": "pending",
-   "note": "Quota YouTube vidIQ (3/jour) encore atteint le 3/12 à 00:10 UTC : réouverture 2026-12-03T08:00Z. publishAt YouTube remis à 2026-12-04 18:00 Europe/Brussels (était vide). Rappel programmé à 08:20 UTC pour publier la destination 54337afb-40b0-434a-a2cb-fb57978ff350.",
+   "youtube": "scheduled",
    "publicationIds": {
     "youtube": "54337afb-40b0-434a-a2cb-fb57978ff350",
     "tiktok": "90dfc2c4-63cd-428f-8f1c-f57ed5c4a859"
-   }
+   },
+   "youtubeUrl": "https://www.youtube.com/watch?v=YQRb0T2K5uY"
   },
   "2026-12-05": {
    "video": "noel",
