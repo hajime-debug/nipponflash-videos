@@ -196,6 +196,7 @@ function makeProps(arm) {
   { const o = g('towel'); box(1.1, 0.35, 0.8, 0xffffff, 0, 0.1, 0.8, o); box(1.12, 0.1, 0.82, 0x3b6fd4, 0, 0.2, 0.8, o, false); }
   { const o = g('can'); cyl(0.28, 0.28, 0.75, 0x1d9bf0, 0, 0.2, 0.7, o, 12); cyl(0.29, 0.29, 0.12, 0xdddddd, 0, 0.6, 0.7, o, 12, false); }
   { const o = g('trash'); box(0.35, 0.12, 0.25, 0xe8e2d0, 0, 0.0, 0.7, o); box(0.3, 0.3, 0.3, 0xffffff, 0, 0.15, 0.75, o, false); }
+  { const o = g('bill'); box(1.0, 0.04, 0.5, 0xd8e4c4, 0, 0, 0.8, o); box(0.3, 0.05, 0.3, 0x9c7a4a, 0.25, 0.01, 0.8, o, false); box(0.12, 0.05, 0.4, 0x6b8f5e, -0.3, 0.01, 0.8, o, false); }
   { const o = g('gift'); box(0.9, 0.8, 0.9, 0xe11d48, 0, 0, 0.7, o); box(0.95, 0.15, 0.2, 0xffd60a, 0, 0.2, 0.7, o, false); box(0.2, 0.15, 0.95, 0xffd60a, 0, 0.2, 0.7, o, false); }
   return P;
 }

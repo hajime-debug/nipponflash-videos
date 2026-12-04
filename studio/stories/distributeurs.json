@@ -1,0 +1,809 @@
+{
+ "name": "distributeurs",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "set": "street",
+   "text": "Dans cette rue au Japon, tout le monde sait se servir des distributeurs… sauf moi !",
+   "overlay": "LES DISTRIBUTEURS",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      5.4,
+      -23.5
+     ],
+     "ry": 200,
+     "act": "think",
+     "face": "surprised"
+    },
+    {
+     "id": "p0",
+     "style": "salary2",
+     "pos": [
+      -6.5,
+      -18.118900582426384
+     ],
+     "to": [
+      -6.5,
+      -25.118900582426384
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": null
+    },
+    {
+     "id": "p1",
+     "style": "crowd6",
+     "pos": [
+      -3.0,
+      -16.429033639648097
+     ],
+     "to": [
+      -3.0,
+      -9.429033639648097
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.7,
+     "prop": "can"
+    },
+    {
+     "id": "p2",
+     "style": "crowd11",
+     "pos": [
+      -5.0,
+      -9.346525771223941
+     ],
+     "to": [
+      -5.0,
+      -2.3465257712239413
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.4,
+     "prop": null
+    },
+    {
+     "id": "p3",
+     "style": "salary2",
+     "pos": [
+      -1.5,
+      -10.877698381881318
+     ],
+     "to": [
+      -1.5,
+      -17.877698381881316
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.0999999999999996,
+     "prop": "can"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     2.0,
+     6.4,
+     -33
+    ],
+    "to": [
+     2.6,
+     6.0,
+     -31
+    ],
+    "look": [
+     7.6,
+     3.8,
+     -21.5
+    ]
+   },
+   "sfx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Il y en a partout : au coin des rues, devant les maisons, et même au milieu de nulle part.",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      2
+     ],
+     "ry": 0,
+     "act": "walk",
+     "to": [
+      0,
+      8
+     ],
+     "face": "happy"
+    },
+    {
+     "id": "p0",
+     "style": "salary2",
+     "pos": [
+      -6.5,
+      -15.240707458162174
+     ],
+     "to": [
+      -6.5,
+      -22.240707458162174
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": null
+    },
+    {
+     "id": "p1",
+     "style": "crowd8",
+     "pos": [
+      -3.0,
+      -12.600896669038415
+     ],
+     "to": [
+      -3.0,
+      -5.6008966690384145
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.7,
+     "prop": "can"
+    },
+    {
+     "id": "p2",
+     "style": "crowd1",
+     "pos": [
+      -5.0,
+      -7.485593917838919
+     ],
+     "to": [
+      -5.0,
+      -14.48559391783892
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.4,
+     "prop": null
+    },
+    {
+     "id": "p3",
+     "style": "salary2",
+     "pos": [
+      -1.5,
+      -7.888009397213462
+     ],
+     "to": [
+      -1.5,
+      -0.8880093972134624
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.0999999999999996,
+     "prop": "can"
+    },
+    {
+     "id": "p4",
+     "style": "crowd11",
+     "pos": [
+      -6.5,
+      -14.812919713439847
+     ],
+     "to": [
+      -6.5,
+      -21.812919713439847
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.8,
+     "prop": null
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     14,
+     30
+    ],
+    "to": [
+     0,
+     11,
+     22
+    ],
+    "look": [
+     0,
+     3,
+     -30
+    ]
+   },
+   "sfx": [
+    [
+     "whoosh",
+     0.2
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Au Japon, il y a environ deux millions six cent mille distributeurs. À peu près un pour cinquante habitants !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      5.6,
+      -23.0
+     ],
+     "ry": 200,
+     "act": "shock",
+     "face": "shock"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -3,
+     9.5,
+     -37
+    ],
+    "to": [
+     -2,
+     9,
+     -34.5
+    ],
+    "look": [
+     8,
+     3.6,
+     -21.5
+    ]
+   },
+   "sfx": [
+    [
+     "bell_shrine",
+     0.1
+    ],
+    [
+     "ding",
+     0.5
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "J'ai soif. J'appuie au hasard sur une canette…",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      6.4,
+      -21.6
+     ],
+     "ry": 90,
+     "act": "point",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     3.2,
+     6.0,
+     -31
+    ],
+    "to": [
+     3.6,
+     5.8,
+     -29.8
+    ],
+    "look": [
+     7.4,
+     4.0,
+     -21.8
+    ]
+   },
+   "sfx": [
+    [
+     "tick",
+     0.4
+    ],
+    [
+     "pop",
+     0.7
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Essai numéro un : elle est brûlante ! C'était du café chaud !",
+   "overlay": "ESSAI 1 : RATÉ",
+   "overlay_at": 0.45,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      6.2,
+      -21.2
+     ],
+     "ry": 210,
+     "act": "shock",
+     "act2": "cry",
+     "act2At": 0.4,
+     "face": "happy",
+     "face2": "cry",
+     "faceAt": 0.4,
+     "prop": "can"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     3.0,
+     5.7,
+     -29
+    ],
+    "to": [
+     3.5,
+     5.5,
+     -27.8
+    ],
+    "look": [
+     6.4,
+     4.3,
+     -21.2
+    ]
+   },
+   "fx": [
+    "shake",
+    {
+     "type": "steam",
+     "at": [
+      5.9,
+      4.6,
+      -21.8
+     ],
+     "n": 8
+    }
+   ],
+   "sfx": [
+    [
+     "crash",
+     0.4
+    ],
+    [
+     "fail",
+     0.48
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Essai numéro deux : une autre canette… encore plus chaude ! Une soupe de maïs !",
+   "overlay": "ESSAI 2 : RATÉ",
+   "overlay_at": 0.55,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      6.2,
+      -21.2
+     ],
+     "ry": 210,
+     "act": "think",
+     "act2": "jump",
+     "act2At": 0.5,
+     "face": "determined",
+     "face2": "shock",
+     "faceAt": 0.5,
+     "prop": "can"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     3.6,
+     6.4,
+     -31
+    ],
+    "to": [
+     4.0,
+     6.1,
+     -29.8
+    ],
+    "look": [
+     6.4,
+     4.3,
+     -21.2
+    ]
+   },
+   "fx": [
+    "shake",
+    {
+     "type": "steam",
+     "at": [
+      5.9,
+      4.6,
+      -21.8
+     ],
+     "n": 10
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.5
+    ],
+    [
+     "fail",
+     0.58
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Le secret ? Sous chaque boisson, il y a une étiquette. Rouge : c'est chaud. Bleu : c'est froid !",
+   "overlay": "ROUGE = CHAUD · BLEU = FROID",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      6.0,
+      -23.0
+     ],
+     "ry": 200,
+     "act": "think",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     2.0,
+     6.4,
+     -33
+    ],
+    "to": [
+     2.6,
+     6.0,
+     -31
+    ],
+    "look": [
+     7.6,
+     3.8,
+     -21.5
+    ]
+   },
+   "sfx": [
+    [
+     "ding",
+     0.3
+    ],
+    [
+     "ding",
+     0.65
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Je choisis une étiquette bleue… Enfin, une boisson bien fraîche !",
+   "overlay": "RÉUSSI !",
+   "overlay_green": true,
+   "overlay_at": 0.5,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      6.2,
+      -21.2
+     ],
+     "ry": 210,
+     "act": "point",
+     "act2": "cheer",
+     "act2At": 0.45,
+     "face": "happy",
+     "face2": "laugh",
+     "faceAt": 0.45,
+     "prop": "can"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     2.4,
+     6.0,
+     -29.5
+    ],
+    "to": [
+     3.0,
+     5.6,
+     -28
+    ],
+    "look": [
+     6.4,
+     4.3,
+     -21.2
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki",
+     "at": 0.5
+    },
+    {
+     "type": "confetti",
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.5
+    ],
+    [
+     "cheer",
+     0.55
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Et en hiver, une même machine vend souvent du chaud et du froid. Pratique !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      5.4,
+      -23.4
+     ],
+     "ry": 200,
+     "act": "thumbs",
+     "face": "laugh",
+     "prop": "can"
+    },
+    {
+     "id": "p0",
+     "style": "salary2",
+     "pos": [
+      -6.5,
+      -8.893238827336718
+     ],
+     "to": [
+      -6.5,
+      -15.893238827336718
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": null
+    },
+    {
+     "id": "p1",
+     "style": "crowd11",
+     "pos": [
+      -3.0,
+      -13.209515208966765
+     ],
+     "to": [
+      -3.0,
+      -6.209515208966765
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.7,
+     "prop": "can"
+    },
+    {
+     "id": "p2",
+     "style": "crowd4",
+     "pos": [
+      -5.0,
+      -19.484481587958904
+     ],
+     "to": [
+      -5.0,
+      -26.484481587958904
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.4,
+     "prop": null
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     2.0,
+     6.4,
+     -33
+    ],
+    "to": [
+     2.6,
+     6.0,
+     -31
+    ],
+    "look": [
+     7.6,
+     3.8,
+     -21.5
+    ]
+   },
+   "sfx": [
+    [
+     "ding",
+     0.3
+    ]
+   ],
+   "fov": 60
+  },
+  {
+   "set": "street",
+   "text": "Dans cette rue, tout le monde sait choisir sa boisson… même moi ! Abonne-toi pour la suite !",
+   "overlay": "ABONNE-TOI !",
+   "overlay_at": 0.55,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      -4
+     ],
+     "to": [
+      0,
+      8
+     ],
+     "move": [
+      0,
+      0.6
+     ],
+     "ry": 0,
+     "act": "walk",
+     "act2": "wave",
+     "act2At": 0.65,
+     "face": "laugh",
+     "prop": "can"
+    },
+    {
+     "id": "p0",
+     "style": "salary2",
+     "pos": [
+      -6.5,
+      -15.919294531141121
+     ],
+     "to": [
+      -6.5,
+      -8.919294531141121
+     ],
+     "ry": 0,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.0,
+     "prop": null
+    },
+    {
+     "id": "p1",
+     "style": "crowd1",
+     "pos": [
+      -3.0,
+      -17.726043824284528
+     ],
+     "to": [
+      -3.0,
+      -24.726043824284528
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 0.7,
+     "prop": "can"
+    },
+    {
+     "id": "p2",
+     "style": "crowd6",
+     "pos": [
+      -5.0,
+      -18.46666517508645
+     ],
+     "to": [
+      -5.0,
+      -25.46666517508645
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 1.4,
+     "prop": null
+    },
+    {
+     "id": "p3",
+     "style": "salary2",
+     "pos": [
+      -1.5,
+      -5.397247180459546
+     ],
+     "to": [
+      -1.5,
+      -12.397247180459546
+     ],
+     "ry": 180,
+     "act": "walk",
+     "face": "neutral",
+     "phase": 2.0999999999999996,
+     "prop": "can"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -10,
+     8
+    ],
+    "dist": [
+     13,
+     11
+    ],
+    "height": [
+     5,
+     4.8
+    ],
+    "lookY": 4.5
+   },
+   "fx": [
+    {
+     "type": "confetti",
+     "at": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.6
+    ]
+   ],
+   "fov": 60
+  }
+ ]
+}

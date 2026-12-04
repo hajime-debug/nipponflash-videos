@@ -5,10 +5,14 @@ cd /home/claude/studio
 curl -s -o /dev/null http://localhost:8765/scene2.html || { nohup python3 -m http.server 8765 >/dev/null 2>&1 & sleep 1.5; }
 N=$1; S=stories/$N.json; B=build_$N
 mkdir -p $B out
-# Voix : Chatterbox (naturelle, venv /home/claude/cbx) si possible, sinon Kokoro (tts2.py)
-CBX=${CBX:-/home/claude/cbx/bin/python}
+# Voix (NF_TTS) : pocket = voix C Estelle (défaut, venv /home/claude/ptts) | vidiq = voix ElevenLabs déjà
+# téléchargée dans $B/vidiq/ (voir tts_vidiq.py) | chatterbox | kokoro. Repli automatique vers Kokoro.
+PTTS=${PTTS:-/home/claude/ptts/bin/python}; CBX=${CBX:-/home/claude/cbx/bin/python}; MODE=${NF_TTS:-pocket}
 if [ ! -f $B/timings.json ]; then
-  if [ -x "$CBX" ] && "$CBX" tts3.py $S $B; then echo "VOIX: chatterbox"; else echo "VOIX: kokoro (repli)"; python3 tts2.py $S $B; fi
+  if [ "$MODE" = vidiq ] && python3 tts_vidiq.py $S $B; then echo "VOIX: vidiq (ElevenLabs)"
+  elif [ "$MODE" = pocket ] && [ -x "$PTTS" ] && "$PTTS" tts4.py $S $B; then echo "VOIX: pocket (Estelle)"
+  elif [ "$MODE" = chatterbox ] && [ -x "$CBX" ] && "$CBX" tts3.py $S $B; then echo "VOIX: chatterbox"
+  else echo "VOIX: kokoro (repli)"; python3 tts2.py $S $B; fi
 fi
 python3 audio2.py $S $B
 python3 subs2.py $S $B
