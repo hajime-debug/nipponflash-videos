@@ -5,7 +5,11 @@ cd /home/claude/studio
 curl -s -o /dev/null http://localhost:8765/scene2.html || { nohup python3 -m http.server 8765 >/dev/null 2>&1 & sleep 1.5; }
 N=$1; S=stories/$N.json; B=build_$N
 mkdir -p $B out
-[ -f $B/timings.json ] || python3 tts2.py $S $B
+# Voix : Chatterbox (naturelle, venv /home/claude/cbx) si possible, sinon Kokoro (tts2.py)
+CBX=${CBX:-/home/claude/cbx/bin/python}
+if [ ! -f $B/timings.json ]; then
+  if [ -x "$CBX" ] && "$CBX" tts3.py $S $B; then echo "VOIX: chatterbox"; else echo "VOIX: kokoro (repli)"; python3 tts2.py $S $B; fi
+fi
 python3 audio2.py $S $B
 python3 subs2.py $S $B
 node render2.js $S $B full 2>&1 | grep -v "GL Driver\|GPU stall"
