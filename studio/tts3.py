@@ -35,7 +35,7 @@ VOICES = {
 # extrait de référence partagé : plusieurs « voix » peuvent cloner la même personne
 REF_OF = {"excited": "narr", "whisper": "narr", "high": "narr"}
 REF_TEXT = "Bonjour ! Aujourd'hui je vais te raconter une histoire incroyable sur le Japon. Tu ne vas pas y croire, écoute bien."
-VOICE_DIR = os.path.join(HERE, "voices")
+VOICE_DIR = os.environ.get("NF_VOICE_DIR", os.path.join(HERE, "voices"))
 os.makedirs(VOICE_DIR, exist_ok=True)
 
 
