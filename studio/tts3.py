@@ -57,6 +57,40 @@ def trim(s, thr=0.01):
     return s[a:b]
 
 
+# Contrôle anti-répétition : Chatterbox répète parfois la fin d'une phrase.
+# On retranscrit chaque réplique (faster-whisper) et on coupe juste après le dernier mot attendu.
+import re, unicodedata, difflib, librosa
+try:
+    from faster_whisper import WhisperModel
+    ASR = WhisperModel("small", device="cpu", compute_type="int8")
+except Exception as e:
+    print("ASR indisponible, pas de contrôle anti-répétition:", e); ASR = None
+
+
+def _norm(w):
+    w = unicodedata.normalize("NFD", w.lower())
+    return re.sub(r"[^a-z0-9]", "", "".join(c for c in w if unicodedata.category(c) != "Mn"))
+
+
+def cut_repeats(s, text):
+    if ASR is None: return s
+    exp = [w for w in map(_norm, re.split(r"[\s'’-]+", text)) if w]
+    if len(exp) < 3: return s
+    segs, _ = ASR.transcribe(librosa.resample(s, orig_sr=SR, target_sr=16000), language="fr", word_timestamps=True)
+    words = [(_norm(w.word), w.end) for sg in segs for w in sg.words]
+    words = [(w, e) for w, e in words if w]
+    last, prev = exp[-1], exp[-2]
+    for i, (w, e) in enumerate(words):
+        if i + 1 < 0.6 * len(exp): continue
+        if difflib.SequenceMatcher(None, w, last).ratio() >= 0.75 or (i and words[i - 1][0] == prev and len(last) <= 2):
+            end = int(min(len(s), (e + 0.12) * SR))
+            if len(s) - end > 0.35 * SR:
+                print(f"   coupe répétition: {len(s)/SR:.2f}s -> {end/SR:.2f}s")
+                f = min(int(0.03 * SR), end); s = s[:end].copy(); s[-f:] *= np.linspace(1, 0, f)
+            return s
+    return s
+
+
 CHAIN = "highpass=f=80,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=1.5"
 EXTRA = {"whisper": ",volume=0.8,highpass=f=300", "robot": ",aecho=0.8:0.6:12:0.5"}
 _conds = {}
@@ -70,7 +104,7 @@ def synth(text, voice):
         _conds["cur"] = (ref, ex)
     with torch.inference_mode():
         w = model.generate(text, language_id="fr", exaggeration=ex, cfg_weight=cfg, temperature=temp)
-    s = trim(w.squeeze(0).cpu().numpy().astype(np.float32))
+    s = trim(cut_repeats(trim(w.squeeze(0).cpu().numpy().astype(np.float32)), text))
     a, b = os.path.join(out, "_a.wav"), os.path.join(out, "_b.wav")
     sf.write(a, s, SR)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", a, "-af", CHAIN + EXTRA.get(voice, "") + f",aresample={SR}", "-ac", "1", b], check=True)
