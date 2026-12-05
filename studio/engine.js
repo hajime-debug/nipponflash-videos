@@ -189,6 +189,7 @@ function makeProps(arm) {
   { const o = g('bowl'); cyl(0.75, 0.45, 0.6, 0xb3261e, 0, 0.25, 0.5, o, 14); cyl(0.68, 0.68, 0.05, 0xc98a3a, 0, 0.55, 0.5, o, 14, false); }
   { const o = g('star'); const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: iconTex('★', '#ffd60a'), transparent: true })); s.scale.set(1.4, 1.4, 1); s.position.set(0, 0.6, 0.6); o.add(s); }
   { const o = g('onigiri'); box(0.9, 0.9, 0.5, 0xffffff, 0, 0.2, 0.6, o); box(0.9, 0.45, 0.52, 0x14291d, 0, -0.05, 0.6, o, false); }
+  { const o = g('dango'); box(0.08, 0.08, 2.4, 0xd9b07a, 0, 0, 0.9, o); [[0xf9a8c9, 1.6], [0xffffff, 1.05], [0x86c06c, 0.5]].forEach(([c, z]) => { const m = new THREE.Mesh(new THREE.SphereGeometry(0.3, 10, 8), mat(c)); m.position.set(0, 0, z); o.add(m); }); }
   { const o = g('bag'); box(0.9, 1.1, 0.5, 0xf5f7fa, 0, -0.2, 0.2, o); box(0.5, 0.5, 0.1, 0x22a06b, 0, -0.1, 0.48, o, false); box(0.1, 0.5, 0.1, 0xf5f7fa, 0, 0.55, 0.2, o, false); }
   { const o = g('bucket'); cyl(0.55, 0.42, 0.9, 0xd62828, 0, 0.2, 0.7, o, 12); cyl(0.57, 0.57, 0.14, 0xffffff, 0, 0.7, 0.7, o, 12, false); cyl(0.4, 0.4, 0.12, 0xc98a3a, 0, 0.84, 0.7, o, 8, false); }
   { const o = g('cake'); box(1.1, 0.5, 1.1, 0xffe9d6, 0, 0, 0.7, o); box(1.15, 0.12, 1.15, 0xffffff, 0, 0.3, 0.7, o, false); box(0.25, 0.25, 0.25, 0xe11d48, 0, 0.5, 0.7, o, false); }
@@ -281,6 +282,7 @@ function act(ch, name, t, sp = 1) {
   }
   const { legs, arms, upper, head, hips, body } = ch; const s = Math.sin(T * 8);
   if (name.startsWith('sit+')) { act(ch, name.slice(4), t, sp); legs[0].rotation.x = -1.5; legs[1].rotation.x = -1.5; hips.position.y = 2; return; }
+  if (name.startsWith('walk+')) { act(ch, name.slice(5), t, sp); legs[0].rotation.x = s * 0.7; legs[1].rotation.x = -s * 0.7; hips.position.y = 2 + Math.abs(Math.cos(T * 8)) * 0.12; return; }
   if (name.startsWith('floor+')) { act(ch, name.slice(6), t, sp); legs[0].rotation.x = -1.5; legs[1].rotation.x = -1.5; body.position.y = -1.5; return; }
   switch (name) {
     case 'coverears': arms[0].rotation.z = -2.5; arms[1].rotation.z = 2.5; arms[0].rotation.x = -0.4; arms[1].rotation.x = -0.4; upper.rotation.z = Math.sin(T * 18) * 0.05; head.rotation.x = 0.15; break;
