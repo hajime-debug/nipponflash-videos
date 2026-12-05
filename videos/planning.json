@@ -65,6 +65,19 @@
    "tiktok": "scheduled",
    "youtube": "probable",
    "youtubeUrl": "https://www.youtube.com/watch?v=kKuQB4kMqOE"
+  },
+  "2026-12-07": {
+   "video": "tabearuki",
+   "file": "videos/tabearuki.mp4",
+   "voice": "pocket",
+   "postId": "7d558115-a556-4d7e-8ca0-5ce8a079107e",
+   "publicationIds": {
+    "youtube": "b3c188a8-aa4c-4b6b-9b46-c0ec314d065a",
+    "tiktok": "c2799546-d9b7-4099-a22d-76ad5b716995"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=c1iTojhOLE0"
   }
  },
  "vidiqVoiceWeeks": {
