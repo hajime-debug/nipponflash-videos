@@ -78,6 +78,19 @@
    "tiktok": "scheduled",
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=c1iTojhOLE0"
+  },
+  "2026-12-08": {
+   "video": "kyushoku",
+   "file": "videos/kyushoku.mp4",
+   "voice": "pocket",
+   "postId": "fee9dc90-0b28-42c1-829e-6c69f54f01b4",
+   "publicationIds": {
+    "youtube": "d5ffed7d-31e7-47cb-9371-4ceaa28e4cbc",
+    "tiktok": "8ff0812d-4e36-444f-be40-2cab0c56f8e2"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=Z2w77uWlq_c"
   }
  },
  "vidiqVoiceWeeks": {
