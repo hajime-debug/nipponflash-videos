@@ -174,6 +174,9 @@ Object.assign(STYLES, {
   yuki_coat: { shirt: 0xd62828, sleeves: 0xd62828, pants: 0x2b3a67, hair: 0x2a1a14, bangs: true, long: true, shoes: 0xffffff, collar: 0xffffff },
   clerk: { shirt: 0x16a34a, sleeves: 0x16a34a, pants: 0x2b2b2b, hair: 0x2a1a14, apron: 0xffffff, cap: 0x16a34a, shoes: 0x222222 },
   salary2: { shirt: 0xe8eef7, sleeves: 0x2c3e66, pants: 0x2c3e66, tie: 0x2a9d8f, hair: 0x111111, shoes: 0x111111 },
+  toban: { shirt: 0xffffff, sleeves: 0xffffff, pants: 0x1f2a5a, hair: 0x111111, cap: 0xffffff, shoes: 0xffffff },
+  toban_f: { shirt: 0xffffff, sleeves: 0xffffff, pants: SKIN, skirt: 0x1f2a5a, hair: 0x1a1210, long: true, bangs: true, cap: 0xffffff, shoes: 0xffffff },
+  yuki_toban: { shirt: 0xffffff, sleeves: 0xffffff, pants: SKIN, skirt: 0x1f2a5a, hair: 0x2a1a14, long: true, bangs: true, cap: 0xffffff, shoes: 0xffffff, stripe: 0xffc928 },
   santa: { shirt: 0xd62828, sleeves: 0xd62828, pants: 0xd62828, hair: 0xffffff, beard: true, belt: 0x111111, shoes: 0x111111, hands: 0xffffff }
 });
 CROWD.forEach((c, i) => STYLES['crowd' + i] = { ...c, shoes: 0x222222 });
@@ -199,6 +202,10 @@ function makeProps(arm) {
   { const o = g('trash'); box(0.35, 0.12, 0.25, 0xe8e2d0, 0, 0.0, 0.7, o); box(0.3, 0.3, 0.3, 0xffffff, 0, 0.15, 0.75, o, false); }
   { const o = g('bill'); box(1.0, 0.04, 0.5, 0xd8e4c4, 0, 0, 0.8, o); box(0.3, 0.05, 0.3, 0x9c7a4a, 0.25, 0.01, 0.8, o, false); box(0.12, 0.05, 0.4, 0x6b8f5e, -0.3, 0.01, 0.8, o, false); }
   { const o = g('gift'); box(0.9, 0.8, 0.9, 0xe11d48, 0, 0, 0.7, o); box(0.95, 0.15, 0.2, 0xffd60a, 0, 0.2, 0.7, o, false); box(0.2, 0.15, 0.95, 0xffd60a, 0, 0.2, 0.7, o, false); }
+  { const o = g('tray'); box(1.6, 0.08, 1.1, 0x8fb8d8, 0, 0, 0.8, o); cyl(0.3, 0.22, 0.28, 0xffffff, -0.4, 0.17, 0.6, o, 10, false); cyl(0.3, 0.22, 0.28, 0xe8a33d, 0.4, 0.17, 0.6, o, 10, false); box(0.28, 0.5, 0.28, 0xffffff, 0.45, 0.29, 1.15, o, false); box(0.29, 0.14, 0.29, 0x3b82f6, 0.45, 0.4, 1.15, o, false); }
+  { const o = g('ladle'); box(0.09, 0.09, 2.0, 0xc0c6cc, 0, 0.1, 0.9, o); const c = cyl(0.32, 0.22, 0.25, 0xc0c6cc, 0, 0.0, 1.95, o, 10, false); }
+  { const o = g('pot'); cyl(0.75, 0.7, 1.1, 0xc0c6cc, 0, -0.2, 0.9, o, 14); cyl(0.78, 0.78, 0.1, 0x9aa1a8, 0, 0.38, 0.9, o, 14, false); }
+  { const o = g('milk'); box(0.4, 0.75, 0.4, 0xffffff, 0, 0.2, 0.7, o); box(0.41, 0.2, 0.41, 0x3b82f6, 0, 0.45, 0.7, o, false); }
   return P;
 }
 
@@ -489,6 +496,18 @@ defineSet('classroom', 'indoor', (g) => {
   box(5, 3, 2.2, 0x8b5a2b, 0, 1.5, -7, g); box(5.4, 0.25, 2.6, 0x6e4420, 0, 3.1, -7, g);
   DESKS.forEach(([x, z]) => { box(2.4, 0.2, 1.7, 0xd8b98a, x, 3.0, z, g); for (const dx of [-1, 1]) box(0.15, 2.9, 0.15, 0x888888, x + dx, 1.45, z, g, false); box(2.0, 1.0, 1.4, 0x888888, x, 2.4, z, g, false);
     box(1.8, 0.18, 1.6, 0xc99b63, x, 1.9, z + 1.6, g); box(1.8, 1.8, 0.18, 0xc99b63, x, 2.9, z + 2.35, g); });
+  { // kyushoku : tableau 給食当番, table de service, plateaux sur les bureaux (affichés si sc.board === 'kyushoku' / sc.trays)
+    const bk = canvasTex(1024, 384, (c) => { c.fillStyle = '#1f4d3a'; c.fillRect(0, 0, 1024, 384); c.fillStyle = 'rgba(255,255,255,0.92)'; c.font = `bold 78px ${JP}`; c.fillText('きゅうしょく', 40, 140); c.font = `bold 60px ${JP}`; c.fillText('給食当番', 80, 260); c.fillText('いただきます', 590, 300);
+      c.fillStyle = '#ffd166'; c.font = `bold 56px ${JP}`; c.fillText('ごはん・みそしる', 560, 120); c.fillText('ぎゅうにゅう', 620, 200); });
+    const bkp = texPlane(bk, 14.4, 5.2, g, 0, 5.6, -9.44, 0, true); bkp.visible = false; g.userData.boardK = bkp;
+    const st = new THREE.Group(); st.visible = false; g.add(st); g.userData.serveTable = st;
+    box(6, 0.25, 2.2, 0xe5e7eb, -7, 3.0, -6.6, st); for (const dx of [-2.7, 2.7]) for (const dz of [-0.9, 0.9]) box(0.15, 2.9, 0.15, 0x888888, -7 + dx, 1.45, -6.6 + dz, st, false);
+    cyl(0.85, 0.8, 1.2, 0xc0c6cc, -8.8, 3.7, -6.6, st, 14); cyl(0.88, 0.88, 0.1, 0x9aa1a8, -8.8, 4.32, -6.6, st, 14, false);
+    cyl(0.85, 0.8, 1.2, 0xc0c6cc, -6.9, 3.7, -6.6, st, 14); box(1.5, 0.7, 1.4, 0x9aa1a8, -5.0, 3.45, -6.6, st);
+    for (let k = 0; k < 6; k++) box(0.35, 0.65, 0.35, 0xffffff, -9.4 + k * 0.45, 3.45, -5.7, st, false);
+    const tr = new THREE.Group(); tr.visible = false; g.add(tr); g.userData.trays = tr;
+    DESKS.forEach(([x, z]) => { box(1.6, 0.08, 1.1, 0x8fb8d8, x, 3.15, z + 0.1, tr, false); cyl(0.3, 0.22, 0.28, 0xffffff, x - 0.4, 3.32, z, tr, 10, false); cyl(0.3, 0.22, 0.28, 0xe8a33d, x + 0.4, 3.32, z, tr, 10, false); box(0.28, 0.5, 0.28, 0xffffff, x + 0.55, 3.45, z + 0.5, tr, false); });
+  }
   for (let k = 0; k < 4; k++) box(2.2, 7, 1.8, 0x9aa5b1, 11.8, 3.5, 3 + k * 2.3, g);
   for (let k = 0; k < 4; k++) for (let r = 0; r < 3; r++) box(0.1, 0.6, 0.9, 0x6b7785, 10.65, 1.5 + r * 2.2, 3 + k * 2.3, g, false);
 }, { wide: { from: [6, 8.5, 16], to: [4, 7.5, 12], look: [0, 4, -5], look2: [0, 4, -5] } });
@@ -804,6 +823,7 @@ window.renderAt = (idx, t, D) => {
   Object.values(SETS).forEach(s => s.group.visible = false); set.group.visible = true;
   applyPreset(sc.time || set.preset, set.sunPos);
   if (sc.set === 'karaoke_room') { kLyric.text = sc.lyric || '♪ ♪ ♪'; kLyric.p = clamp(t / D); }
+  if (set.group.userData.boardK) { const k = sc.board === 'kyushoku'; set.group.userData.boardK.visible = k; set.group.userData.serveTable.visible = k; set.group.userData.trays.visible = !!sc.trays; }
   if (set.group.userData.beams) set.group.userData.beams.forEach(b => b.visible = !sc.nobeams);
   const used = placeActors(sc, t, D);
   setCamera(sc, t, D, used, idx);
