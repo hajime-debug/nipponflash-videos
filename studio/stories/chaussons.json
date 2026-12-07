@@ -1,0 +1,938 @@
+{
+ "name": "chaussons",
+ "music": "school",
+ "scenes": [
+  {
+   "set": "house",
+   "text": "Dans cette maison au Japon, tout le monde sait quoi mettre aux pieds… sauf moi !",
+   "overlay": "CHEZ HANA",
+   "actors": [
+    {
+     "id": "hana",
+     "style": "hana_h",
+     "y": 0.9,
+     "pos": [
+      -2.5,
+      2.5
+     ],
+     "act": "wave",
+     "face": "happy"
+    },
+    {
+     "id": "mama",
+     "style": "mama_h",
+     "y": 0.9,
+     "pos": [
+      1.0,
+      1.0
+     ],
+     "act": "bow15",
+     "face": "happy"
+    },
+    {
+     "id": "papa",
+     "style": "papa_h",
+     "y": 0.9,
+     "pos": [
+      4.5,
+      1.5
+     ],
+     "act": "idle",
+     "face": "happy"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_out",
+     "pos": [
+      0.5,
+      13.0
+     ],
+     "ry": 180,
+     "act": "idle",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     8.5,
+     25
+    ],
+    "to": [
+     0,
+     8.0,
+     21
+    ],
+    "look": [
+     0,
+     3.2,
+     0
+    ]
+   },
+   "sfx": [
+    [
+     "ding",
+     0.1
+    ],
+    [
+     "pop",
+     0.4
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "house",
+   "text": "Essai numéro un : je dis bonjour, et j'entre direct… avec mes baskets !",
+   "overlay": "ESSAI 1 : RATÉ",
+   "overlay_at": 0.6,
+   "actors": [
+    {
+     "id": "hana",
+     "style": "hana_h",
+     "y": 0.9,
+     "pos": [
+      -3.5,
+      1.0
+     ],
+     "act": "idle",
+     "act2": "shock",
+     "act2At": 0.5,
+     "face": "happy",
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "mama",
+     "style": "mama_h",
+     "y": 0.9,
+     "pos": [
+      3.0,
+      0.0
+     ],
+     "act": "idle",
+     "act2": "shock",
+     "act2At": 0.5,
+     "face": "happy",
+     "face2": "shock",
+     "faceAt": 0.5
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_out",
+     "pos": [
+      0,
+      11.5
+     ],
+     "to": [
+      0,
+      3.5
+     ],
+     "move": [
+      0,
+      0.5
+     ],
+     "ry": 180,
+     "act": "walk",
+     "act2": "idle",
+     "act2At": 0.5,
+     "face": "laugh",
+     "face2": "surprised",
+     "faceAt": 0.55,
+     "yTo": 0.9,
+     "yMove": [
+      0.38,
+      0.45
+     ]
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     4,
+     7.5,
+     17
+    ],
+    "to": [
+     3.5,
+     7.0,
+     14
+    ],
+    "look": [
+     0,
+     3.0,
+     5
+    ]
+   },
+   "sfx": [
+    [
+     "swish",
+     0.2
+    ],
+    [
+     "gasp",
+     0.5
+    ],
+    [
+     "fail",
+     0.62
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "house",
+   "lines": [
+    {
+     "text": "Stop ! Les chaussures, on les enlève dans l'entrée. Ça s'appelle le genkan !",
+     "say": "Stop ! Les chaussures, on les enlève dans l'entrée. Ça s'appelle le guènkane !",
+     "voice": "high",
+     "who": "Hana"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hana",
+     "style": "hana_h",
+     "y": 0.9,
+     "pos": [
+      -2.0,
+      4.2
+     ],
+     "ry": 40,
+     "act": "point",
+     "face": "angry"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_out",
+     "pos": [
+      1.6,
+      8.5
+     ],
+     "ry": -70,
+     "act": "shock",
+     "face": "shock"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     6.5,
+     18
+    ],
+    "to": [
+     0,
+     6.3,
+     16
+    ],
+    "look": [
+     0,
+     3.8,
+     5.5
+    ]
+   },
+   "sfx": [
+    [
+     "boing",
+     0.1
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "house",
+   "shoesOff": true,
+   "text": "J'enlève mes baskets, je les laisse dans l'entrée… et Hana me donne des chaussons.",
+   "actors": [
+    {
+     "id": "hana",
+     "style": "hana_h",
+     "y": 0.9,
+     "pos": [
+      -2.0,
+      3.6
+     ],
+     "ry": 20,
+     "act": "serve",
+     "face": "happy"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_slip",
+     "y": 0.9,
+     "pos": [
+      1.0,
+      4.2
+     ],
+     "ry": -30,
+     "act": "idle",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     7.0,
+     19
+    ],
+    "to": [
+     0,
+     6.8,
+     17
+    ],
+    "look": [
+     -0.5,
+     3.5,
+     4
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki",
+     "at": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "sparkle",
+     0.5
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "house",
+   "shoesOff": true,
+   "text": "Essai numéro deux : j'entre dans la chambre en chaussons… mais sur le tatami, on n'en porte pas !",
+   "overlay": "ESSAI 2 : RATÉ",
+   "overlay_at": 0.62,
+   "actors": [
+    {
+     "id": "oba",
+     "style": "grandma_h",
+     "y": 1.05,
+     "pos": [
+      10.8,
+      -4
+     ],
+     "ry": -90,
+     "act": "sitfloor",
+     "act2": "shock",
+     "act2At": 0.55,
+     "face": "happy",
+     "face2": "shock",
+     "faceAt": 0.55
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_slip",
+     "y": 0.9,
+     "pos": [
+      -3,
+      -1
+     ],
+     "to": [
+      4.0,
+      -1.5
+     ],
+     "move": [
+      0,
+      0.5
+     ],
+     "ry": 90,
+     "act": "walk",
+     "act2": "idle",
+     "act2At": 0.5,
+     "face": "laugh",
+     "face2": "surprised",
+     "faceAt": 0.6,
+     "yTo": 1.05,
+     "yMove": [
+      0.28,
+      0.32
+     ]
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -2.5,
+     8.0,
+     9.5
+    ],
+    "to": [
+     -1.5,
+     7.6,
+     8.0
+    ],
+    "look": [
+     6.0,
+     3.0,
+     -4.0
+    ]
+   },
+   "sfx": [
+    [
+     "swish",
+     0.15
+    ],
+    [
+     "gasp",
+     0.55
+    ],
+    [
+     "fail",
+     0.66
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "house",
+   "shoesOff": true,
+   "lines": [
+    {
+     "text": "Sur le tatami, on marche en chaussettes, ma petite !",
+     "voice": "old",
+     "who": "La grand-mère"
+    }
+   ],
+   "actors": [
+    {
+     "id": "oba",
+     "style": "grandma_h",
+     "y": 1.05,
+     "pos": [
+      9.0,
+      -2.5
+     ],
+     "ry": -120,
+     "act": "point",
+     "face": "neutral"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_slip",
+     "y": 1.05,
+     "pos": [
+      5.0,
+      -1.5
+     ],
+     "ry": 70,
+     "act": "facepalm",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     4.0,
+     6.0,
+     8.0
+    ],
+    "to": [
+     4.5,
+     5.8,
+     6.5
+    ],
+    "look": [
+     7.0,
+     4.2,
+     -2.0
+    ]
+   },
+   "fov": 58
+  },
+  {
+   "set": "house",
+   "shoesOff": true,
+   "slippersOff": true,
+   "text": "Je laisse mes chaussons devant le tatami, et je m'assieds en chaussettes. Ouf !",
+   "actors": [
+    {
+     "id": "oba",
+     "style": "grandma_h",
+     "y": 1.05,
+     "pos": [
+      10.8,
+      -4
+     ],
+     "ry": -90,
+     "act": "sitfloor",
+     "face": "happy"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_socks",
+     "y": 1.05,
+     "pos": [
+      4.2,
+      -4
+     ],
+     "ry": 90,
+     "act": "sitfloor",
+     "face": "happy"
+    },
+    {
+     "id": "hana",
+     "style": "hana_h",
+     "y": 1.05,
+     "pos": [
+      7.5,
+      -0.6
+     ],
+     "ry": 180,
+     "act": "sitfloor",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -2.5,
+     8.0,
+     9.5
+    ],
+    "to": [
+     -1.5,
+     7.6,
+     8.0
+    ],
+    "look": [
+     6.0,
+     3.0,
+     -4.0
+    ]
+   },
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "house",
+   "shoesOff": true,
+   "slippersOff": true,
+   "text": "Plus tard, je vais aux toilettes… et là, une autre paire de chaussons m'attend !",
+   "overlay": "トイレ",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_slip",
+     "y": 0.9,
+     "pos": [
+      -8.5,
+      -2.5
+     ],
+     "to": [
+      -10,
+      -5.6
+     ],
+     "move": [
+      0,
+      0.45
+     ],
+     "ry": 180,
+     "act": "walk",
+     "act2": "think",
+     "act2At": 0.5,
+     "face": "neutral",
+     "face2": "surprised",
+     "faceAt": 0.5
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -6.5,
+     6.5,
+     3.5
+    ],
+    "to": [
+     -7.5,
+     6.2,
+     2.0
+    ],
+    "look": [
+     -10,
+     2.6,
+     -9
+    ]
+   },
+   "sfx": [
+    [
+     "tick",
+     0.2
+    ],
+    [
+     "boing",
+     0.6
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "house",
+   "shoesOff": true,
+   "slippersOff": true,
+   "tslip": false,
+   "text": "Je reviens au salon… avec les chaussons des toilettes aux pieds !",
+   "overlay": "OUPS !",
+   "overlay_at": 0.55,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_tslip",
+     "y": 0.9,
+     "pos": [
+      -5,
+      -1
+     ],
+     "to": [
+      -1,
+      0.5
+     ],
+     "move": [
+      0,
+      0.5
+     ],
+     "ry": 70,
+     "act": "walk",
+     "act2": "shock",
+     "act2At": 0.55,
+     "face": "happy",
+     "face2": "shock",
+     "faceAt": 0.55
+    },
+    {
+     "id": "hana",
+     "style": "hana_h",
+     "y": 0.9,
+     "pos": [
+      2.8,
+      2.0
+     ],
+     "ry": -110,
+     "act": "point",
+     "face": "laugh"
+    },
+    {
+     "id": "mama",
+     "style": "mama_h",
+     "y": 0.9,
+     "pos": [
+      3.2,
+      -2.0
+     ],
+     "ry": -80,
+     "act": "clap",
+     "face": "laugh"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0.5,
+     6.5,
+     14
+    ],
+    "to": [
+     0.5,
+     6.2,
+     12.5
+    ],
+    "look": [
+     0.5,
+     3.0,
+     0
+    ]
+   },
+   "sfx": [
+    [
+     "boing",
+     0.2
+    ],
+    [
+     "gasp",
+     0.55
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "house",
+   "text": "C'est vrai : au Japon, on enlève ses chaussures dans l'entrée, le genkan. On met des chaussons à l'intérieur, mais jamais sur le tatami.",
+   "say": "C'est vrai : au Japon, on enlève ses chaussures dans l'entrée, le guènkane. On met des chaussons à l'intérieur, mais jamais sur le tatami.",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "mama",
+     "style": "mama_h",
+     "y": 0.9,
+     "pos": [
+      -4.5,
+      2.5
+     ],
+     "act": "idle",
+     "face": "happy"
+    },
+    {
+     "id": "papa",
+     "style": "papa_h",
+     "y": 0.9,
+     "pos": [
+      -1.5,
+      2.0
+     ],
+     "act": "idle",
+     "face": "happy"
+    },
+    {
+     "id": "oba",
+     "style": "grandma_h",
+     "y": 1.05,
+     "pos": [
+      6.5,
+      -1.5
+     ],
+     "act": "idle",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     10,
+     22
+    ],
+    "to": [
+     0,
+     9.5,
+     19
+    ],
+    "look": [
+     0,
+     2.0,
+     2
+    ]
+   },
+   "sfx": [
+    [
+     "bell_shrine",
+     0.1
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "house",
+   "text": "Et dans beaucoup de maisons, les toilettes ont leurs propres chaussons, qui ne quittent jamais la pièce !",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "cam": {
+    "type": "free",
+    "from": [
+     -8.0,
+     5.0,
+     0.5
+    ],
+    "to": [
+     -9.0,
+     4.2,
+     -2.5
+    ],
+    "look": [
+     -10,
+     1.0,
+     -8.5
+    ]
+   },
+   "actors": [],
+   "sfx": [
+    [
+     "ding",
+     0.5
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "house",
+   "shoesOff": true,
+   "slippersOff": true,
+   "text": "Le lendemain : baskets dans l'entrée, chaussons dans le couloir, chaussettes sur le tatami. Parfait !",
+   "overlay": "RÉUSSI !",
+   "overlay_green": true,
+   "overlay_at": 0.55,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_socks",
+     "y": 1.05,
+     "pos": [
+      3.5,
+      -1.5
+     ],
+     "to": [
+      5.5,
+      -2.5
+     ],
+     "move": [
+      0,
+      0.4
+     ],
+     "ry": 100,
+     "act": "walk",
+     "act2": "cheer",
+     "act2At": 0.55,
+     "face": "determined",
+     "face2": "laugh",
+     "faceAt": 0.55
+    },
+    {
+     "id": "oba",
+     "style": "grandma_h",
+     "y": 1.05,
+     "pos": [
+      10.8,
+      -4
+     ],
+     "ry": -90,
+     "act": "sitfloor",
+     "face": "happy"
+    },
+    {
+     "id": "hana",
+     "style": "hana_h",
+     "y": 1.05,
+     "pos": [
+      8.5,
+      0.5
+     ],
+     "ry": -140,
+     "act": "clap",
+     "face": "laugh"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -2.5,
+     8.0,
+     9.5
+    ],
+    "to": [
+     -1.5,
+     7.6,
+     8.0
+    ],
+    "look": [
+     6.0,
+     3.0,
+     -4.0
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki",
+     "at": 0.55
+    },
+    {
+     "type": "confetti",
+     "at": 0.58
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.55
+    ],
+    [
+     "cheer",
+     0.6
+    ]
+   ],
+   "fov": 58
+  },
+  {
+   "set": "street",
+   "text": "Dans cette maison, tout le monde sait quoi mettre aux pieds… et maintenant, moi aussi ! Abonne-toi pour la suite !",
+   "overlay": "ABONNE-TOI !",
+   "overlay_at": 0.55,
+   "fx": [
+    "petals"
+   ],
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_out",
+     "pos": [
+      0,
+      6
+     ],
+     "to": [
+      0,
+      14
+     ],
+     "move": [
+      0,
+      0.7
+     ],
+     "act": "walk",
+     "act2": "wave",
+     "act2At": 0.7,
+     "face": "laugh"
+    },
+    {
+     "crowd": 8,
+     "area": [
+      -10,
+      -4,
+      10,
+      4
+     ],
+     "act": "wave",
+     "seed": 3
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     15,
+     -10
+    ],
+    "dist": [
+     13,
+     10
+    ],
+    "height": [
+     5.2,
+     5
+    ],
+    "lookY": 4.6
+   },
+   "sfx": [
+    [
+     "sparkle",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

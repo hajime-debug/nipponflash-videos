@@ -746,6 +746,76 @@ defineSet('onsen', 'night', (g) => {
   return (t) => { water.position.y = 2.5 + Math.sin(t * 1.6) * 0.03; steamPts.forEach((p, i) => risers(softTex, p, t + i * 0.7, 4, 1.8, 6, 2.6, 0.5, 0.14)); lamps.forEach((m, i) => { m.emissiveIntensity = m.userData.base * curPreset.glow / 0.6 * (0.9 + 0.1 * Math.sin(t * 7 + i)); }); };
 }, { wide: { from: [0, 9.5, 21], to: [0, 8.5, 15], look: [0, 3.5, -8], look2: [0, 3.5, -8] } });
 
+// --- MAISON JAPONAISE (genkan, couloir, tatami, toilettes) ---
+// genkan (sol pierre y=0) z 6..15 ; plancher surélevé y=0.9 pour z<6 (marche/kamachi en z=6) ;
+// couloir bois x -14..1 ; tatami x 1..14 z -12..4 (y=1.05) ; toilettes x -13..-7 z -12..-6 (ouvertes vers +z) ;
+// getabako x=-12.5 z 7..13 ; chabudai (7.5,-4) ; toggles : sc.shoesOff (baskets au genkan), sc.slippersOff (chaussons devant le tatami), sc.tslip (chaussons WC présents, défaut true)
+function slipperPair(g, x, y, z, col, ry = 0, band = 0xffffff) {
+  const p = new THREE.Group(); p.position.set(x, y, z); p.rotation.y = ry; g.add(p);
+  for (const dx of [-0.38, 0.38]) { box(0.6, 0.16, 1.3, col, dx, 0.08, 0, p); box(0.64, 0.3, 0.55, band, dx, 0.25, 0.3, p, false); }
+  return p;
+}
+function shoePair(g, x, y, z, col, ry = 0, sole = 0xffffff) {
+  const p = new THREE.Group(); p.position.set(x, y, z); p.rotation.y = ry; g.add(p);
+  for (const dx of [-0.4, 0.4]) { box(0.62, 0.18, 1.3, sole, dx, 0.09, 0, p); box(0.6, 0.42, 1.2, col, dx, 0.38, -0.05, p); }
+  return p;
+}
+defineSet('house', 'indoor', (g) => {
+  const stone = canvasTex(256, 256, (c) => { c.fillStyle = '#9a968e'; c.fillRect(0, 0, 256, 256); c.strokeStyle = '#7d7a73'; c.lineWidth = 5; for (let i = 0; i <= 2; i++) { c.beginPath(); c.moveTo(0, i * 128); c.lineTo(256, i * 128); c.stroke(); c.beginPath(); c.moveTo(i * 128, 0); c.lineTo(i * 128, 256); c.stroke(); } });
+  stone.wrapS = stone.wrapT = THREE.RepeatWrapping; stone.repeat.set(7, 3);
+  const gk = new THREE.Mesh(new THREE.PlaneGeometry(28, 12), new THREE.MeshLambertMaterial({ map: stone })); gk.rotation.x = -Math.PI / 2; gk.position.set(0, 0, 12); gk.receiveShadow = true; g.add(gk);
+  const wood = canvasTex(256, 256, (c) => { c.fillStyle = '#c8975c'; c.fillRect(0, 0, 256, 256); c.strokeStyle = '#a87a45'; c.lineWidth = 3; for (let i = 0; i < 8; i++) { c.beginPath(); c.moveTo(i * 32, 0); c.lineTo(i * 32, 256); c.stroke(); } });
+  wood.wrapS = wood.wrapT = THREE.RepeatWrapping; wood.repeat.set(4, 4);
+  const woodM = new THREE.MeshLambertMaterial({ map: wood });
+  const fl = new THREE.Mesh(BOXG, [mat(0x8a5a2b), mat(0x8a5a2b), woodM, mat(0x8a5a2b), mat(0x6e4420), mat(0x8a5a2b)]); fl.scale.set(28, 0.9, 18); fl.position.set(0, 0.45, -3); fl.receiveShadow = true; g.add(fl);
+  box(28, 0.25, 0.5, 0x5a3418, 0, 0.8, 5.8, g, false); // kamachi
+  const tat = canvasTex(256, 256, (c) => { c.fillStyle = '#cfc98e'; c.fillRect(0, 0, 256, 256); c.fillStyle = '#2d3a2a'; c.fillRect(0, 0, 256, 10); c.fillRect(0, 0, 10, 256); c.fillRect(0, 128, 256, 6); c.strokeStyle = 'rgba(0,0,0,0.08)'; for (let i = 0; i < 256; i += 6) { c.beginPath(); c.moveTo(i, 0); c.lineTo(i, 256); c.stroke(); } });
+  tat.wrapS = tat.wrapT = THREE.RepeatWrapping; tat.repeat.set(3, 4);
+  const tm = new THREE.Mesh(new THREE.PlaneGeometry(13, 16), new THREE.MeshLambertMaterial({ map: tat })); tm.rotation.x = -Math.PI / 2; tm.position.set(7.5, 1.06, -4); tm.receiveShadow = true; g.add(tm);
+  box(0.4, 0.2, 16, 0x5a3418, 1.0, 1.0, -4, g, false); // seuil du tatami
+  // murs
+  box(28, 14, 0.5, 0xefe6d2, 0, 7, -12.2, g); for (const x of [-14.2, 14.2]) box(0.5, 14, 28, 0xe6dcc6, x, 7, 1, g);
+  box(28, 0.4, 28, 0x5a3a22, 0, 13.6, 1, g, false); for (let x = -12; x <= 12; x += 4) box(0.5, 0.6, 28, 0x4a2f1b, x, 13.2, 1, g, false);
+  // shoji au fond du tatami et à droite
+  const sh = canvasTex(128, 256, (c) => { c.fillStyle = '#fff6df'; c.fillRect(0, 0, 128, 256); c.strokeStyle = '#5a3a22'; c.lineWidth = 6; c.strokeRect(0, 0, 128, 256); for (let k = 1; k < 4; k++) { c.beginPath(); c.moveTo(k * 32, 0); c.lineTo(k * 32, 256); c.stroke(); } for (let k = 1; k < 8; k++) { c.beginPath(); c.moveTo(0, k * 32); c.lineTo(128, k * 32); c.stroke(); } });
+  for (const x of [3.5, 8.5]) texPlane(sh, 4.8, 9, g, x, 5.6, -11.9, 0, true);
+  for (const z of [-9, -4, 1]) texPlane(sh, 4.8, 9, g, 13.9, 5.6, z, -Math.PI / 2, true);
+  box(0.5, 13.5, 0.5, 0x4a2f1b, 1.0, 6.8, -11.8, g); box(0.5, 0.6, 16, 0x4a2f1b, 1.0, 11, -4, g, false);
+  // tokonoma : rouleau
+  { const sc = canvasTex(160, 400, (c) => { c.fillStyle = '#f3ead2'; c.fillRect(0, 0, 160, 400); c.fillStyle = '#2a4a6a'; c.fillRect(0, 0, 160, 30); c.fillRect(0, 370, 160, 30); c.fillStyle = '#111'; c.font = `bold 110px ${JP}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('和', 80, 200); }); texPlane(sc, 2.0, 5, g, 11.8, 7.2, -11.85, 0, true); }
+  // chabudai + coussins
+  cyl(2.4, 2.4, 0.3, 0x7a4a24, 7.5, 2.4, -4, g, 20); for (const [dx, dz] of [[-1.5, -1.5], [1.5, -1.5], [-1.5, 1.5], [1.5, 1.5]]) box(0.3, 1.2, 0.3, 0x5a3418, 7.5 + dx, 1.65, -4 + dz, g);
+  cyl(0.35, 0.28, 0.4, 0xffffff, 6.8, 2.75, -4.3, g, 10); cyl(0.35, 0.28, 0.4, 0x5aa36a, 8.2, 2.75, -3.6, g, 10); cyl(0.5, 0.5, 0.15, 0xe9c46a, 7.5, 2.62, -4.6, g, 14);
+  for (const [x, z] of [[7.5, -7.4], [4.2, -4], [10.8, -4], [7.5, -0.6]]) box(2.2, 0.35, 2.2, 0xa83246, x, 1.24, z, g);
+  // getabako (meuble à chaussures) + plante
+  box(2.2, 3.6, 6, 0x8a5a2b, -12.6, 1.8, 10, g); box(2.25, 0.08, 6, 0x5a3418, -12.6, 1.2, 10, g, false); box(2.25, 0.08, 6, 0x5a3418, -12.6, 2.4, 10, g, false);
+  box(0.9, 0.9, 0.9, 0xb5651d, -12.6, 4.05, 8.5, g); box(1.4, 1.6, 1.4, 0x2e7d32, -12.6, 5.2, 8.5, g);
+  // porte d'entrée (cadre) au premier plan
+  for (const x of [-9, 9]) box(0.6, 12, 0.6, 0x4a2f1b, x, 6, 15, g); box(18.6, 0.8, 0.6, 0x4a2f1b, 0, 11.6, 15, g, false);
+  // chaussures de la famille, bien rangées pointes vers la porte
+  [[-9.5, 0x1f2a44], [-7.6, 0x6b4423], [7.2, 0xc81e3a], [9.1, 0x333333]].forEach(([x, c]) => shoePair(g, x, 0, 8.0, c, 0, 0xeeeeee));
+  // chaussons d'invités alignés sur le plancher
+  [-5.5, -3.6].forEach(x => slipperPair(g, x, 0.9, 4.4, 0x5b8def, Math.PI));
+  // toilettes
+  box(0.3, 9, 6, 0xf4f4f4, -7, 4.5, -9, g); box(6.2, 9, 0.3, 0xf4f4f4, -10, 4.5, -11.9, g); box(6.3, 0.6, 6, 0x4a2f1b, -10, 9.2, -9, g, false);
+  const wc = canvasTex(256, 256, (c) => { c.fillStyle = '#e8eef2'; c.fillRect(0, 0, 256, 256); c.strokeStyle = '#c4ccd2'; c.lineWidth = 4; for (let i = 0; i <= 4; i++) { c.beginPath(); c.moveTo(0, i * 64); c.lineTo(256, i * 64); c.stroke(); c.beginPath(); c.moveTo(i * 64, 0); c.lineTo(i * 64, 256); c.stroke(); } });
+  const wf = new THREE.Mesh(new THREE.PlaneGeometry(6, 6), new THREE.MeshLambertMaterial({ map: wc })); wf.rotation.x = -Math.PI / 2; wf.position.set(-10, 0.93, -9); g.add(wf);
+  box(1.6, 1.6, 2.0, 0xffffff, -10, 1.7, -10.4, g); box(1.8, 0.2, 2.2, 0xf0f0f0, -10, 2.6, -10.2, g); box(1.6, 2.2, 0.8, 0xffffff, -10, 3.1, -11.4, g);
+  { const s = canvasTex(256, 96, (c) => { c.fillStyle = '#ffffff'; c.fillRect(0, 0, 256, 96); c.fillStyle = '#e11d48'; c.font = `bold 60px ${JP}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('トイレ', 128, 50); }); texPlane(s, 3.2, 1.2, g, -10, 10.4, -5.95, 0, true); }
+  const tslip = slipperPair(g, -10, 0.95, -7.6, 0xff7ab8, Math.PI, 0xffd6ea);
+  { const s = canvasTex(128, 48, (c) => { c.fillStyle = '#ffd6ea'; c.fillRect(0, 0, 128, 48); c.fillStyle = '#c2185b'; c.font = 'bold 30px "DejaVu Sans"'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('WC', 64, 26); }); const m = texPlane(s, 1.2, 0.45, tslip, 0, 0.42, -0.3, Math.PI, true); m.rotation.x = -0.6; }
+  // éléments à afficher selon la scène
+  const sneakers = shoePair(g, -3.5, 0, 8.6, 0xff3b30, 0, 0xffffff);
+  const slipOff = slipperPair(g, 0.0, 0.9, -1.2, 0x5b8def, -Math.PI / 2);
+  for (const x of [-8, 0, 8]) lantern(g, x, 11.8, -2, 0xfff1d0, 1.0);
+  g.userData.toggles = (sc) => { sneakers.visible = !!sc.shoesOff; slipOff.visible = !!sc.slippersOff; tslip.visible = sc.tslip !== false; };
+}, { wide: { from: [0, 9, 24], to: [0, 8.5, 20], look: [0, 3.5, -2], look2: [0, 3.5, -3] } });
+Object.assign(STYLES, {
+  yuki_out: { ...STYLES.yuki, shoes: 0xff3b30 }, yuki_socks: { ...STYLES.yuki, shoes: 0xffffff }, yuki_slip: { ...STYLES.yuki, shoes: 0x5b8def }, yuki_tslip: { ...STYLES.yuki, shoes: 0xff7ab8 },
+  hana_h: { ...STYLES.friend_b, shoes: 0x5b8def }, mama_h: { shirt: 0x7fb069, pants: 0x4a4a4a, hair: 0x2a1a14, long: true, apron: 0xf3e3c3, shoes: 0x5b8def },
+  papa_h: { shirt: 0x5b7db1, pants: 0x3a3a3a, hair: 0x111111, shoes: 0x5b8def }, grandma_h: { ...STYLES.grandma, shoes: 0xffffff },
+});
+
 // ---------------- story runtime ----------------
 let STORY = null;
 window.setStory = (s) => { STORY = s; return true; };
@@ -824,6 +894,7 @@ window.renderAt = (idx, t, D) => {
   applyPreset(sc.time || set.preset, set.sunPos);
   if (sc.set === 'karaoke_room') { kLyric.text = sc.lyric || '♪ ♪ ♪'; kLyric.p = clamp(t / D); }
   if (set.group.userData.boardK) { const k = sc.board === 'kyushoku'; set.group.userData.boardK.visible = k; set.group.userData.serveTable.visible = k; set.group.userData.trays.visible = !!sc.trays; }
+  if (set.group.userData.toggles) set.group.userData.toggles(sc);
   if (set.group.userData.beams) set.group.userData.beams.forEach(b => b.visible = !sc.nobeams);
   const used = placeActors(sc, t, D);
   setCamera(sc, t, D, used, idx);
