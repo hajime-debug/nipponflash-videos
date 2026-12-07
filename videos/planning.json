@@ -91,6 +91,19 @@
    "tiktok": "scheduled",
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=Z2w77uWlq_c"
+  },
+  "2026-12-09": {
+   "video": "chaussons",
+   "file": "videos/chaussons.mp4",
+   "voice": "pocket",
+   "postId": "c2519d7a-b03e-41f9-9b7c-6365b5e522c6",
+   "publicationIds": {
+    "youtube": "fe7f470e-dad0-4b8d-a1ba-8bd8d05b4e97",
+    "tiktok": "7104401c-f68e-4926-8480-2a712af34628"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=PTUP91OaaE8"
   }
  },
  "vidiqVoiceWeeks": {
