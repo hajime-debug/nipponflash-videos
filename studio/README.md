@@ -43,3 +43,8 @@ MOTEUR 2D (validé par Hajime le 2026-12-08 pour la série interactive de 12h) :
 SÉRIE INTERACTIVE DE 12H (tous les jours, demande de Hajime du 2026-12-08) : histoires qui accrochent (survie, mystère, légendes, dilemmes,
   catastrophes, évasion…) en arcs de 2 à 6 épisodes, 50-60 s, voix, 3 choix à la fin ; le choix le plus voté en commentaire décide de l'épisode suivant.
   État dans videos/planning.json, bloc "serie12". Pas de gore, pas de suicide ni d'automutilation, pas de vraies personnes : accessible dès 13 ans.
+
+VOIX OMNIVOICE (option, NF_TTS=omni ./make.sh <nom>) : OmniVoice (k2-fsa, moteur par défaut de VoiceStudio), testé le 2026-12-08 à la demande de Hajime.
+  Installation : python3 -m venv /home/claude/omni && /home/claude/omni/bin/pip install omnivoice faster-whisper (modèle k2-fsa/OmniVoice depuis huggingface.co).
+  tts5.py clone les extraits voices/narr_ref.wav et voices/deep_ref.wav (textes dans voices/refs.json), 16 étapes ; ~1 min de calcul par réplique sur 2 CPU (~12-15 min par vidéo).
+  LICENCE : poids CC-BY-NC = usage NON commercial. OK tant que la chaîne n'est pas monétisée (Hajime, 2026-12-08) ; à abandonner si elle le devient.
