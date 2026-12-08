@@ -146,8 +146,8 @@
    ],
    "vote": null,
    "personnages": {
-    "yuki": "yuki_coat",
-    "vieux": "oldman (voix oldman)"
+    "yuki": "yuki_coat, voix narr (fille OmniVoice)",
+    "vieux": "oldman, voix oldman (Pocket charles)"
    },
    "decors": [
     "train",
@@ -161,15 +161,16 @@
     "file": "videos/kisaragi1.mp4",
     "episode": 1,
     "time": "12:00",
-    "voice": "pocket",
+    "voice": "omni",
     "postId": "b6273eee-fd0e-4800-8c1c-d7cec58d513d",
     "publicationIds": {
-     "youtube": "b9ab65c1-8a75-4537-9953-39f6d007b0d5",
-     "tiktok": "5beb0d81-2263-48e6-abe4-6a8e906ffe6a"
+     "youtube": "0218bd28-5fca-484d-9128-422eda427c99",
+     "tiktok": "0d6e13c7-9395-4553-a7a8-eaf90a0a7064"
     },
     "tiktok": "scheduled",
     "youtube": "scheduled",
-    "youtubeUrl": "https://www.youtube.com/watch?v=7rLTHhLZBWg"
+    "youtubeUrl": "https://www.youtube.com/watch?v=F7DaWfupmO8",
+    "note": "Refait le 08/12 avec les voix OmniVoice ; l'ancienne version YouTube (7rLTHhLZBWg, voix Estelle) a été repassée en privé par vidIQ, à supprimer dans YouTube Studio."
    }
   }
  }
