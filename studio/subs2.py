@@ -25,7 +25,7 @@ Style: Flash,DejaVu Sans,20,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-WHO_COL = {"oldman": "&H0080C0FF&", "creepy": "&H004040FF&", "deep": "&H00FFE070&", "old": "&H0080FFB0&", "kid": "&H00FFA0FF&", "mid": "&H0070C8FF&", "high": "&H00FFB0E0&", "robot": "&H00FFFF60&"}
+WHO_COL = {"mechant": "&H004040FF&", "oldman": "&H0080C0FF&", "creepy": "&H004040FF&", "deep": "&H00FFE070&", "old": "&H0080FFB0&", "kid": "&H00FFA0FF&", "mid": "&H0070C8FF&", "high": "&H00FFB0E0&", "robot": "&H00FFFF60&"}
 L = []
 for sc, t in zip(story["scenes"], tm):
     for ln in t["lines"]:

@@ -6,5 +6,15 @@
  "deep": {
   "file": "deep_ref.wav",
   "text": "Mais devant les ravages ardents qui se déclarèrent durant la traversée, le Duc vit bien qu"
+ },
+ "fille": {
+  "file": "fille_ref.wav",
+  "text": "Quand je me réveille, le wagon est vide. Complètement vide. Et l'heure ne bouge plus… minuit, toujours.",
+  "source": "OmniVoice voice design « female, young adult, moderate pitch » (choisie par Hajime le 2026-12-08)"
+ },
+ "mechant": {
+  "file": "mechant_ref.wav",
+  "text": "Descends, petite… Le dernier train ne repartira pas.",
+  "source": "OmniVoice voice design « male, elderly, low pitch » (choisie par Hajime le 2026-12-08 pour le méchant)"
  }
 }

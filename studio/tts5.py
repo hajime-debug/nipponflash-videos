@@ -13,18 +13,21 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 model = OmniVoice.from_pretrained("k2-fsa/OmniVoice", device_map="cpu", dtype=torch.float32)
 SR = model.sampling_rate
 # voix du studio -> (extrait de référence, pitch rubberband, filtre en plus)
-VOICES = {
-    "narr": ("narr", 1.0, ""),
-    "excited": ("narr", 1.03, ""),
-    "whisper": ("narr", 1.0, ",volume=0.8,highpass=f=300"),
-    "high": ("narr", 1.06, ""),
-    "kid": ("narr", 1.18, ""),
+VOICES = {   # voix du studio -> (extrait de référence | "pocket:<voix>", pitch rubberband, filtre en plus)
+    # Choix de Hajime (2026-12-08) : fille/Yuki = « voix créée » OmniVoice (fille_ref) ; méchant = homme âgé OmniVoice (mechant_ref) ;
+    # vieil homme = voix Pocket « charles » (comme avant).
+    "narr": ("fille", 1.0, ""),
+    "excited": ("fille", 1.03, ""),
+    "whisper": ("fille", 1.0, ",volume=0.8,highpass=f=300"),
+    "high": ("fille", 1.06, ""),
+    "kid": ("fille", 1.18, ""),
+    "old": ("narr", 0.92, ""),
     "deep": ("deep", 1.0, ""),
     "mid": ("deep", 1.06, ""),
-    "old": ("narr", 0.92, ""),
     "robot": ("deep", 1.0, ",aecho=0.8:0.6:12:0.5"),
-    "oldman": ("deep", 0.92, ""),
-    "creepy": ("deep", 0.86, ",aecho=0.8:0.7:60:0.4"),
+    "mechant": ("mechant", 1.0, ""),
+    "creepy": ("mechant", 0.95, ",aecho=0.8:0.7:60:0.4"),
+    "oldman": ("pocket:charles", 0.9, ""),
 }
 REFS = json.load(open(os.path.join(HERE, "voices", "refs.json"), encoding="utf-8"))
 
@@ -73,8 +76,14 @@ def synth(text, voice, check_text=None):
     name, pitch, extra = VOICES.get(voice, VOICES["narr"])
     best = None
     for k in range(3):
-        a = model.generate(text=text, language="fr", voice_clone_prompt=state(name), num_step=16)
-        s = trim(np.asarray(a[0], dtype=np.float32))
+        if name.startswith("pocket:"):
+            tmp = os.path.join(out, "_p.wav")
+            subprocess.run([os.environ.get("PTTS", "/home/claude/ptts/bin/python"), os.path.join(HERE, "pocket_line.py"), name[7:], text, tmp], check=True, capture_output=True)
+            import librosa as _lr
+            pa, psr = sf.read(tmp, dtype="float32"); s = trim(_lr.resample(pa, orig_sr=psr, target_sr=SR) if psr != SR else pa)
+        else:
+            a = model.generate(text=text, language="fr", voice_clone_prompt=state(name), num_step=16)
+            s = trim(np.asarray(a[0], dtype=np.float32))
         sc = score(s, check_text) if check_text else 1.0
         if best is None or sc > best[0]: best = (sc, s)
         if sc >= 0.85: break
