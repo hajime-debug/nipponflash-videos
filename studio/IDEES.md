@@ -1,0 +1,40 @@
+# Idées NipponFlash (réserve tenue à jour par la tâche quotidienne)
+
+## Ce qui perce (recherche vidIQ du 2026-12-08, Reels et TikTok de sept. à déc. 2026)
+- **Quiz à choix (A/B ou 1/2/3) avec une pause pour répondre** : quiz de japonais en 2 choix, 1,1 à 1,4 M de vues (15 fois la médiane du compte) ;
+  quiz animés « devine le mot », jusqu'à 5,8 M (180 fois la médiane). Ça marche parce que le spectateur joue, commente sa réponse et revoit la vidéo.
+- **Séries « Jour X » où les commentaires décident** (ex. @mikeggfutki, FC Bourbier, envoyée par Hajime) : rappel de l'épisode d'avant,
+  vrais commentaires affichés à l'écran, mini-événement, dilemme final « 1, 2 ou 3 ? réponds en commentaire ».
+- **Listes « choses au Japon »** : « 3 choses au Japon qui devraient exister partout » (6,3 M, 640 fois la médiane, en français),
+  « Things in Japan that don't exist elsewhere » (3,3 M), « Des choses bizarres au Japon vraiment ingénieuses ».
+- **Règles et interdits** : « Japon, le pays du NON : 7 choses interdites », « 6 règles silencieuses », « Ne fais jamais ça ».
+- **Comparaisons de prix France / Japon** : prix de l'essence au Japon (806 k), courses avec les prix en yens et en euros (404 k).
+- **Erreurs de touriste** (POV) : le sac réutilisable au konbini (5,8 M), le premier jour chez Don Quijote (2,5 M).
+
+## Formats NipponFlash (on alterne)
+1. HISTOIRE « Dans ce lieu, tout le monde… sauf moi » (format d'origine) : au plus 1 histoire sur 2.
+2. LISTE « 3 choses au Japon qui devraient exister partout » : Yuki découvre 3 choses, avec un FAIT RÉEL pour chacune.
+3. « NE FAIS JAMAIS ÇA au Japon » : 3 erreurs de Yuki, avec la vraie règle à chaque fois.
+4. « VRAI OU FAUX ? » : 3 affirmations, compte à rebours de 3 s puis la réponse.
+5. « COMBIEN ÇA COÛTE au Japon ? » : le spectateur devine le prix avant la réponse (prix vérifiés et datés).
+6. INTERACTIF (1 jour sur 2) : série « Yuki au Japon : c'est toi qui décides ! », voir README.
+
+## Réserve de thèmes pas encore traités (à vérifier avant usage, puis à barrer)
+- Toilettes high-tech (washlet, bruit d'eau « Otohime »)
+- Parapluies transparents partagés ou oubliés
+- Gachapon et capsules
+- Taxis à porte automatique et chauffeurs en gants blancs
+- Escalator : à gauche à Tokyo, à droite à Osaka
+- Objets perdus rendus (portefeuilles rapportés à la police)
+- Masques en hiver (politesse quand on est malade)
+- Natto au petit-déjeuner
+- Hanami (cerisiers) et réservation des places
+- Omiyage : rapporter des souvenirs au bureau
+- Inemuri déjà fait (train) ; ojigi déjà fait (salut)
+- Cartes de visite (meishi) tendues à deux mains
+- Pas de poubelles déjà fait ; tri des déchets
+- Uniformes et règles des écoles ; club après les cours (bukatsu)
+- Hôtels capsules
+- Ekiben : bentos des gares
+- Hôtels avec robots, cafés à chats ou à hiboux
+- Saisons : kotatsu en hiver, nouvel an (osechi, hatsumode), Setsubun (lancer de haricots)

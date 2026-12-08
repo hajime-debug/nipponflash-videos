@@ -1,5 +1,5 @@
 {
- "_info": "Planning NipponFlash : une entrée par jour (publication à 18:00 Europe/Brussels). youtube/tiktok = scheduled (programmé, confirmé à l'envoi) | probable (non vérifiable via vidIQ) | pending (pas encore envoyé) | failed. vidIQ n'affiche plus la date YouTube après l'envoi : ce fichier fait foi. Une entrée peut avoir \"extras\" : vidéos supplémentaires du même jour (autre heure). voice = pocket (Estelle, défaut) | vidiq (ElevenLabs, 1 par semaine) | kokoro.",
+ "_info": "Planning NipponFlash : une entrée par jour (publication à 18:00 Europe/Brussels). youtube/tiktok = scheduled (programmé, confirmé à l'envoi) | probable (non vérifiable via vidIQ) | pending (pas encore envoyé) | failed. vidIQ n'affiche plus la date YouTube après l'envoi : ce fichier fait foi. Une entrée peut avoir \"extras\" : vidéos supplémentaires du même jour (autre heure). voice = pocket (Estelle, défaut) | vidiq (ElevenLabs, 1 par semaine) | kokoro. format = histoire | liste | jamais | vraifaux | prix | interactif (1 jour sur 2 interactif, voir studio/README.md). serie = état de la série interactive « Yuki au Japon : c'est toi qui décides ! ».",
  "days": {
   "2026-12-03": {
    "video": "poubelles",
@@ -7,7 +7,8 @@
    "postId": "4f71d7c6-2a56-4d0d-b902-ecb30def1171",
    "tiktok": "scheduled",
    "youtube": "scheduled",
-   "youtubeUrl": "https://www.youtube.com/watch?v=dI5xXr6Di28"
+   "youtubeUrl": "https://www.youtube.com/watch?v=dI5xXr6Di28",
+   "format": "histoire"
   },
   "2026-12-04": {
    "video": "salut",
@@ -19,7 +20,8 @@
     "youtube": "54337afb-40b0-434a-a2cb-fb57978ff350",
     "tiktok": "90dfc2c4-63cd-428f-8f1c-f57ed5c4a859"
    },
-   "youtubeUrl": "https://www.youtube.com/watch?v=YQRb0T2K5uY"
+   "youtubeUrl": "https://www.youtube.com/watch?v=YQRb0T2K5uY",
+   "format": "histoire"
   },
   "2026-12-05": {
    "video": "noel",
@@ -56,7 +58,8 @@
      "youtube": "scheduled",
      "youtubeUrl": "https://www.youtube.com/watch?v=XkHcy1b3poE"
     }
-   ]
+   ],
+   "format": "histoire"
   },
   "2026-12-06": {
    "video": "konbini",
@@ -64,7 +67,8 @@
    "postId": "230767ea-abe9-4ce6-ab88-dc84d3082776",
    "tiktok": "scheduled",
    "youtube": "probable",
-   "youtubeUrl": "https://www.youtube.com/watch?v=kKuQB4kMqOE"
+   "youtubeUrl": "https://www.youtube.com/watch?v=kKuQB4kMqOE",
+   "format": "histoire"
   },
   "2026-12-07": {
    "video": "tabearuki",
@@ -77,7 +81,8 @@
    },
    "tiktok": "scheduled",
    "youtube": "scheduled",
-   "youtubeUrl": "https://www.youtube.com/watch?v=c1iTojhOLE0"
+   "youtubeUrl": "https://www.youtube.com/watch?v=c1iTojhOLE0",
+   "format": "histoire"
   },
   "2026-12-08": {
    "video": "kyushoku",
@@ -90,7 +95,8 @@
    },
    "tiktok": "scheduled",
    "youtube": "scheduled",
-   "youtubeUrl": "https://www.youtube.com/watch?v=Z2w77uWlq_c"
+   "youtubeUrl": "https://www.youtube.com/watch?v=Z2w77uWlq_c",
+   "format": "histoire"
   },
   "2026-12-09": {
    "video": "chaussons",
@@ -103,7 +109,8 @@
    },
    "tiktok": "scheduled",
    "youtube": "scheduled",
-   "youtubeUrl": "https://www.youtube.com/watch?v=PTUP91OaaE8"
+   "youtubeUrl": "https://www.youtube.com/watch?v=PTUP91OaaE8",
+   "format": "histoire"
   },
   "2026-12-10": {
    "video": "baguettes",
@@ -116,10 +123,16 @@
    },
    "tiktok": "scheduled",
    "youtube": "scheduled",
-   "youtubeUrl": "https://www.youtube.com/watch?v=ENGeum9IqBk"
+   "youtubeUrl": "https://www.youtube.com/watch?v=ENGeum9IqBk",
+   "format": "histoire"
   }
  },
  "vidiqVoiceWeeks": {
   "2026-W49": "distributeurs"
+ },
+ "serie": {
+  "nom": "Yuki au Japon : c'est toi qui décides !",
+  "episode": 0,
+  "dernier": null
  }
 }
