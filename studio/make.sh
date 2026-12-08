@@ -19,7 +19,7 @@ if [ ! -f $B/timings.json ]; then
 fi
 python3 audio2.py $S $B
 python3 subs2.py $S $B
-node render2.js $S $B full 2>&1 | grep -v "GL Driver\|GPU stall"
-ffmpeg -y -loglevel error -i $B/frames.mp4 -i $B/voice.wav -i $B/music.wav -i $B/sfx.wav -filter_complex "[1:a]aresample=44100,volume=1.5,asplit=2[vo][vsc];[2:a]volume=0.25[mu0];[mu0][vsc]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[mu];[3:a]volume=0.9[fx];[vo][mu][fx]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a];[0:v]scale=1080:1920:flags=lanczos,ass=$B/subs.ass[v]" -map "[v]" -map "[a]" -c:v libx264 -preset medium -crf 23 -maxrate 3.6M -bufsize 7M -pix_fmt yuv420p -c:a aac -b:a 160k -ar 44100 -movflags +faststart out/NipponFlash_$N.mp4
+if grep -q '"engine": "2d"' $S; then node 2d/render2d.js $S $B full; else node render2.js $S $B full 2>&1 | grep -v "GL Driver\|GPU stall"; fi
+ffmpeg -y -loglevel error -i $B/frames.mp4 -i $B/voice.wav -i $B/music.wav -i $B/sfx.wav -filter_complex "[1:a]aresample=44100,volume=1.5,asplit=2[vo][vsc];[2:a]volume=0.25[mu0];[mu0][vsc]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[mu];[3:a]volume=0.9[fx];[vo][mu][fx]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a];[0:v]scale=1080:1920:flags=lanczos,ass=$B/subs.ass[v]" -map "[v]" -map "[a]" -c:v libx264 -preset veryfast -crf 22 -maxrate 3.6M -bufsize 7M -pix_fmt yuv420p -c:a aac -b:a 160k -ar 44100 -movflags +faststart out/NipponFlash_$N.mp4
 ls -la out/NipponFlash_$N.mp4
 echo FINISHED $N

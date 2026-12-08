@@ -25,3 +25,21 @@ Champs de scène interactifs (subs2.py) :
   "choices": ["…", "…", "Autre idée ?"], "choices_at": 0.2, "choices_cta": "RÉPONDS 1, 2 OU 3 !"  -> panneaux de choix
   "countdown": 3                           -> compte à rebours dans les dernières secondes de la scène
   "hold": 3                                -> secondes de silence ajoutées après la voix (pour laisser répondre / le compte à rebours)
+
+MOTEUR 2D (validé par Hajime le 2026-12-08 pour la série interactive de 12h) : 2d/engine2d.html + 2d/render2d.js (Playwright, 1080x1920).
+  Une histoire avec "engine": "2d" est rendue automatiquement en 2D par ./make.sh (voix, musique, sous-titres et panneaux identiques).
+  Décors ("set") : street (time: day|dusk|night), train (intérieur ; flicker, stopped, trainSign), platform (quai de nuit ; signJp, signRo, flicker),
+    train_side (portes : doors = open|closed|opening|closing), forest (nuit), room (time: day|night). Ajoute des décors dans engine2d.html (defSet).
+  Personnages ("style") : yuki, yuki_coat, oldman, oldwoman, man, woman, boy, girl, ken, mika, conductor, police, shadow (silhouette aux yeux rouges).
+  Acteur : {"id", "style", "x" (0-1080), "y" (sol, défaut 1650), "scale", "flip", "act", "act2", "act2At", "face", "face2", "faceAt", "to": [x, y], "move": [a, b], "prop"}.
+    act : idle talk walk run run_scared wave beckon point shock scared cower think cheer sleep phone hold fall cry nod sit, et "sit+<act>" (assis).
+    face : happy laugh neutral surprised shock scared sad cry angry determined sleep think.  prop : phone flashlight key ticket umbrella bag.
+    La bouche bouge toute seule : narration ("text") = Yuki (ou "speaker"), réplique ("lines") = acteur "by".
+  Caméra : "cam": {"x": [a, b], "y": [a, b], "z": [a, b]} (point visé et zoom, interpolés sur la scène).  "fadeIn": secondes.
+  fx : vignette, red (pulsation rouge), dark, flash, lightning, blackout, rain, shake, confetti, zzz, sweat, question, exclaim, eyes ; {"type": ..., "at": 0.3, "target": id}.
+  Musiques : suspense, action (+ upbeat, school, island, disco, ninja). Voix : narr, whisper, high, excited, kid, deep, mid, old, oldman, creepy.
+  Sons : heartbeat thunder boom creak door static bell_far (+ les anciens).
+
+SÉRIE INTERACTIVE DE 12H (tous les jours, demande de Hajime du 2026-12-08) : histoires qui accrochent (survie, mystère, légendes, dilemmes,
+  catastrophes, évasion…) en arcs de 2 à 6 épisodes, 50-60 s, voix, 3 choix à la fin ; le choix le plus voté en commentaire décide de l'épisode suivant.
+  État dans videos/planning.json, bloc "serie12". Pas de gore, pas de suicide ni d'automutilation, pas de vraies personnes : accessible dès 13 ans.

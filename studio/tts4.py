@@ -25,6 +25,8 @@ VOICES = {
     "mid": ("javert", 1.0, ""),
     "old": ("fantine", 0.94, ""),
     "robot": ("javert", 1.0, ",aecho=0.8:0.6:12:0.5"),
+    "oldman": ("charles", 0.9, ""),
+    "creepy": ("charles", 0.85, ",aecho=0.8:0.7:60:0.4"),
 }
 CHAIN = "highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=5:release=80:makeup=1.5"
 _states = {}

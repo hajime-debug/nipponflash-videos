@@ -1,6 +1,6 @@
 """Musique procédurale (par style) + piste de bruitages.
 usage: python3 audio2.py story.json builddir
-story["music"] in: upbeat, school, island, disco, ninja
+story["music"] in: upbeat, school, island, disco, ninja, suspense, action
 scene "sfx": [["ding", 0.5], ...]  (0.5 = fraction de la scène ; nombre > 1.5 = secondes)
 """
 import json, sys, numpy as np, soundfile as sf
@@ -117,6 +117,22 @@ def music(style):
                 for k in range(8):
                     if (b + k) % 5 == 4: continue
                     add(out, t0 + k * beat / 2, shamisen(mf(root + 12 + insen[phr[(b * 8 + k) % 16]]), beat), 0.12)
+    elif style in ("suspense", "action"):
+        # suspense : nappe grave mineure, pulsation lente type battement, cloches lointaines ; action : même base, plus rapide avec taiko
+        bpm = 70 if style == "suspense" else 132; beat = 60 / bpm; bar = 4 * beat; nb = int(DUR / bar) + 1
+        prog = [(45, True), (41, False), (43, False), (40, True)]
+        for b in range(nb):
+            t0 = b * bar; root, mi = prog[b % 4]
+            add(out, t0, pad([mf(root - 12), mf(root), mf(root + (3 if mi else 4)), mf(root + 7)], bar * 1.05), 0.09)
+            add(out, t0, bass(mf(root - 24), bar * 0.95), 0.18)
+            if style == "suspense":
+                for k in range(4):
+                    add(out, t0 + k * beat, kick(0.3), 0.32); add(out, t0 + (k + 0.28) * beat, kick(0.25), 0.18)
+                if b % 2 == 1: add(out, t0 + 2.5 * beat, bell(mf(root + 31), 3.0), 0.05)
+            else:
+                for k in [0, 0.75, 1.5, 2, 2.5, 3, 3.5]: add(out, t0 + k * beat, taiko(0.4), 0.3 if k == int(k) else 0.18)
+                for k in range(8): add(out, t0 + k * beat / 2, hat(0.04), 0.04)
+                for k in range(8): add(out, t0 + k * beat / 2, bass(mf(root - 12 + (7 if k % 4 == 3 else 0)), beat * 0.4, "saw"), 0.1)
     out = np.tanh(out * 1.2)
     f = int(1.2 * SR); out[-f:] *= np.linspace(1, 0, f); out[:int(0.05 * SR)] *= np.linspace(0, 1, int(0.05 * SR))
     return out / (np.abs(out).max() + 1e-9) * 0.85
@@ -199,10 +215,27 @@ def s_wave():
 def s_horn():
     t = T(1.0); return lp(saw(mf(45), t) + saw(mf(52), t), 700) * np.minimum(1, t * 10) * np.minimum(1, (1 - t) * 6) * 0.4
 
+def s_heartbeat():
+    t = T(1.0); b = lambda t0: np.sin(2 * np.pi * 55 * (t - t0)) * np.exp(-np.maximum(0, t - t0) * 18) * (t >= t0)
+    return lp(b(0) + 0.8 * b(0.28), 200) * 1.4
+def s_thunder():
+    t = T(2.5); n = np.random.default_rng(3).standard_normal(len(t))
+    return lp(n, 400) * np.exp(-t * 1.6) * np.minimum(1, t * 30) * 2.5
+def s_boom():
+    t = T(2.0); return (np.sin(2 * np.pi * 40 * t) + 0.5 * lp(np.random.default_rng(5).standard_normal(len(t)), 150)) * np.exp(-t * 2.2) * 1.2
+def s_creak():
+    t = T(1.2); f = 180 + 60 * np.sin(t * 9); return bp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)), 300, 2500) * np.minimum(1, t * 8) * np.minimum(1, (1.2 - t) * 4) * 0.3
+def s_door():
+    t = T(0.8); n = np.random.default_rng(7).standard_normal(len(t)); return (lp(n, 900) * np.exp(-t * 7) + np.sin(2 * np.pi * 90 * t) * np.exp(-t * 12)) * 0.9
+def s_static():
+    t = T(1.0); return hp(np.random.default_rng(9).standard_normal(len(t)), 2000) * 0.25 * (0.6 + 0.4 * np.sign(np.sin(t * 40)))
+def s_bell_far(): return bell(mf(70), 3.0) * 0.5 + bell(mf(77), 3.0) * 0.25
+
 SFX = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 SFXV = {"whoosh": 0.35, "pop": 0.45, "ding": 0.35, "fail": 0.5, "poof": 0.5, "meow": 0.4, "boing": 0.45, "slurp": 0.55, "cheer": 0.6,
         "sparkle": 0.4, "drum": 0.55, "swish": 0.45, "punch": 0.6, "splash": 0.5, "gasp": 0.6, "tick": 0.35, "bell_shrine": 0.4,
-        "sneeze": 0.6, "crash": 0.55, "scratch": 0.5, "rise": 0.4, "wave": 0.35, "horn": 0.4}
+        "sneeze": 0.6, "crash": 0.55, "scratch": 0.5, "rise": 0.4, "wave": 0.35, "horn": 0.4,
+        "heartbeat": 0.7, "thunder": 0.6, "boom": 0.6, "creak": 0.35, "door": 0.5, "static": 0.3, "bell_far": 0.35}
 cache = {}
 sfx = np.zeros(N)
 for i, (sc, t) in enumerate(zip(story["scenes"], tm)):

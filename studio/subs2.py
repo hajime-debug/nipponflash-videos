@@ -25,7 +25,7 @@ Style: Flash,DejaVu Sans,20,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-WHO_COL = {"deep": "&H00FFE070&", "old": "&H0080FFB0&", "kid": "&H00FFA0FF&", "mid": "&H0070C8FF&", "high": "&H00FFB0E0&", "robot": "&H00FFFF60&"}
+WHO_COL = {"oldman": "&H0080C0FF&", "creepy": "&H004040FF&", "deep": "&H00FFE070&", "old": "&H0080FFB0&", "kid": "&H00FFA0FF&", "mid": "&H0070C8FF&", "high": "&H00FFB0E0&", "robot": "&H00FFFF60&"}
 L = []
 for sc, t in zip(story["scenes"], tm):
     for ln in t["lines"]:
@@ -62,7 +62,7 @@ for sc, t in zip(story["scenes"], tm):
         ov = sc["overlay"]
         red = sc.get("overlay_red") or bool(re.search(r"RATÉ|ÉCHEC|NON|-\d", ov))
         col = "&H004444FF&" if red else ("&H0055FF55&" if sc.get("overlay_green") else "&H0000E5FF&")
-        k = min(1.0, 11.0 / max(1, len(ov)))
+        k = min(1.0, 11.0 / max(1, max(len(x) for x in ov.split("\\N"))))
         anim = "{\\pos(540,330)\\c" + col + "\\fscx%d\\fscy%d\\t(0,170,\\fscx%d\\fscy%d)\\t(170,280,\\fscx%d\\fscy%d)\\frz-4}" % (30*k, 30*k, 112*k, 112*k, 100*k, 100*k)
         st = t["start"] + sc.get("overlay_at", 0) * t["dur"] + 0.08
         L.append(f"Dialogue: 3,{ts(st)},{ts(t['start'] + t['dur'])},Big,,0,0,0,,{anim}{ov}")
