@@ -205,6 +205,7 @@ function makeProps(arm) {
   { const o = g('tray'); box(1.6, 0.08, 1.1, 0x8fb8d8, 0, 0, 0.8, o); cyl(0.3, 0.22, 0.28, 0xffffff, -0.4, 0.17, 0.6, o, 10, false); cyl(0.3, 0.22, 0.28, 0xe8a33d, 0.4, 0.17, 0.6, o, 10, false); box(0.28, 0.5, 0.28, 0xffffff, 0.45, 0.29, 1.15, o, false); box(0.29, 0.14, 0.29, 0x3b82f6, 0.45, 0.4, 1.15, o, false); }
   { const o = g('ladle'); box(0.09, 0.09, 2.0, 0xc0c6cc, 0, 0.1, 0.9, o); const c = cyl(0.32, 0.22, 0.25, 0xc0c6cc, 0, 0.0, 1.95, o, 10, false); }
   { const o = g('pot'); cyl(0.75, 0.7, 1.1, 0xc0c6cc, 0, -0.2, 0.9, o, 14); cyl(0.78, 0.78, 0.1, 0x9aa1a8, 0, 0.38, 0.9, o, 14, false); }
+  { const o = g('chopsticks_food'); box(0.07, 0.07, 1.8, 0xb5651d, -0.08, 0, 0.7, o); box(0.07, 0.07, 1.8, 0xb5651d, 0.08, 0, 0.7, o); box(0.34, 0.3, 0.75, 0xf2b93b, 0, 0, 1.75, o); box(0.2, 0.18, 0.25, 0xe8552d, 0, 0, 2.2, o, false); }
   { const o = g('milk'); box(0.4, 0.75, 0.4, 0xffffff, 0, 0.2, 0.7, o); box(0.41, 0.2, 0.41, 0x3b82f6, 0, 0.45, 0.7, o, false); }
   return P;
 }
@@ -440,8 +441,8 @@ defineSet('ramen_shop', 'indoor', (g) => {
   box(20, 3.4, 2.2, 0x6e4420, 0, 1.7, -2, g); box(20.4, 0.3, 2.6, 0xd8b98a, 0, 3.55, -2, g);
   RAMEN_STOOLS.forEach(x => { cyl(0.9, 0.9, 0.35, 0xc81e3a, x, 2.4, 0.6, g, 14); cyl(0.12, 0.12, 2.3, 0x777777, x, 1.15, 0.6, g, 6); });
   // bowls on counter
-  const egg = new THREE.SphereGeometry(0.22, 10, 8);
-  RAMEN_STOOLS.forEach(x => { const b = new THREE.Group(); b.position.set(x, 3.7, -1.5); g.add(b); cyl(0.85, 0.5, 0.7, 0x111111, 0, 0.35, 0, b, 16); cyl(0.78, 0.78, 0.05, 0xd0903a, 0, 0.68, 0, b, 16, false);
+  const egg = new THREE.SphereGeometry(0.22, 10, 8); const ramenBowls = [];
+  RAMEN_STOOLS.forEach(x => { const b = new THREE.Group(); ramenBowls.push(b); b.position.set(x, 3.7, -1.5); g.add(b); cyl(0.85, 0.5, 0.7, 0x111111, 0, 0.35, 0, b, 16); cyl(0.78, 0.78, 0.05, 0xd0903a, 0, 0.68, 0, b, 16, false);
     box(0.9, 0.06, 0.6, 0xf3d36b, 0, 0.72, 0.1, b, false); const e = new THREE.Mesh(egg, mat(0xffffff)); e.scale.set(1, 0.5, 1); e.position.set(0.35, 0.74, -0.2); b.add(e); const y = new THREE.Mesh(egg, mat(0xffb703)); y.scale.set(0.5, 0.3, 0.5); y.position.set(0.35, 0.8, -0.2); b.add(y);
     box(0.5, 0.6, 0.05, 0x1f3d2b, -0.4, 0.95, -0.4, b, false); box(0.07, 0.07, 1.6, 0xb5651d, 0.95, 0.75, 0.2, b, false); });
   // kitchen
@@ -459,6 +460,16 @@ defineSet('ramen_shop', 'indoor', (g) => {
   const lamps = [-7.5, -1.5, 4.5].map(x => { cyl(0.05, 0.05, 2.5, 0x222222, x, 11.8, -2, g, 4, false); cyl(0.4, 1.2, 0.9, 0x1b1b1b, x, 10.2, -2, g, 12, false); return cyl(0.45, 0.45, 0.3, glow(0xffd28a, 1.2), x, 9.7, -2, g, 10, false); });
   // noren entrance side
   for (let k = 0; k < 4; k++) box(1.2, 2.5, 0.1, 0x1d3557, 12.5, 9.5, -1 + k * 1.3, g, false);
+  // riz + tempura (histoire baguettes) : sc.rice => bols de riz aux places 2 et 3 ; sc.sticks : 'up' (plantées dans le riz de Yuki) | 'rest' (sur le hashioki)
+  const riceSets = [2, 3].map(i => { const x = RAMEN_STOOLS[i]; const r = new THREE.Group(); r.position.set(x, 3.7, -1.3); r.visible = false; g.add(r);
+    cyl(0.6, 0.38, 0.6, 0xf3efe6, 0, 0.3, 0, r, 16); cyl(0.61, 0.61, 0.12, 0x2b4a8a, 0, 0.5, 0, r, 16, false);
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(0.55, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), mat(0xffffff)); dome.scale.y = 0.55; dome.position.y = 0.58; r.add(dome);
+    if (i === 2) cyl(0.7, 0.6, 0.1, 0xd9d2c3, -0.95, 0.05, 0.1, r, 14); if (i === 2) { box(0.3, 0.26, 0.7, 0xf2b93b, -0.95, 0.22, 0.05, r, false); box(0.18, 0.16, 0.22, 0xe8552d, -0.95, 0.22, 0.48, r, false); }
+    return r; });
+  const sticksUp = new THREE.Group(); riceSets[0].add(sticksUp); sticksUp.position.set(0.05, 0.75, 0); box(0.07, 1.9, 0.07, 0xb5651d, -0.09, 0.85, 0, sticksUp); box(0.07, 1.9, 0.07, 0xb5651d, 0.09, 0.85, 0, sticksUp);
+  const rest = new THREE.Group(); riceSets[0].add(rest); rest.position.set(0.9, 0.05, 0.55); box(0.18, 0.14, 0.5, 0xc0392b, 0, 0.07, 0, rest); box(1.9, 0.07, 0.07, 0xb5651d, 0, 0.2, -0.06, rest); box(1.9, 0.07, 0.07, 0xb5651d, 0, 0.2, 0.08, rest);
+  g.userData.toggles = (sc) => { const r = !!sc.rice; [2, 3].forEach((i, k) => { ramenBowls[i].visible = !r; riceSets[k].visible = r; });
+    sticksUp.visible = sc.sticks === 'up'; rest.visible = sc.sticks === 'rest'; };
   return (t) => { steamAt.forEach((p, i) => risers(softTex, p, t + i, 6, 0.8, 4, 1.6, 0.7, 0.45)); };
 }, { wide: { from: [0, 8, 17], to: [0, 7, 12.5], look: [0, 4.5, -3], look2: [0, 4.5, -3] } });
 

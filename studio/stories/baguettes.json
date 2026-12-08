@@ -1,0 +1,1467 @@
+{
+ "name": "baguettes",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "set": "ramen_shop",
+   "rice": true,
+   "text": "Dans ce restaurant au Japon, tout le monde sait manier les baguettes… sauf moi !",
+   "overlay": "お箸 = BAGUETTES",
+   "actors": [
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+think",
+     "face": "surprised",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "mika",
+     "style": "friend_b",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "oba",
+     "style": "grandma",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      5,
+      -4.6
+     ],
+     "act": "serve",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     13,
+     10,
+     -6.4
+    ],
+    "to": [
+     12,
+     9.2,
+     -6.0
+    ],
+    "look": [
+     -6,
+     4.4,
+     0.6
+    ],
+    "look2": [
+     -6,
+     4.6,
+     0.6
+    ]
+   },
+   "sfx": [
+    [
+     "ding",
+     0.1
+    ],
+    [
+     "pop",
+     0.45
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "rice": true,
+   "text": "Mon amie Mika m'invite. Devant moi : un bol de riz tout chaud, et une crevette tempura.",
+   "actors": [
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "mika",
+     "style": "friend_b",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+wave",
+     "face": "laugh",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "oba",
+     "style": "grandma",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+eat",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      5,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     7.4,
+     -6.2
+    ],
+    "to": [
+     0,
+     7.1,
+     -5.6
+    ],
+    "look": [
+     0,
+     4.6,
+     0.4
+    ]
+   },
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "rice": true,
+   "sticks": "up",
+   "text": "Essai numéro un : je fais une pause… et je plante mes baguettes debout dans le riz !",
+   "overlay": "ESSAI 1 : RATÉ",
+   "overlay_at": 0.62,
+   "actors": [
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": null,
+     "face2": "surprised",
+     "faceAt": 0.65
+    },
+    {
+     "id": "mika",
+     "style": "friend_b",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "act2": "sit+shock",
+     "act2At": 0.55,
+     "face2": "shock",
+     "faceAt": 0.55
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "oba",
+     "style": "grandma",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      -1.5,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "happy",
+     "act2": "shock",
+     "act2At": 0.6,
+     "face2": "shock",
+     "faceAt": 0.6
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -0.2,
+     7.2,
+     -5.8
+    ],
+    "to": [
+     -0.6,
+     6.9,
+     -5.0
+    ],
+    "look": [
+     -1.0,
+     4.6,
+     -0.4
+    ]
+   },
+   "sfx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "gasp",
+     0.56
+    ],
+    [
+     "fail",
+     0.64
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "rice": true,
+   "sticks": "up",
+   "lines": [
+    {
+     "text": "Non ! Des baguettes plantées dans le riz, c'est pour les funérailles !",
+     "voice": "high",
+     "who": "Mika"
+    }
+   ],
+   "actors": [
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 140,
+     "act": "sit+shock",
+     "face": "shock",
+     "prop": null
+    },
+    {
+     "id": "mika",
+     "style": "friend_b",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 230,
+     "act": "sit+point",
+     "face": "angry",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "oba",
+     "style": "grandma",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      5,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "mika",
+    "angle": [
+     200,
+     194
+    ],
+    "dist": [
+     7.6,
+     6.699999999999999
+    ],
+    "height": [
+     6.4,
+     6.2
+    ],
+    "lookY": 5.0
+   },
+   "fx": [
+    "shake"
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.1
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "rice": true,
+   "sticks": "up",
+   "text": "C'est vrai : au Japon, un bol de riz avec des baguettes plantées debout, c'est l'offrande qu'on dépose pour un défunt.",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [],
+   "fov": 50,
+   "cam": {
+    "type": "free",
+    "from": [
+     -1.5,
+     6.4,
+     2.4
+    ],
+    "to": [
+     -1.5,
+     6.0,
+     1.6
+    ],
+    "look": [
+     -1.5,
+     4.5,
+     -1.3
+    ]
+   },
+   "fx": [
+    {
+     "type": "steam",
+     "at": [
+      -1.5,
+      4.5,
+      -1.3
+     ],
+     "n": 5
+    }
+   ],
+   "sfx": [
+    [
+     "bell_shrine",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "ramen_shop",
+   "rice": true,
+   "sticks": "rest",
+   "lines": [
+    {
+     "text": "Les baguettes, on les pose ici, sur le repose-baguettes. Le hashioki !",
+     "say": "Les baguettes, on les pose ici, sur le repose-baguettes. Le hachi oki !",
+     "voice": "deep",
+     "who": "Le chef"
+    }
+   ],
+   "actors": [
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+nod",
+     "face": "happy",
+     "prop": null
+    },
+    {
+     "id": "mika",
+     "style": "friend_b",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "oba",
+     "style": "grandma",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      2.5,
+      -4.6
+     ],
+     "act": "point",
+     "face": "happy",
+     "ry": -30
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     -2.4,
+     7.4,
+     -5.6
+    ],
+    "to": [
+     -2.2,
+     7.0,
+     -4.9
+    ],
+    "look": [
+     -0.9,
+     4.2,
+     -0.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki",
+     "at": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.4
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "rice": true,
+   "text": "Essai numéro deux : Mika veut goûter ma crevette… alors je la lui passe, de baguettes à baguettes !",
+   "overlay": "ESSAI 2 : RATÉ",
+   "overlay_at": 0.66,
+   "actors": [
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 150,
+     "act": "sit+point",
+     "face": "laugh",
+     "prop": "chopsticks_food",
+     "face2": "surprised",
+     "faceAt": 0.7
+    },
+    {
+     "id": "mika",
+     "style": "friend_b",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 210,
+     "act": "sit+point",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "oba",
+     "style": "grandma",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "happy",
+     "act2": "shock",
+     "act2At": 0.6,
+     "face2": "shock",
+     "faceAt": 0.6
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     7.4,
+     -6.2
+    ],
+    "to": [
+     0,
+     7.1,
+     -5.6
+    ],
+    "look": [
+     0,
+     4.6,
+     0.4
+    ]
+   },
+   "sfx": [
+    [
+     "swish",
+     0.3
+    ],
+    [
+     "gasp",
+     0.6
+    ],
+    [
+     "fail",
+     0.68
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "rice": true,
+   "lines": [
+    {
+     "text": "Aïe aïe aïe ! Jamais de baguettes à baguettes, ma petite !",
+     "voice": "old",
+     "who": "La mamie"
+    }
+   ],
+   "actors": [
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+facepalm",
+     "face": "sad",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "mika",
+     "style": "friend_b",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 230,
+     "act": "sit+shock",
+     "face": "surprised",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "surprised",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "oba",
+     "style": "grandma",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 250,
+     "act": "sit+point",
+     "face": "angry",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      5,
+      -4.6
+     ],
+     "act": "idle",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "oba",
+    "angle": [
+     200,
+     192
+    ],
+    "dist": [
+     8.0,
+     7.1
+    ],
+    "height": [
+     6.4,
+     6.2
+    ],
+    "lookY": 5.0
+   },
+   "sfx": [
+    [
+     "boing",
+     0.15
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "rice": true,
+   "sticks": "rest",
+   "text": "Car après une crémation, la famille ramasse les os du défunt avec des baguettes, à deux. Ce geste, on ne le fait jamais à table.",
+   "overlay": "FAIT RÉEL",
+   "overlay_green": true,
+   "actors": [
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "neutral",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "neutral",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+think",
+     "face": "surprised",
+     "prop": null
+    },
+    {
+     "id": "mika",
+     "style": "friend_b",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+nod",
+     "face": "neutral",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "neutral",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "oba",
+     "style": "grandma",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+none",
+     "face": "neutral",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      2,
+      -4.6
+     ],
+     "act": "nod",
+     "face": "neutral"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     13,
+     10,
+     -6.4
+    ],
+    "to": [
+     12,
+     9.2,
+     -6.0
+    ],
+    "look": [
+     -6,
+     4.4,
+     0.6
+    ],
+    "look2": [
+     -6,
+     4.6,
+     0.6
+    ]
+   },
+   "sfx": [
+    [
+     "bell_shrine",
+     0.1
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "rice": true,
+   "text": "Alors je pose ma crevette dans le bol de Mika… et elle la prend elle-même. Itadakimasu !",
+   "say": "Alors je pose ma crevette dans le bol de Mika… et elle la prend elle-même. Itadakimassou !",
+   "overlay": "RÉUSSI !",
+   "overlay_green": true,
+   "overlay_at": 0.6,
+   "actors": [
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 160,
+     "act": "sit+serve",
+     "face": "happy",
+     "prop": "chopsticks_food",
+     "act2": "sit+cheer",
+     "act2At": 0.6,
+     "face2": "laugh",
+     "faceAt": 0.6
+    },
+    {
+     "id": "mika",
+     "style": "friend_b",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 200,
+     "act": "sit+eat",
+     "face": "laugh",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "oba",
+     "style": "grandma",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      0,
+      -4.6
+     ],
+     "act": "clap",
+     "face": "laugh"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     0,
+     7.4,
+     -6.2
+    ],
+    "to": [
+     0,
+     7.1,
+     -5.6
+    ],
+    "look": [
+     0,
+     4.6,
+     0.4
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkle",
+     "target": "yuki",
+     "at": 0.6
+    },
+    {
+     "type": "confetti",
+     "at": 0.62
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.6
+    ],
+    [
+     "cheer",
+     0.64
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "ramen_shop",
+   "rice": true,
+   "sticks": "rest",
+   "lines": [
+    {
+     "text": "Bravo ! Tu manges comme une vraie Japonaise !",
+     "voice": "deep",
+     "who": "Le chef"
+    }
+   ],
+   "actors": [
+    {
+     "id": "papi",
+     "style": "grandpa",
+     "pos": [
+      -7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "sal",
+     "style": "salary",
+     "pos": [
+      -4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 1
+    },
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      -1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+cheer",
+     "face": "laugh",
+     "prop": null
+    },
+    {
+     "id": "mika",
+     "style": "friend_b",
+     "pos": [
+      1.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "laugh",
+     "prop": "chopsticks"
+    },
+    {
+     "id": "etu",
+     "style": "student_m",
+     "pos": [
+      4.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 2
+    },
+    {
+     "id": "oba",
+     "style": "grandma",
+     "pos": [
+      7.5,
+      0.6
+     ],
+     "y": 0.7,
+     "ry": 180,
+     "act": "sit+clap",
+     "face": "happy",
+     "prop": "chopsticks",
+     "phase": 3
+    },
+    {
+     "id": "chef",
+     "style": "chef",
+     "pos": [
+      -1.5,
+      -4.6
+     ],
+     "act": "thumbs",
+     "face": "laugh"
+    }
+   ],
+   "cam": {
+    "type": "free",
+    "from": [
+     1.6,
+     6.9,
+     0.4
+    ],
+    "to": [
+     0.9,
+     6.6,
+     -0.4
+    ],
+    "look": [
+     -1.5,
+     5.6,
+     -4.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "hearts",
+     "target": "chef"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     0.2
+    ]
+   ],
+   "fov": 62
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "text": "Dans ce restaurant, tout le monde sait manier les baguettes… et maintenant, moi aussi ! Abonne-toi pour la suite !",
+   "overlay": "ABONNE-TOI !",
+   "overlay_at": 0.55,
+   "fx": [
+    "petals"
+   ],
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki",
+     "pos": [
+      0,
+      -2
+     ],
+     "to": [
+      0,
+      9
+     ],
+     "act": "walk",
+     "face": "laugh",
+     "act2": "wave",
+     "act2At": 0.75
+    },
+    {
+     "crowd": 10,
+     "area": [
+      -8,
+      -40,
+      8,
+      -10
+     ],
+     "act": "walk",
+     "seed": 4,
+     "to": [
+      0,
+      6
+     ]
+    }
+   ],
+   "cam": {
+    "type": "orbit",
+    "target": "yuki",
+    "angle": [
+     -15,
+     10
+    ],
+    "dist": [
+     13,
+     10
+    ],
+    "height": [
+     5.5,
+     5
+    ],
+    "lookY": 4.6
+   },
+   "sfx": [
+    [
+     "sparkle",
+     0.6
+    ]
+   ]
+  }
+ ]
+}
