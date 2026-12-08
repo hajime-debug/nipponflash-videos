@@ -1,0 +1,158 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}svg{display:block}
+text{font-family:"DejaVu Sans",sans-serif;font-weight:bold}</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a6b"/><stop offset="0.55" stop-color="#ffc58a"/><stop offset="1" stop-color="#ffe2b0"/></linearGradient>
+</defs>
+<g stroke="#2b1e16" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+  <!-- ciel + soleil -->
+  <rect x="-10" y="-10" width="1100" height="1300" fill="url(#sky)" stroke="none"/>
+  <circle cx="820" cy="300" r="95" fill="#fff3c4" stroke="none" opacity="0.9"/>
+  <g id="clouds" stroke="none" fill="#fff" opacity="0.85">
+    <ellipse cx="200" cy="220" rx="120" ry="40"/><ellipse cx="270" cy="195" rx="70" ry="45"/>
+    <ellipse cx="640" cy="140" rx="100" ry="32"/><ellipse cx="700" cy="120" rx="55" ry="35"/>
+  </g>
+  <!-- immeubles du fond -->
+  <g fill="#e8836a" stroke="#8a3f33" stroke-width="5">
+    <rect x="-20" y="560" width="230" height="760"/><rect x="190" y="470" width="200" height="850"/>
+    <rect x="690" y="520" width="210" height="800"/><rect x="880" y="430" width="230" height="890"/>
+  </g>
+  <g fill="#ffe7a8" stroke="#8a3f33" stroke-width="4">
+    <rect x="30" y="620" width="50" height="60"/><rect x="110" y="620" width="50" height="60"/><rect x="30" y="720" width="50" height="60"/><rect x="110" y="720" width="50" height="60"/>
+    <rect x="230" y="530" width="50" height="60"/><rect x="310" y="530" width="50" height="60"/><rect x="230" y="630" width="50" height="60"/><rect x="310" y="630" width="50" height="60"/>
+    <rect x="730" y="580" width="50" height="60"/><rect x="810" y="580" width="50" height="60"/><rect x="920" y="490" width="50" height="60"/><rect x="1000" y="490" width="50" height="60"/><rect x="920" y="590" width="50" height="60"/><rect x="1000" y="590" width="50" height="60"/>
+  </g>
+  <!-- enseigne verticale -->
+  <rect x="345" y="700" width="80" height="330" rx="10" fill="#d62828"/>
+  <text x="385" y="790" font-size="62" fill="#fff" stroke="none" text-anchor="middle">ラ</text>
+  <text x="385" y="870" font-size="62" fill="#fff" stroke="none" text-anchor="middle">ー</text>
+  <text x="385" y="950" font-size="62" fill="#fff" stroke="none" text-anchor="middle">メ</text>
+  <text x="385" y="1020" font-size="62" fill="#fff" stroke="none" text-anchor="middle">ン</text>
+  <!-- boutique au premier plan gauche -->
+  <rect x="-20" y="900" width="340" height="420" fill="#f6efe2"/>
+  <path d="M-30 900 L330 900 L300 1000 L-30 1000 Z" fill="#2a9d8f"/>
+  <g fill="none" stroke="#fff" stroke-width="6"><path d="M40 905 L25 995"/><path d="M110 905 L95 995"/><path d="M180 905 L165 995"/><path d="M250 905 L235 995"/></g>
+  <rect x="30" y="1050" width="230" height="270" fill="#bfe3f0"/>
+  <!-- distributeur à droite -->
+  <rect x="790" y="980" width="200" height="340" rx="14" fill="#1d6fd6"/>
+  <rect x="815" y="1005" width="150" height="170" rx="8" fill="#e9f5ff"/>
+  <g stroke-width="4"><rect x="828" y="1020" width="30" height="55" rx="8" fill="#ff5d5d"/><rect x="875" y="1020" width="30" height="55" rx="8" fill="#ffd23f"/><rect x="922" y="1020" width="30" height="55" rx="8" fill="#5fd068"/>
+  <rect x="828" y="1100" width="30" height="55" rx="8" fill="#ff9f43"/><rect x="875" y="1100" width="30" height="55" rx="8" fill="#a66cff"/><rect x="922" y="1100" width="30" height="55" rx="8" fill="#4fc3f7"/></g>
+  <rect x="840" y="1220" width="100" height="45" rx="6" fill="#0d3b7a"/>
+  <!-- lanternes -->
+  <path d="M-20 870 Q540 980 1100 860" fill="none" stroke-width="5"/>
+  <g id="lanterns"></g>
+  <!-- sol -->
+  <rect x="-10" y="1300" width="1100" height="640" fill="#c9b49a"/>
+  <rect x="-10" y="1300" width="1100" height="70" fill="#a8927a"/>
+  <g stroke="#a8927a" stroke-width="5" fill="none"><path d="M-10 1520 L1100 1520"/><path d="M-10 1720 L1100 1720"/><path d="M200 1370 L140 1940"/><path d="M540 1370 L540 1940"/><path d="M880 1370 L940 1940"/></g>
+  <ellipse id="shadow" cx="540" cy="1690" rx="200" ry="38" fill="#000" stroke="none" opacity="0.18"/>
+  <!-- YUKI -->
+  <g id="yuki" transform="translate(540,1690)">
+    <g id="body">
+      <!-- jambes -->
+      <g id="legL"><rect x="-75" y="-260" width="58" height="230" rx="26" fill="#ffd9b8"/><path d="M-90 -40 h88 q8 0 8 14 v14 q0 12 -12 12 h-84 q-12 0 -12 -14 q0 -26 12 -26z" fill="#ff5d5d"/></g>
+      <g id="legR"><rect x="17" y="-260" width="58" height="230" rx="26" fill="#ffd9b8"/><path d="M4 -40 h88 q12 0 12 26 q0 14 -12 14 h-84 q-12 0 -12 -12 v-14 q0 -14 8 -14z" fill="#ff5d5d"/></g>
+      <!-- jupe -->
+      <path d="M-120 -300 L120 -300 L150 -200 L-150 -200 Z" fill="#2b3a67"/>
+      <g id="headBack" transform="translate(0,-610)"><path d="M-200 -170 Q-215 40 -175 150 L175 150 Q215 40 200 -170 Z" fill="#3a2418"/></g>
+      <!-- bras gauche (au repos) -->
+      <g id="armL" transform="translate(-118,-520)"><rect x="-32" y="0" width="64" height="210" rx="30" fill="#ffd23f"/><circle cx="0" cy="215" r="34" fill="#ffd9b8"/></g>
+      <!-- torse -->
+      <path d="M-125 -560 Q-140 -420 -125 -290 L125 -290 Q140 -420 125 -560 Q0 -600 -125 -560 Z" fill="#ffd23f"/>
+      <rect x="-128" y="-430" width="256" height="44" fill="#e63946"/>
+      <!-- bras droit (salue) -->
+      <g id="armR" transform="translate(118,-520)"><rect x="-32" y="0" width="64" height="210" rx="30" fill="#ffd23f"/><circle cx="0" cy="215" r="34" fill="#ffd9b8"/></g>
+      <!-- tête -->
+      <g id="head" transform="translate(0,-610)">
+        <ellipse cx="0" cy="-130" rx="205" ry="190" fill="#ffd9b8"/>
+        <path d="M-210 -150 Q-200 -330 0 -335 Q200 -330 210 -150 Q170 -230 90 -240 Q100 -190 60 -170 Q40 -230 -20 -240 Q-30 -180 -90 -170 Q-80 -230 -150 -215 Q-190 -190 -210 -150 Z" fill="#3a2418"/>
+        <ellipse cx="-208" cy="-100" rx="24" ry="40" fill="#ffd9b8"/><ellipse cx="208" cy="-100" rx="24" ry="40" fill="#ffd9b8"/>
+        <g id="eyes">
+          <g id="eyeL" transform="translate(-78,-110)"><ellipse rx="40" ry="54" fill="#2b1e16"/><circle cx="-12" cy="-20" r="14" fill="#fff" stroke="none"/><circle cx="14" cy="16" r="7" fill="#fff" stroke="none"/></g>
+          <g id="eyeR" transform="translate(78,-110)"><ellipse rx="40" ry="54" fill="#2b1e16"/><circle cx="-12" cy="-20" r="14" fill="#fff" stroke="none"/><circle cx="14" cy="16" r="7" fill="#fff" stroke="none"/></g>
+        </g>
+        <path id="browL" d="M-120 -185 Q-80 -205 -40 -190" fill="none" stroke-width="8"/>
+        <path id="browR" d="M40 -190 Q80 -205 120 -185" fill="none" stroke-width="8"/>
+        <ellipse cx="-130" cy="-40" rx="34" ry="20" fill="#ff9aa2" stroke="none" opacity="0.8"/><ellipse cx="130" cy="-40" rx="34" ry="20" fill="#ff9aa2" stroke="none" opacity="0.8"/>
+        <path id="mouth" d="" fill="#c1121f"/>
+      </g>
+    </g>
+  </g>
+  <g id="confetti" stroke="none"></g>
+</g>
+<!-- interface -->
+<g id="ui">
+  <g id="badge" transform="translate(40,70)"><rect width="330" height="92" rx="20" fill="#e63946" stroke="#2b1e16" stroke-width="7"/><text x="165" y="63" font-size="50" fill="#fff" text-anchor="middle">ÉPISODE 1</text></g>
+  <g id="title"><text x="540" y="330" font-size="92" fill="#ffd23f" stroke="#2b1e16" stroke-width="16" paint-order="stroke" text-anchor="middle">C'EST TOI</text>
+    <text x="540" y="430" font-size="92" fill="#ffd23f" stroke="#2b1e16" stroke-width="16" paint-order="stroke" text-anchor="middle">QUI DÉCIDES !</text></g>
+  <g id="choices"></g>
+  <g id="sub"><text id="subt" x="540" y="1830" font-size="64" fill="#fff" stroke="#2b1e16" stroke-width="14" paint-order="stroke" text-anchor="middle"></text></g>
+</g>
+</svg>
+<script>
+const $ = id => document.getElementById(id);
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
+// lanternes
+const L = []; [[120, 905], [330, 935], [540, 945], [750, 935], [960, 900]].forEach(([x, y], i) => {
+  const g = el('g', {}, $('lanterns')); el('line', { x1: 0, y1: 0, x2: 0, y2: 20 }, g);
+  el('ellipse', { cx: 0, cy: 60, rx: 38, ry: 48, fill: i % 2 ? '#fff4d6' : '#e63946' }, g);
+  el('rect', { x: -22, y: 8, width: 44, height: 12, rx: 3, fill: '#2b1e16' }, g); el('rect', { x: -22, y: 100, width: 44, height: 12, rx: 3, fill: '#2b1e16' }, g);
+  L.push({ g, x, y });
+});
+// choix
+const CH = [['1', 'MANGER DES RAMEN', '#e63946'], ['2', 'ALLER AU KARAOKÉ', '#1d6fd6'], ['3', 'AUTRE IDÉE ?', '#2a9d8f']].map(([n, t, c], k) => {
+  const g = el('g', { opacity: 0 }, $('choices'));
+  el('rect', { x: -400, y: -62, width: 800, height: 124, rx: 26, fill: c, stroke: '#2b1e16', 'stroke-width': 8 }, g);
+  el('circle', { cx: -330, cy: 0, r: 46, fill: '#fff', stroke: '#2b1e16', 'stroke-width': 7 }, g);
+  const tn = el('text', { x: -330, y: 20, 'font-size': 58, fill: '#2b1e16', 'text-anchor': 'middle' }, g); tn.textContent = n;
+  const tt = el('text', { x: 50, y: 20, 'font-size': 54, fill: '#fff', 'text-anchor': 'middle' }, g); tt.textContent = t;
+  return g;
+});
+const cta = el('g', { opacity: 0 }, $('choices'));
+const ct = el('text', { x: 540, y: 1000, 'font-size': 64, fill: '#fff', stroke: '#2b1e16', 'stroke-width': 14, 'paint-order': 'stroke', 'text-anchor': 'middle' }, cta); ct.textContent = 'RÉPONDS EN COMMENTAIRE !';
+// confettis
+const CF = Array.from({ length: 70 }, (_, i) => el('rect', { width: 18, height: 10, fill: ['#e63946', '#ffd23f', '#2a9d8f', '#1d6fd6', '#ff9aa2'][i % 5] }, $('confetti')));
+const rnd = i => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const ease = t => 1 - Math.pow(1 - Math.min(1, Math.max(0, t)), 3);
+const pop = t => { if (t <= 0) return 0; if (t >= 1) return 1; return 1 + 0.25 * Math.sin(t * Math.PI) * (1 - t) * 2 + (ease(t) - 1); };
+const SUBS = [[0, 1.6, 'SALUT, MOI C\'EST YUKI !'], [1.6, 3.2, 'C\'EST TOI QUI DÉCIDES'], [3.2, 6, 'JE FAIS QUOI CE SOIR ?']];
+window.renderAt = (t) => {
+  // décor
+  L.forEach((l, i) => l.g.setAttribute('transform', `translate(${l.x},${l.y}) rotate(${Math.sin(t * 2 + i) * 6})`));
+  $('clouds').setAttribute('transform', `translate(${(t * 12) % 60},0)`);
+  // Yuki : entrée en sautillant puis salut
+  const enter = ease(t / 0.6);
+  const bob = Math.abs(Math.sin(t * 5)) * 14;
+  const sh = ease((t - 3.2) / 0.4) * 0.18; $('yuki').setAttribute('transform', `translate(540,${1690 + (1 - enter) * 500 + sh * 60}) scale(${1 - sh}) scale(${0.97 + 0.03 * Math.sin(t * 5 + 1)},${1.0 + 0.02 * Math.sin(t * 5)})`);
+  $('body').setAttribute('transform', `translate(0,${-bob})`);
+  $('shadow').setAttribute('rx', 200 - bob * 2);
+  const wave = t < 3.2 ? Math.sin(t * 9) * 22 : 0;
+  $('armR').setAttribute('transform', `translate(118,-520) rotate(${t < 3.2 ? -150 + wave : -20 + Math.sin(t * 3) * 4})`);
+  $('armL').setAttribute('transform', `translate(-118,-520) rotate(${t < 3.2 ? 12 : 150 + Math.sin(t * 3) * 4})`);
+  const hr = `translate(0,-610) rotate(${Math.sin(t * 2.2) * 4 + (t > 3.2 ? 7 : 0)})`; $('head').setAttribute('transform', hr); $('headBack').setAttribute('transform', hr);
+  // clignement + bouche qui parle
+  const bl = (t % 2.7) < 0.12 ? 0.1 : 1;
+  ['eyeL', 'eyeR'].forEach((id, k) => $(id).setAttribute('transform', `translate(${k ? 78 : -78},-110) scale(1,${bl})`));
+  const talking = SUBS.some(([a, b]) => t > a + 0.05 && t < b - 0.25);
+  const o = talking ? 10 + 22 * Math.abs(Math.sin(t * 17)) : 4;
+  $('mouth').setAttribute('d', `M-38 10 Q0 ${10 + o * 1.6} 38 10 Q0 ${18} -38 10 Z`);
+  $('browL').setAttribute('transform', t > 3.2 ? 'translate(0,-8) rotate(-6,-80,-195)' : '');
+  $('browR').setAttribute('transform', t > 3.2 ? 'translate(0,-14) rotate(10,80,-195)' : '');
+  // interface
+  $('badge').setAttribute('transform', `translate(${40 - (1 - ease(t / 0.4)) * 420},70)`);
+  const ts = pop((t - 1.6) / 0.35); $('title').setAttribute('transform', `translate(540,380) scale(${ts}) translate(-540,-380)`);
+  $('title').setAttribute('opacity', t > 3.2 ? Math.max(0, 1 - (t - 3.2) * 5) : 1);
+  CH.forEach((g, k) => { const p = pop((t - 3.4 - k * 0.35) / 0.3); g.setAttribute('opacity', p > 0 ? 1 : 0); g.setAttribute('transform', `translate(540,${520 + k * 140}) scale(${p * 0.9})`); });
+  const cp = t - 4.6; cta.setAttribute('opacity', cp > 0 ? 1 : 0); cta.setAttribute('transform', `translate(540,1000) scale(${cp > 0 ? 1 + 0.05 * Math.sin(cp * 8) : 0}) translate(-540,-1000)`);
+  // confettis à l'apparition du titre
+  CF.forEach((c, i) => { const ct2 = t - 1.6; if (ct2 < 0 || ct2 > 2.5) { c.setAttribute('opacity', 0); return; }
+    const x = 540 + (rnd(i) - 0.5) * 1100 * ease(ct2 / 0.8), y = 420 - 300 * rnd(i + 9) * ease(ct2 / 0.5) + 520 * ct2 * ct2 * 0.5;
+    c.setAttribute('opacity', 1); c.setAttribute('transform', `translate(${x},${y}) rotate(${i * 40 + ct2 * 400})`); });
+  // sous-titres
+  const s = SUBS.find(([a, b]) => t >= a && t < b); $('subt').textContent = s ? s[2] : '';
+};
+window.ready = true;
+</script></body></html>
