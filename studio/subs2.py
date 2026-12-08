@@ -17,6 +17,9 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Sub,DejaVu Sans,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,10,6,5,50,50,0,1
 Style: Who,DejaVu Sans,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,3,0,3,14,0,5,40,40,0,1
 Style: Big,DejaVu Sans,140,&H0000E5FF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,2,0,1,12,7,5,40,40,0,1
+Style: Choice,DejaVu Sans,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,1,0,3,22,0,5,40,40,0,1
+Style: Cmt,DejaVu Sans,50,&H00111111,&H00FFFFFF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,3,26,0,5,40,40,0,1
+Style: Badge,DejaVu Sans,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,2,0,3,16,0,7,40,40,0,1
 Style: Flash,DejaVu Sans,20,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
 
 [Events]
@@ -63,6 +66,29 @@ for sc, t in zip(story["scenes"], tm):
         anim = "{\\pos(540,330)\\c" + col + "\\fscx%d\\fscy%d\\t(0,170,\\fscx%d\\fscy%d)\\t(170,280,\\fscx%d\\fscy%d)\\frz-4}" % (30*k, 30*k, 112*k, 112*k, 100*k, 100*k)
         st = t["start"] + sc.get("overlay_at", 0) * t["dur"] + 0.08
         L.append(f"Dialogue: 3,{ts(st)},{ts(t['start'] + t['dur'])},Big,,0,0,0,,{anim}{ov}")
+    # --- éléments interactifs ---
+    st0, end0 = t["start"], t["start"] + t["dur"]
+    if sc.get("badge"):  # ex. "ÉPISODE 3" en haut à gauche, toute la scène
+        L.append(f"Dialogue: 5,{ts(st0)},{ts(end0)},Badge,,0,0,0,,{{\\pos(50,70)\\3c&H003020E0&}} {sc['badge']} ")
+    if sc.get("comment"):  # VRAI commentaire d'un spectateur (jamais inventé) : {"user": "...", "text": "..."}
+        c = sc["comment"]; at = st0 + sc.get("comment_at", 0.05) * t["dur"]
+        txt = c["text"] if len(c["text"]) <= 60 else c["text"][:57] + "…"
+        L.append(f"Dialogue: 5,{ts(at)},{ts(end0)},Cmt,,0,0,0,,{{\\pos(540,560)\\fscx60\\fscy60\\t(0,150,\\fscx100\\fscy100)}}{{\\c&H00808080&\\fs52}}{c.get('user', 'Un abonné')} a commenté :\\N{{\\c&H00111111&\\fs72\\b1}}{txt}")
+    if sc.get("choices"):  # ["VENDRE", "PARIER", "AUTRE IDÉE ?"] -> panneaux 1/2/3 qui apparaissent un par un
+        cols = ["&H003C3CE6&", "&H00D2961E&", "&H0032B432&", "&H0000A5FF&"]
+        at = st0 + sc.get("choices_at", 0.2) * t["dur"]
+        n = len(sc["choices"])
+        for k, ch in enumerate(sc["choices"]):
+            y = 640 + k * 175 - (n - 3) * 80
+            a = at + k * 0.45
+            L.append(f"Dialogue: 6,{ts(a)},{ts(end0)},Choice,,0,0,0,,{{\\pos(540,{y})\\3c{cols[k % 4]}\\fscx40\\fscy40\\t(0,140,\\fscx108\\fscy108)\\t(140,220,\\fscx100\\fscy100)}} {k + 1}  {ch.upper()} ")
+        cta = sc.get("choices_cta", "RÉPONDS EN COMMENTAIRE !")
+        a = at + n * 0.45
+        L.append(f"Dialogue: 6,{ts(a)},{ts(end0)},Big,,0,0,0,,{{\\pos(540,{640 + n * 175 - (n - 3) * 80 + 20})\\fs58\\c&H00FFFFFF&\\t(0,400,\\fscx106\\fscy106)\\t(400,800,\\fscx100\\fscy100)}}{cta}")
+    if sc.get("countdown"):  # compte à rebours N..1 à la fin de la scène (laisse le temps de répondre)
+        n = int(sc["countdown"]); a = end0 - n
+        for k in range(n):
+            L.append(f"Dialogue: 7,{ts(a + k)},{ts(a + k + 0.95)},Big,,0,0,0,,{{\\pos(900,330)\\fs170\\c&H0000E5FF&\\fscx140\\fscy140\\t(0,250,\\fscx100\\fscy100)}}{n - k}")
     if "flash" in sc.get("fx", []):
         L.append(f"Dialogue: 4,{ts(t['start'])},{ts(t['start'] + 0.35)},Flash,,0,0,0,,{{\\pos(0,0)\\fad(0,300)\\p1}}m 0 0 l 1080 0 1080 1920 0 1920{{\\p0}}")
 open(f"{B}/subs.ass", "w", encoding="utf-8").write(head + "\n".join(L) + "\n")

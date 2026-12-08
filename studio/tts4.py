@@ -100,7 +100,7 @@ for i, sc in enumerate(story["scenes"]):
         seg.append(y); cur += len(y) / SR
         if j < len(lines) - 1:
             seg.append(np.zeros(int(GAP * SR), np.float32)); cur += GAP
-    tail = max(PAD, sc.get("min", 0) - cur)
+    tail = max(PAD, sc.get("min", 0) - cur, sc.get("hold", 0))
     seg.append(np.zeros(int(tail * SR), np.float32)); cur += tail
     timings.append({"start": t, "dur": cur, "lines": lt,
                     "speech_start": lt[0]["t"] if lt else t, "speech_dur": sum(x["d"] for x in lt)})

@@ -36,7 +36,7 @@ for i, (sc, ln) in enumerate(zip(scenes, lines)):
     d = ln["durationSeconds"]
     lead = LEAD if i == 0 else 0.0
     cur = lead + d
-    tail = max(PAD, sc.get("min", 0) - cur); cur += tail
+    tail = max(PAD, sc.get("min", 0) - cur, sc.get("hold", 0)); cur += tail
     timings.append({"start": t, "dur": cur, "lines": [{"t": t + lead, "d": d, "text": sc["text"], "voice": "narr", "who": None}],
                     "speech_start": t + lead, "speech_dur": d})
     if y is not None:

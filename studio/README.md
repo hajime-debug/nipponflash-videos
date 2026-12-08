@@ -12,3 +12,16 @@ Ancienne voix Chatterbox (NF_TTS=chatterbox) : python3 -m venv /home/claude/cbx 
   Rendu CPU : ~10 min de voix pour une vidéo de 60 s.
   Si Chatterbox échoue, make.sh repasse automatiquement sur Kokoro (tts2.py) et affiche « VOIX: kokoro (repli) ».
 Les vidéos finies vont dans videos/<nom>.mp4 (importées par vidIQ via raw.githubusercontent.com).
+
+FORMATS (alternance) :
+- Jours impairs du cycle = HISTOIRE classique (« Dans ce lieu, tout le monde… sauf moi », 2 essais ratés, FAIT RÉEL), en variant les accroches
+  et les thèmes (manières, nourriture, objets/inventions, prix, transports, saisons/fêtes, lieux insolites, langue/gestes…).
+- 1 jour sur 2 = épisode INTERACTIF de la série « Yuki au Japon : c'est toi qui décides ! » (inspiré des séries « Jour X » où les commentaires
+  décident de la suite) : badge ÉPISODE N, rappel du vote précédent (vrai commentaire affiché, jamais inventé), aventure + FAIT RÉEL,
+  quiz « devine avant Yuki » avec compte à rebours, et dilemme final 1/2/3 « réponds en commentaire ».
+Champs de scène interactifs (subs2.py) :
+  "badge": "ÉPISODE 3"                     -> étiquette en haut à gauche
+  "comment": {"user": "Un abonné", "text": "…"}, "comment_at": 0.05   -> bulle de commentaire (texte RÉEL d'un spectateur uniquement)
+  "choices": ["…", "…", "Autre idée ?"], "choices_at": 0.2, "choices_cta": "RÉPONDS 1, 2 OU 3 !"  -> panneaux de choix
+  "countdown": 3                           -> compte à rebours dans les dernières secondes de la scène
+  "hold": 3                                -> secondes de silence ajoutées après la voix (pour laisser répondre / le compte à rebours)
