@@ -104,6 +104,19 @@
    "tiktok": "scheduled",
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=PTUP91OaaE8"
+  },
+  "2026-12-10": {
+   "video": "baguettes",
+   "file": "videos/baguettes.mp4",
+   "voice": "pocket",
+   "postId": "8b69e753-49e3-4df5-8923-08a36cc5d7dd",
+   "publicationIds": {
+    "youtube": "7b18485b-72e4-4d25-8a25-58d6d3a0564f",
+    "tiktok": "af2ebc9d-9961-4998-8745-c0ec3b8a1a37"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=ENGeum9IqBk"
   }
  },
  "vidiqVoiceWeeks": {
