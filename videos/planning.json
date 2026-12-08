@@ -1,5 +1,5 @@
 {
- "_info": "Planning NipponFlash : une entrée par jour (publication à 18:00 Europe/Brussels). youtube/tiktok = scheduled (programmé, confirmé à l'envoi) | probable (non vérifiable via vidIQ) | pending (pas encore envoyé) | failed. vidIQ n'affiche plus la date YouTube après l'envoi : ce fichier fait foi. Une entrée peut avoir \"extras\" : vidéos supplémentaires du même jour (autre heure). voice = pocket (Estelle, défaut) | vidiq (ElevenLabs, 1 par semaine) | kokoro. format = histoire | liste | jamais | vraifaux | prix | interactif (1 jour sur 2 interactif, voir studio/README.md). serie = état de la série interactive « Yuki au Japon : c'est toi qui décides ! ».",
+ "_info": "Planning NipponFlash : une entrée par jour (publication à 18:00 Europe/Brussels). youtube/tiktok = scheduled (programmé, confirmé à l'envoi) | probable (non vérifiable via vidIQ) | pending (pas encore envoyé) | failed. vidIQ n'affiche plus la date YouTube après l'envoi : ce fichier fait foi. Une entrée peut avoir \"extras\" : vidéos supplémentaires du même jour (autre heure). voice = pocket (Estelle, défaut) | vidiq (ElevenLabs, 1 par semaine) | kokoro. format = histoire | liste | jamais | vraifaux | prix | interactif. Bloc serie12 = série interactive 2D publiée chaque jour à 12:00 (tâche « NipponFlash série interactive 12h »).",
  "days": {
   "2026-12-03": {
    "video": "poubelles",
@@ -130,9 +130,47 @@
  "vidiqVoiceWeeks": {
   "2026-W49": "distributeurs"
  },
- "serie": {
-  "nom": "Yuki au Japon : c'est toi qui décides !",
-  "episode": 0,
-  "dernier": null
+ "serie12": {
+  "arc": {
+   "titre": "La gare qui n'existe pas",
+   "slug": "kisaragi",
+   "episode": 1,
+   "totalPrevu": "3 à 5",
+   "resume": [
+    "Ép. 1 : Yuki s'endort dans le dernier train, se réveille seule ; le train s'arrête à Kisaragi, gare absente des cartes ; tambours, cloche ; un vieil homme lui dit de descendre car le train ne repartira pas ; les portes vont se fermer dans 10 secondes."
+   ],
+   "choix": [
+    "1 Je descends",
+    "2 Je reste dans le train",
+    "3 J'appelle mes parents"
+   ],
+   "vote": null,
+   "personnages": {
+    "yuki": "yuki_coat",
+    "vieux": "oldman (voix oldman)"
+   },
+   "decors": [
+    "train",
+    "train_side",
+    "platform"
+   ]
+  },
+  "episodes": {
+   "2026-12-09": {
+    "video": "kisaragi1",
+    "file": "videos/kisaragi1.mp4",
+    "episode": 1,
+    "time": "12:00",
+    "voice": "pocket",
+    "postId": "b6273eee-fd0e-4800-8c1c-d7cec58d513d",
+    "publicationIds": {
+     "youtube": "b9ab65c1-8a75-4537-9953-39f6d007b0d5",
+     "tiktok": "5beb0d81-2263-48e6-abe4-6a8e906ffe6a"
+    },
+    "tiktok": "scheduled",
+    "youtube": "scheduled",
+    "youtubeUrl": "https://www.youtube.com/watch?v=7rLTHhLZBWg"
+   }
+  }
  }
 }
