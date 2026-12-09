@@ -20,10 +20,10 @@
 6. INTERACTIF (1 jour sur 2) : série « Yuki au Japon : c'est toi qui décides ! », voir README.
 
 ## Réserve de thèmes pas encore traités (à vérifier avant usage, puis à barrer)
-- Toilettes high-tech (washlet, bruit d'eau « Otohime »)
-- Parapluies transparents partagés ou oubliés
+- ~~Toilettes high-tech (washlet, bruit d'eau « Otohime »)~~ fait (troischoses, liste, 2026-12-11)
+- Parapluies transparents partagés ou oubliés (housses à parapluie déjà faites dans troischoses)
 - Gachapon et capsules
-- Taxis à porte automatique et chauffeurs en gants blancs
+- ~~Taxis à porte automatique~~ fait (troischoses) ; reste : chauffeurs en gants blancs
 - Escalator : à gauche à Tokyo, à droite à Osaka
 - Objets perdus rendus (portefeuilles rapportés à la police)
 - Masques en hiver (politesse quand on est malade)

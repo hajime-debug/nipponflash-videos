@@ -125,10 +125,30 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=ENGeum9IqBk",
    "format": "histoire"
+  },
+  "2026-12-11": {
+   "video": "troischoses",
+   "file": "videos/troischoses.mp4",
+   "format": "liste",
+   "voice": "vidiq",
+   "postId": "38248e13-5156-4522-b7f0-18fb044156a0",
+   "publicationIds": {
+    "youtube": "0bae876a-d592-4538-a2b3-00a9f1e60960",
+    "tiktok": "e7442418-c1b9-4a95-962c-a2d4d9bf6a6c"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=GlR0WIr1Ms0",
+   "themes": [
+    "taxi porte automatique",
+    "housse à parapluie",
+    "toilettes washlet / Otohime"
+   ]
   }
  },
  "vidiqVoiceWeeks": {
-  "2026-W49": "distributeurs"
+  "2026-W49": "distributeurs",
+  "2026-W50": "troischoses"
  },
  "serie12": {
   "arc": {
