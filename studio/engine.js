@@ -203,6 +203,10 @@ function makeProps(arm) {
   { const o = g('bill'); box(1.0, 0.04, 0.5, 0xd8e4c4, 0, 0, 0.8, o); box(0.3, 0.05, 0.3, 0x9c7a4a, 0.25, 0.01, 0.8, o, false); box(0.12, 0.05, 0.4, 0x6b8f5e, -0.3, 0.01, 0.8, o, false); }
   { const o = g('gift'); box(0.9, 0.8, 0.9, 0xe11d48, 0, 0, 0.7, o); box(0.95, 0.15, 0.2, 0xffd60a, 0, 0.2, 0.7, o, false); box(0.2, 0.15, 0.95, 0xffd60a, 0, 0.2, 0.7, o, false); }
   { const o = g('tray'); box(1.6, 0.08, 1.1, 0x8fb8d8, 0, 0, 0.8, o); cyl(0.3, 0.22, 0.28, 0xffffff, -0.4, 0.17, 0.6, o, 10, false); cyl(0.3, 0.22, 0.28, 0xe8a33d, 0.4, 0.17, 0.6, o, 10, false); box(0.28, 0.5, 0.28, 0xffffff, 0.45, 0.29, 1.15, o, false); box(0.29, 0.14, 0.29, 0x3b82f6, 0.45, 0.4, 1.15, o, false); }
+  { const o = g('umbrella'); box(0.07, 3.0, 0.07, 0x333333, 0, -1.0, 0.4, o); cyl(0.04, 0.32, 2.2, 0x2563eb, 0, -1.3, 0.4, o, 10); box(0.1, 0.1, 0.5, 0x7a4a24, 0, 0.5, 0.6, o, false); o.rotation.x = 0.15; }
+  { const o = g('umbrella_bag'); box(0.07, 3.0, 0.07, 0x333333, 0, -1.0, 0.4, o); cyl(0.04, 0.32, 2.2, 0x2563eb, 0, -1.3, 0.4, o, 10); box(0.1, 0.1, 0.5, 0x7a4a24, 0, 0.5, 0.6, o, false);
+    const sl = cyl(0.42, 0.42, 2.9, new THREE.MeshLambertMaterial({ color: 0xffffff, transparent: true, opacity: 0.45 }), 0, -1.15, 0.4, o, 12, false); o.rotation.x = 0.15; }
+  { const o = g('umbrella_open'); box(0.08, 4.6, 0.08, 0x333333, 0, 2.2, 0.4, o); cyl(0.12, 3.2, 1.1, 0x2563eb, 0, 4.6, 0.4, o, 12); cyl(0.1, 0.1, 0.4, 0x333333, 0, 5.3, 0.4, o, 6, false); }
   { const o = g('ladle'); box(0.09, 0.09, 2.0, 0xc0c6cc, 0, 0.1, 0.9, o); const c = cyl(0.32, 0.22, 0.25, 0xc0c6cc, 0, 0.0, 1.95, o, 10, false); }
   { const o = g('pot'); cyl(0.75, 0.7, 1.1, 0xc0c6cc, 0, -0.2, 0.9, o, 14); cyl(0.78, 0.78, 0.1, 0x9aa1a8, 0, 0.38, 0.9, o, 14, false); }
   { const o = g('chopsticks_food'); box(0.07, 0.07, 1.8, 0xb5651d, -0.08, 0, 0.7, o); box(0.07, 0.07, 1.8, 0xb5651d, 0.08, 0, 0.7, o); box(0.34, 0.3, 0.75, 0xf2b93b, 0, 0, 1.75, o); box(0.2, 0.18, 0.25, 0xe8552d, 0, 0, 2.2, o, false); }
@@ -343,6 +347,7 @@ function instanced(geo, matl, n) { const m = new THREE.InstancedMesh(geo, matl, 
 const PET = instanced(new THREE.PlaneGeometry(0.35, 0.25), new THREE.MeshBasicMaterial({ color: 0xffb7d0, side: THREE.DoubleSide }), 220);
 const CONF = instanced(new THREE.PlaneGeometry(0.3, 0.5), new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide }), 260);
 const SNOW = instanced(new THREE.PlaneGeometry(0.2, 0.2), new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide }), 200);
+const RAIN = instanced(new THREE.PlaneGeometry(0.05, 1.1), new THREE.MeshBasicMaterial({ color: 0xcfe4ff, transparent: true, opacity: 0.6, side: THREE.DoubleSide }), 400);
 { const cc = [0xff4d6d, 0xffd60a, 0x4cc9f0, 0x80ed99, 0xc77dff, 0xff9f1c]; const col = new THREE.Color(); for (let i = 0; i < 260; i++) { col.set(cc[i % 6]); CONF.setColorAt(i, col); } }
 const dummy = new THREE.Object3D();
 function fieldParticles(mesh, t, center, n, opt) {
@@ -352,7 +357,7 @@ function fieldParticles(mesh, t, center, n, opt) {
     const x = center.x + (((rnd(i) * sx + t * (opt.vx || 0.6) * (0.5 + rnd(i + 3))) % sx) + sx) % sx - sx / 2;
     const y = center.y + sy / 2 - (((rnd(i + 7) * sy + t * opt.fall * (0.6 + rnd(i + 5) * 0.8)) % sy) + sy) % sy;
     const z = center.z + (((rnd(i + 11) * sz) % sz) + sz) % sz - sz / 2 + Math.sin(t + i) * 0.5;
-    dummy.position.set(x, y, z); dummy.rotation.set(t * (1 + rnd(i)) * 2 + i, t * 1.3 + i, t * 0.7);
+    dummy.position.set(x, y, z); if (opt.norot) dummy.rotation.set(0, 0, 0.12); else dummy.rotation.set(t * (1 + rnd(i)) * 2 + i, t * 1.3 + i, t * 0.7);
     dummy.scale.setScalar(1); dummy.updateMatrix(); mesh.setMatrixAt(i, dummy.matrix);
   }
   mesh.instanceMatrix.needsUpdate = true;
@@ -425,6 +430,18 @@ const buildStreet = (g, opt = {}) => {
   { cyl(0.85, 0.85, 3.4, 0xd62828, -8.6, 1.7, 2, g, 16); cyl(0.9, 0.9, 0.3, 0xb01e1e, -8.6, 3.5, 2, g, 16); box(1.0, 0.18, 0.2, 0x111111, -8.6, 2.8, 2.86, g, false);
     const pm = canvasTex(64, 64, (c) => { c.fillStyle = '#fff'; c.fillRect(0, 0, 64, 64); c.fillStyle = '#d62828'; c.font = `bold 50px ${JP}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('〒', 32, 34); });
     texPlane(pm, 0.8, 0.8, g, -8.6, 2.0, 2.87, 0, false); }
+  // taxi (scènes "taxi": true ; "taxiDoor": closed | open | opening) : porte arrière gauche automatique, côté caméra
+  const TX = new THREE.Group(); TX.visible = false; g.add(TX); const z0 = -4, TC = 0x1f2a44;
+  box(14, 2.6, 6, TC, 0, 2.5, z0, TX); box(8, 2.6, 5.6, TC, 1.0, 5.1, z0, TX); box(14.1, 0.25, 6.1, 0xd4af37, 0, 3.0, z0, TX, false);
+  box(2.8, 2.0, 0.15, 0x0f172a, -1.4, 5.1, z0 + 2.82, TX, false); box(2.2, 2.0, 0.15, 0x0f172a, 4.0, 5.1, z0 - 2.82, TX, false);
+  box(0.15, 2.0, 5.0, 0x0f172a, -2.95, 5.1, z0, TX, false); box(0.6, 0.5, 6.1, glow(0xfff4c2, 0.9), -7.0, 2.8, z0, TX, false);
+  for (const wx of [-4.5, 4.5]) for (const wz of [-3, 3]) { const w = cyl(1.25, 1.25, 0.8, 0x111111, wx, 1.25, z0 + wz, TX, 16); w.rotation.x = Math.PI / 2; }
+  { const lt = canvasTex(128, 64, (c) => { c.fillStyle = '#ffd60a'; c.fillRect(0, 0, 128, 64); c.fillStyle = '#111'; c.font = 'bold 40px "DejaVu Sans"'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('TAXI', 64, 34); });
+    box(2.0, 0.9, 0.7, glow(0xffd60a, 0.6), 1.0, 6.85, z0, TX); texPlane(lt, 1.9, 0.85, TX, 1.0, 6.85, z0 + 0.37, 0, false); }
+  const door = new THREE.Group(); door.position.set(1.4, 0, z0 + 3.05); TX.add(door);
+  box(3.6, 2.6, 0.2, TC, 1.8, 2.5, 0, door); box(3.4, 2.2, 0.15, 0x0f172a, 1.8, 5.0, 0, door, false); box(3.6, 0.25, 0.22, 0xd4af37, 1.8, 3.0, 0, door, false);
+  box(3.6, 0.3, 0.25, TC, 1.8, 6.2, 0, door, false); box(0.6, 0.15, 0.1, 0xcccccc, 3.0, 3.6, 0.15, door, false);
+  g.userData.toggles = (sc, x = 0) => { TX.visible = !!sc.taxi; const d = sc.taxiDoor; door.rotation.y = d === 'open' ? -1.25 : d === 'opening' ? -1.25 * ease((x - 0.25) / 0.3) : 0; };
   return (t) => { lanterns.forEach((l, i) => l.rotation.z = Math.sin(t * 1.5 + i) * 0.05); };
 };
 defineSet('street', 'day', buildStreet, { wide: { from: [0, 8, 32], to: [0, 6.5, 18], look: [0, 4, -10], look2: [0, 4.5, 2] } });
@@ -689,6 +706,13 @@ defineSet('konbini', 'shop', (g) => {
   const poster = (txt, bg, fg) => canvasTex(256, 360, (c) => { c.fillStyle = bg; c.fillRect(0, 0, 256, 360); c.fillStyle = fg; c.font = `bold 70px ${JP}`; c.textAlign = 'center'; c.textBaseline = 'middle'; [...txt].forEach((ch, i) => c.fillText(ch, 128, 60 + i * 80)); });
   texPlane(poster('新発売', '#ffe066', '#c2185b'), 3.6, 5, g, -13.7, 7.4, -3, Math.PI / 2, false); texPlane(poster('おにぎり', '#fff', '#1e3a8a'), 3.6, 5, g, -13.7, 7.4, 3, Math.PI / 2, false);
   texPlane(poster('弁当', '#ff6b6b', '#fff'), 3.6, 5, g, -13.7, 7.4, 9, Math.PI / 2, false);
+  // support à housses de parapluie (scènes "kasa": true)
+  const KS = new THREE.Group(); KS.visible = false; g.add(KS);
+  box(2.4, 0.4, 2.0, 0x9aa3ad, -6, 0.2, 9, KS); box(0.3, 4.2, 0.3, 0x55606e, -6, 2.3, 9, KS); box(2.6, 1.6, 1.6, 0xd9dde4, -6, 4.6, 9, KS);
+  cyl(0.55, 0.55, 1.4, new THREE.MeshLambertMaterial({ color: 0xffffff, transparent: true, opacity: 0.6 }), -6, 3.4, 9.9, KS, 12);
+  { const t = canvasTex(256, 96, (c) => { c.fillStyle = '#1e3a8a'; c.fillRect(0, 0, 256, 96); c.fillStyle = '#fff'; c.font = `bold 64px ${JP}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('傘袋 ☂', 128, 52); });
+    texPlane(t, 2.5, 0.95, KS, -6, 4.7, 9.82, 0, false); }
+  g.userData.toggles = (sc) => { KS.visible = !!sc.kasa; };
   const mats = []; const steam = [[9.5, 4.9, 11]];
   return (t) => { steam.forEach((p, i) => risers(softTex, p, t + i, 5, 0.5, 3, 1.4, 0.8, 0.4)); };
 }, { wide: { from: [0, 9, 16], to: [0, 8, 12], look: [0, 4.5, -4], look2: [0, 4.5, -4] } });
@@ -819,7 +843,12 @@ defineSet('house', 'indoor', (g) => {
   const sneakers = shoePair(g, -3.5, 0, 8.6, 0xff3b30, 0, 0xffffff);
   const slipOff = slipperPair(g, 0.0, 0.9, -1.2, 0x5b8def, -Math.PI / 2);
   for (const x of [-8, 0, 8]) lantern(g, x, 11.8, -2, 0xfff1d0, 1.0);
-  g.userData.toggles = (sc) => { sneakers.visible = !!sc.shoesOff; slipOff.visible = !!sc.slippersOff; tslip.visible = sc.tslip !== false; };
+  // washlet (scènes "washlet": true) : panneau de boutons + boîtier Otohime
+  const WL = new THREE.Group(); WL.visible = false; g.add(WL);
+  box(0.5, 0.5, 1.6, 0xe5e7eb, -8.75, 2.75, -10.3, WL); [[0x3b82f6, -10.8], [0xec4899, -10.45], [0x22c55e, -10.1], [0xf59e0b, -9.75]].forEach(([c, z]) => box(0.3, 0.12, 0.25, glow(c, 0.5), -8.75, 3.06, z, WL, false));
+  { const t = canvasTex(160, 200, (c) => { c.fillStyle = '#ffffff'; c.fillRect(0, 0, 160, 200); c.fillStyle = '#c2185b'; c.font = `bold 52px ${JP}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('音姫', 80, 60); c.font = 'bold 80px "DejaVu Sans"'; c.fillText('♪', 80, 140); });
+    box(1.3, 1.6, 0.25, 0xffffff, -8.2, 5.0, -11.6, WL); texPlane(t, 1.2, 1.5, WL, -8.2, 5.0, -11.46, 0, false); }
+  g.userData.toggles = (sc) => { sneakers.visible = !!sc.shoesOff; slipOff.visible = !!sc.slippersOff; tslip.visible = sc.tslip !== false; WL.visible = !!sc.washlet; };
 }, { wide: { from: [0, 9, 24], to: [0, 8.5, 20], look: [0, 3.5, -2], look2: [0, 3.5, -3] } });
 Object.assign(STYLES, {
   yuki_out: { ...STYLES.yuki, shoes: 0xff3b30 }, yuki_socks: { ...STYLES.yuki, shoes: 0xffffff }, yuki_slip: { ...STYLES.yuki, shoes: 0x5b8def }, yuki_tslip: { ...STYLES.yuki, shoes: 0xff7ab8 },
@@ -883,12 +912,13 @@ function setCamera(sc, t, D, used, idx) {
 }
 function doFx(sc, t, D, used) {
   const fx = sc.fx || []; const fwd = new THREE.Vector3(); camera.getWorldDirection(fwd); const center = camera.position.clone().addScaledVector(fwd, 12);
-  PET.visible = CONF.visible = SNOW.visible = false;
+  PET.visible = CONF.visible = SNOW.visible = RAIN.visible = false;
   for (const f of fx) {
     const ty = typeof f === 'string' ? f : f.type;
     if (ty === 'petals') fieldParticles(PET, t, center, 160, { fall: 1.3, vx: 0.8, sy: 18 });
     else if (ty === 'confetti') { const k = typeof f === 'object' && f.at !== undefined ? f.at : 0; if (t / D >= k) fieldParticles(CONF, t - k * D + 3, center, 240, { fall: 4.5, vx: 0.4, sy: 20, sx: 22, sz: 22 }); }
     else if (ty === 'snow') fieldParticles(SNOW, t, center, 200, { fall: 1.2, vx: 0.3 });
+    else if (ty === 'rain') fieldParticles(RAIN, t, center, 400, { fall: 22, vx: 0.05, sy: 20, norot: true });
     else if (ty === 'notes') { const tg = resolveTarget(f.target || 'yuki', used); risers(NOTE_T, [tg.x, tg.y + 5, tg.z], t, 5, 2.5, 6, 1.3); risers(NOTE2_T, [tg.x, tg.y + 5, tg.z], t + 1.3, 4, 3, 6, 1.1); }
     else if (ty === 'hearts') { const tg = resolveTarget(f.target || 'yuki', used); if (t / D >= (f.at || 0)) risers(HEART_T, [tg.x, tg.y + 4.5, tg.z], t, f.n || 6, 2, 5, 1.0); }
     else if (ty === 'sparkle') { const tg = resolveTarget(f.target || 'yuki', used); if (t / D >= (f.at || 0)) for (let i = 0; i < 10; i++) { const ph = (t * 1.2 + rnd(i)) % 1; const s = sprite(SPARK_T, Math.sin(ph * Math.PI)); s.position.set(tg.x + (rnd(i + 1) - 0.5) * 6, tg.y + 1 + rnd(i + 2) * 7, tg.z + (rnd(i + 3) - 0.5) * 3); const sc2 = 0.6 + Math.sin(ph * Math.PI) * 0.9; s.scale.set(sc2, sc2, 1); } }
@@ -905,7 +935,7 @@ window.renderAt = (idx, t, D) => {
   applyPreset(sc.time || set.preset, set.sunPos);
   if (sc.set === 'karaoke_room') { kLyric.text = sc.lyric || '♪ ♪ ♪'; kLyric.p = clamp(t / D); }
   if (set.group.userData.boardK) { const k = sc.board === 'kyushoku'; set.group.userData.boardK.visible = k; set.group.userData.serveTable.visible = k; set.group.userData.trays.visible = !!sc.trays; }
-  if (set.group.userData.toggles) set.group.userData.toggles(sc);
+  if (set.group.userData.toggles) set.group.userData.toggles(sc, t / D);
   if (set.group.userData.beams) set.group.userData.beams.forEach(b => b.visible = !sc.nobeams);
   const used = placeActors(sc, t, D);
   setCamera(sc, t, D, used, idx);
