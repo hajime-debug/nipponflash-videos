@@ -295,6 +295,41 @@ defSet('forest', (g, sc) => { // forêt de nuit, sentier
   return (t) => fog.setAttribute('x', -400 + Math.sin(t * 0.4) * 80);
 });
 
+defSet('tunnel', (g, sc) => { // tunnel de nuit vu depuis la voie : voûte, rails qui filent vers une lumière au loin (sc.light : false pour l'éteindre, sc.flicker)
+  R(g, -400, -200, 1900, 2400, '#07080f', { stroke: 'none' });
+  const rings = el('g', {}, g);
+  for (let i = 0; i < 9; i++) { const k = Math.pow(0.68, i), w = 1500 * k, h = 1700 * k;
+    el('path', { d: `M${540 - w / 2} 1330 L${540 - w / 2} ${1330 - h * 0.55} Q${540 - w / 2} ${1330 - h} 540 ${1330 - h} Q${540 + w / 2} ${1330 - h} ${540 + w / 2} ${1330 - h * 0.55} L${540 + w / 2} 1330`,
+      fill: 'none', stroke: i % 2 ? '#1c2030' : '#262b3e', 'stroke-width': Math.max(4, 40 * k) }, rings); }
+  const glow = el('g', {}, g); el('ellipse', { cx: 540, cy: 1220, rx: 260, ry: 200, fill: 'url(#lampglow)' }, glow); el('ellipse', W({ cx: 540, cy: 1240, rx: 34, ry: 40, fill: '#fff6c9', 'stroke-width': 4 }), glow);
+  if (sc.light === false) glow.style.display = 'none';
+  el('path', { d: 'M-400 2200 L500 1330 L580 1330 L1480 2200 Z', fill: '#2a2620' }, g);
+  for (let i = 0; i < 14; i++) { const z = Math.pow(i / 13, 2.2), y = 1335 + z * 860, w = 40 + z * 900; R(g, 540 - w / 2, y, w, 8 + z * 30, '#4a3a2a', { stroke: 'none' }); }
+  el('line', { x1: 525, y1: 1330, x2: 60, y2: 2200, stroke: '#9aa1a8', 'stroke-width': 14 }, g); el('line', { x1: 555, y1: 1330, x2: 1020, y2: 2200, stroke: '#9aa1a8', 'stroke-width': 14 }, g);
+  const em = el('g', {}, g); [[150, 1050, 1], [930, 1050, 1], [330, 1180, 0.6], [750, 1180, 0.6]].forEach(([x, y, s]) => { el('circle', { cx: x, cy: y, r: 70 * s, fill: 'url(#redglow)' }, em); el('circle', { cx: x, cy: y, r: 10 * s, fill: '#ff6b5b' }, em); });
+  return (t) => { glow.setAttribute('opacity', 0.75 + 0.25 * Math.sin(t * 2.2)); em.setAttribute('opacity', sc.flicker ? (rnd(Math.floor(t * 10)) > 0.7 ? 0.2 : 1) : 0.8 + 0.2 * Math.sin(t * 3)); };
+});
+
+defSet('phone', (g, sc) => { // gros plan sur un téléphone tenu en main (sc.caller, sc.status, sc.bars 0-4, sc.call : ondes d'appel, sc.ended : appel coupé, sc.glitch)
+  R(g, -400, -200, 1900, 2400, '#1a1d2e', { stroke: 'none' });
+  for (let i = 0; i < 6; i++) el('circle', { cx: rnd(i + 3) * 1080, cy: 300 + rnd(i + 11) * 1300, r: 120 + rnd(i) * 160, fill: '#2a2f48', opacity: 0.5 }, g);
+  const ph = el('g', { transform: 'translate(540,980) rotate(-6)' }, g);
+  el('path', W({ d: 'M-330 420 Q-420 620 -380 900 L380 900 Q420 620 330 420 Z', fill: SKIN }), ph);
+  R(ph, -300, -620, 600, 1180, '#20222b', { rx: 70, 'stroke-width': 10 });
+  const scr = R(ph, -265, -560, 530, 1060, '#0f1830', { rx: 40, 'stroke-width': 4 });
+  T_(ph, -150, -495, sc.clock || '00:00', 40, '#fff');
+  for (let i = 0; i < 4; i++) R(ph, 120 + i * 30, -505 - i * 14, 20, 20 + i * 14, i < (sc.bars ?? 0) ? '#ffffff' : '#3a4060', { stroke: 'none', rx: 4 });
+  const waves = el('g', {}, ph);
+  el('circle', W({ cx: 0, cy: -290, r: 120, fill: '#ff9aa2', 'stroke-width': 6 }), ph);
+  el('circle', { cx: 0, cy: -320, r: 44, fill: '#fff' }, ph); el('path', { d: 'M-78 -205 Q0 -300 78 -205 Z', fill: '#fff' }, ph);
+  T_(ph, 0, -110, sc.caller || 'Maman', 76, '#fff');
+  T_(ph, 0, -30, sc.status || 'Appel…', 44, sc.ended ? '#ff6b6b' : '#9fe0a8');
+  el('circle', W({ cx: 0, cy: 330, r: 80, fill: '#e63946', 'stroke-width': 6 }), ph); R(ph, -40, 318, 80, 24, '#fff', { stroke: 'none', rx: 12 });
+  return (t) => { while (waves.firstChild) waves.removeChild(waves.firstChild);
+    if (sc.call && !sc.ended) for (let k = 0; k < 3; k++) { const p = (t * 0.8 + k / 3) % 1; el('circle', { cx: 0, cy: -290, r: 120 + p * 140, fill: 'none', stroke: '#9fe0a8', 'stroke-width': 6, opacity: 1 - p }, waves); }
+    if (sc.glitch) { const gl = rnd(Math.floor(t * 14)) > 0.6; scr.setAttribute('fill', gl ? '#3a0d14' : '#0f1830'); ph.setAttribute('transform', `translate(${540 + (gl ? 14 : 0)},980) rotate(-6)`); } };
+});
+
 defSet('room', (g, sc) => { // chambre / pièce de nuit
   const night = sc.time !== 'day';
   R(g, -400, -200, 1900, 1600, night ? '#3b3f6b' : '#f3e3c3', { stroke: 'none' });
