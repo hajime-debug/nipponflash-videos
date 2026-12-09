@@ -154,26 +154,48 @@
   "arc": {
    "titre": "La gare qui n'existe pas",
    "slug": "kisaragi",
-   "episode": 1,
+   "episode": 2,
    "totalPrevu": "3 à 5",
    "resume": [
-    "Ép. 1 : Yuki s'endort dans le dernier train, se réveille seule ; le train s'arrête à Kisaragi, gare absente des cartes ; tambours, cloche ; un vieil homme lui dit de descendre car le train ne repartira pas ; les portes vont se fermer dans 10 secondes."
+    "Ép. 1 : Yuki s'endort dans le dernier train, se réveille seule ; le train s'arrête à Kisaragi, gare absente des cartes ; tambours, cloche ; un vieil homme lui dit de descendre car le train ne repartira pas ; les portes vont se fermer dans 10 secondes.",
+    "Ép. 2 (vote : J'appelle mes parents) : une barre de réseau, Yuki appelle ; les portes se referment, elle reste dans le train ; le vieil homme devient menaçant ; maman décroche : « on te cherche depuis trois jours ! », papa appelle la police ; le train plonge dans un tunnel, la voix de « maman » devient une voix d'outre-tombe : « descends au prochain arrêt » ; l'écran indique un appel de 0:00 ; le train s'arrête en plein tunnel, une silhouette aux yeux rouges marche vers lui sur les rails."
    ],
    "choix": [
-    "1 Je descends",
-    "2 Je reste dans le train",
-    "3 J'appelle mes parents"
+    "1 Je rappelle maman",
+    "2 Je sors dans le tunnel",
+    "3 Je me cache au fond"
    ],
-   "vote": null,
+   "vote": {
+    "episode1": {
+     "gagnant": "3 J'appelle mes parents",
+     "votes": {
+      "1": 0,
+      "2": 1,
+      "3": 2
+     },
+     "commentaireAffiche": "JAPPELLE PAPA ET MAMA (YouTube, 2 likes)"
+    }
+   },
    "personnages": {
     "yuki": "yuki_coat, voix narr (fille OmniVoice)",
-    "vieux": "oldman, voix oldman (Pocket charles)"
+    "vieux": "oldman, voix oldman (Pocket charles)",
+    "maman": "au téléphone seulement, voix high (fille OmniVoice) ; fausse « maman » = creepy",
+    "ombre": "shadow (silhouette aux yeux rouges dans le tunnel), muette pour l'instant"
    },
    "decors": [
+    "phone",
+    "platform",
     "train",
     "train_side",
-    "platform"
-   ]
+    "tunnel"
+   ],
+   "choixPrecedents": {
+    "1": [
+     "1 Je descends",
+     "2 Je reste dans le train",
+     "3 J'appelle mes parents"
+    ]
+   }
   },
   "episodes": {
    "2026-12-09": {
@@ -187,10 +209,51 @@
      "youtube": "0218bd28-5fca-484d-9128-422eda427c99",
      "tiktok": "0d6e13c7-9395-4553-a7a8-eaf90a0a7064"
     },
-    "tiktok": "scheduled",
-    "youtube": "scheduled",
+    "tiktok": "published",
+    "youtube": "published",
     "youtubeUrl": "https://www.youtube.com/watch?v=F7DaWfupmO8",
     "note": "Refait le 08/12 avec les voix OmniVoice ; l'ancienne version YouTube (7rLTHhLZBWg, voix Estelle) a été repassée en privé par vidIQ, à supprimer dans YouTube Studio."
+   },
+   "2026-12-10": {
+    "video": "kisaragi2",
+    "file": "videos/kisaragi2.mp4",
+    "episode": 2,
+    "time": "12:00",
+    "voice": "omni",
+    "postId": "46e475aa-a72d-4415-846f-6d7e5d095a6a",
+    "publicationIds": {
+     "youtube": "e945b480-ca66-4b3a-a974-44f4bd321c04",
+     "tiktok": "4837e9c9-bb99-4f8f-b231-810308a4fd4e"
+    },
+    "tiktok": "scheduled",
+    "youtube": "scheduled",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Ane4CVWj318",
+    "duree": 52.4
+   }
+  },
+  "commentaires": {
+   "2026-12-09": {
+    "episodeLu": 1,
+    "luLe": "2026-12-09 21:10",
+    "tiktok": {
+     "commentaires": 0,
+     "credits": 0
+    },
+    "youtube": {
+     "commentaires": 3,
+     "credits": 5
+    },
+    "votes": {
+     "1": 0,
+     "2": 1,
+     "3": 2
+    },
+    "gagnant": "3 J'appelle mes parents (2 votes)",
+    "ideesRetenues": [
+     "« papa ET maman » : les deux parents interviennent (maman au téléphone, papa appelle la police)"
+    ],
+    "creditsDepenses": 5,
+    "soldeApres": 68
    }
   }
  }
