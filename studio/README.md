@@ -42,6 +42,8 @@ MOTEUR 2D (validé par Hajime le 2026-12-08 pour la série interactive de 12h) :
 
 SÉRIE INTERACTIVE DE 12H (tous les jours, demande de Hajime du 2026-12-08) : histoires qui accrochent (survie, mystère, légendes, dilemmes,
   catastrophes, évasion…) en arcs de 2 à 6 épisodes, 50-60 s, voix, 3 choix à la fin ; le choix le plus voté en commentaire décide de l'épisode suivant.
+  Depuis le 2026-12-10 (demande de Hajime) : épisodes de 1 min 30 à 2 min (~20 scènes, rappel « Précédemment »), et PLUS de bulle "comment" à l'écran
+  (on annonce juste le choix gagnant). Décors 2D ajoutés : tunnel (light, flicker) et phone (caller, status, bars, call, ended, glitch).
   État dans videos/planning.json, bloc "serie12". Pas de gore, pas de suicide ni d'automutilation, pas de vraies personnes : accessible dès 13 ans.
 
 VOIX OMNIVOICE (DÉFAUT depuis le 2026-12-08, NF_TTS=omni ; NF_TTS=pocket pour revenir à Estelle) : OmniVoice (k2-fsa, moteur par défaut de VoiceStudio), testé le 2026-12-08 à la demande de Hajime.

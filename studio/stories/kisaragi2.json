@@ -34,16 +34,46 @@
    ]
   },
   {
+   "set": "platform",
+   "flicker": true,
+   "text": "Précédemment : je me suis endormie dans le dernier train, et je me suis réveillée à Kisaragi, une gare qui n'existe sur aucune carte.",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 540,
+     "y": 1700,
+     "scale": 0.9,
+     "act": "scared",
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "y": [
+     900,
+     880
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "bell_far",
+     0.3
+    ]
+   ]
+  },
+  {
    "set": "train",
    "flicker": true,
    "stopped": true,
    "trainSign": "きさらぎ",
-   "text": "Vous avez choisi : j'appelle mes parents ! Quelqu'un a même écrit : papa et maman.",
-   "comment": {
-    "user": "Un abonné",
-    "text": "JAPPELLE PAPA ET MAMA"
-   },
-   "comment_at": 0.05,
+   "text": "Et vous avez choisi : j'appelle mes parents !",
    "actors": [
     {
      "id": "yuki",
@@ -174,6 +204,49 @@
    ]
   },
   {
+   "set": "train_side",
+   "doors": "closed",
+   "text": "Il s'approche et frappe contre la vitre. Toc. Toc. Toc.",
+   "actors": [
+    {
+     "id": "vieux",
+     "style": "oldman",
+     "x": 540,
+     "y": 1760,
+     "scale": 1.05,
+     "act": "point",
+     "face": "angry"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.15
+    ],
+    "y": [
+     1000,
+     1050
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "punch",
+     0.45
+    ],
+    [
+     "punch",
+     0.6
+    ],
+    [
+     "punch",
+     0.75
+    ]
+   ]
+  },
+  {
    "set": "phone",
    "call": true,
    "bars": 1,
@@ -206,6 +279,7 @@
   {
    "set": "train",
    "flicker": true,
+   "stopped": true,
    "trainSign": "きさらぎ",
    "lines": [
     {
@@ -257,7 +331,110 @@
    "status": "En ligne",
    "lines": [
     {
-     "text": "Ne raccroche pas ! Papa appelle la police.",
+     "text": "Yuki, c'est papa. Calme-toi. Dis-moi ce que tu vois.",
+     "voice": "deep",
+     "who": "Papa"
+    }
+   ],
+   "actors": [],
+   "cam": {
+    "z": [
+     1.1,
+     1.0
+    ]
+   },
+   "fx": [
+    "vignette"
+   ]
+  },
+  {
+   "set": "train",
+   "flicker": true,
+   "stopped": true,
+   "trainSign": "きさらぎ",
+   "lines": [
+    {
+     "text": "Une gare… Kisaragi. Et un vieil homme qui me fixe.",
+     "say": "Une gare… Kissaragui. Et un vieil homme qui me fixe.",
+     "voice": "whisper",
+     "who": "Yuki"
+    }
+   ],
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 540,
+     "y": 1560,
+     "scale": 0.95,
+     "act": "phone",
+     "prop": "phone",
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.2,
+     1.35
+    ],
+    "y": [
+     800,
+     780
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "phone",
+   "call": true,
+   "bars": 1,
+   "caller": "Maman",
+   "status": "En ligne",
+   "lines": [
+    {
+     "text": "Yuki… cette gare n'existe pas.",
+     "voice": "deep",
+     "who": "Papa"
+    }
+   ],
+   "actors": [],
+   "cam": {
+    "z": [
+     1.0,
+     1.2
+    ]
+   },
+   "fx": [
+    "vignette",
+    {
+     "type": "red",
+     "at": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.65
+    ]
+   ]
+  },
+  {
+   "set": "phone",
+   "call": true,
+   "bars": 1,
+   "caller": "Maman",
+   "status": "En ligne",
+   "lines": [
+    {
+     "text": "Surtout, ne raccroche pas ! Papa appelle la police.",
      "voice": "high",
      "who": "Maman"
     }
@@ -283,7 +460,7 @@
    "set": "tunnel",
    "flicker": true,
    "light": false,
-   "text": "Le train repart et plonge dans un tunnel. Le réseau grésille.",
+   "text": "Mais le train repart tout seul, et plonge dans un tunnel. Le réseau grésille.",
    "actors": [],
    "cam": {
     "z": [
@@ -307,6 +484,51 @@
     [
      "static",
      0.5
+    ]
+   ]
+  },
+  {
+   "set": "train",
+   "flicker": true,
+   "trainSign": "？？？",
+   "text": "Une à une, les lumières du wagon s'éteignent.",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 540,
+     "y": 1560,
+     "scale": 0.95,
+     "act": "scared",
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.15
+    ]
+   },
+   "fx": [
+    "vignette",
+    {
+     "type": "dark",
+     "o": 0.3
+    },
+    {
+     "type": "dark",
+     "at": 0.5,
+     "o": 0.35
+    }
+   ],
+   "sfx": [
+    [
+     "creak",
+     0.2
+    ],
+    [
+     "heartbeat",
+     0.6
     ]
    ]
   },
@@ -343,6 +565,90 @@
     [
      "heartbeat",
      0.4
+    ]
+   ]
+  },
+  {
+   "set": "train",
+   "flicker": true,
+   "trainSign": "？？？",
+   "lines": [
+    {
+     "text": "Maman ? Ce n'est pas toi…",
+     "voice": "whisper",
+     "who": "Yuki"
+    }
+   ],
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 540,
+     "y": 1560,
+     "scale": 0.95,
+     "act": "phone",
+     "prop": "phone",
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.2,
+     1.4
+    ],
+    "y": [
+     800,
+     760
+    ]
+   },
+   "fx": [
+    "vignette",
+    "dark",
+    {
+     "type": "sweat"
+    }
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "phone",
+   "call": true,
+   "glitch": true,
+   "bars": 0,
+   "caller": "Maman",
+   "status": "En ligne",
+   "lines": [
+    {
+     "text": "Si, ma chérie… Descends.",
+     "voice": "creepy",
+     "who": "« Maman »"
+    }
+   ],
+   "actors": [],
+   "cam": {
+    "z": [
+     1.1,
+     1.35
+    ]
+   },
+   "fx": [
+    "vignette",
+    "red",
+    "shake"
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.1
+    ],
+    [
+     "static",
+     0.5
     ]
    ]
   },
@@ -426,10 +732,36 @@
    ]
   },
   {
+   "set": "train_side",
+   "doors": "opening",
+   "text": "Et là… toutes les portes du train s'ouvrent d'un coup.",
+   "actors": [],
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   },
+   "fx": [
+    "vignette",
+    "red"
+   ],
+   "sfx": [
+    [
+     "door",
+     0.2
+    ],
+    [
+     "heartbeat",
+     0.6
+    ]
+   ]
+  },
+  {
    "set": "train",
    "flicker": true,
    "stopped": true,
-   "trainSign": "きさらぎ",
+   "trainSign": "？？？",
    "text": "Alors… tu fais quoi ? Réponds un, deux ou trois en commentaire, ou propose ta propre idée. Le choix le plus voté décide de la suite. Abonne-toi pour voir l'épisode trois !",
    "choices": [
     "Je rappelle maman",
