@@ -51,18 +51,18 @@ const SHOTS: Shot[] = [
   // 1. train
   shot(F(T.n1 - 0.1), F(T.decro - 0.08), { from: { pos: [0.1, 1.55, 6.5], look: [-0.3, 1.0, -2], fov: 50 }, to: { pos: [0.1, 1.5, 4.8], look: [-0.4, 1.0, -2], fov: 48 }, blur: 3, focus: [-1.1, 1.0, 0] }),
   shot(F(T.decro - 0.08), F(T.wagon - 0.08), { from: { pos: [0.7, 1.3, 2.7], look: [-1.1, 1.0, 0], fov: 42 }, to: { pos: [0.55, 1.25, 2.3], look: [-1.1, 1.02, 0], fov: 40 }, glide: 12, blur: 6, kicks: [F(T.fort) + 1] }),
-  shot(F(T.wagon - 0.08), F(T.jap1 - 0.08), { from: { pos: [-0.1, 1.4, 2.6], look: [0.3, 1.0, -3], fov: 52 }, to: { pos: [-0.1, 1.45, 2.2], look: [0.3, 1.0, -3], fov: 50 }, blur: 2, kicks: [F(T.wagon) + 4] }),
+  shot(F(T.wagon - 0.08), F(T.jap1 - 0.08), { from: { pos: [-0.5, 1.35, 2.4], look: [0.6, 1.0, -1.5], fov: 50 }, to: { pos: [-0.5, 1.4, 2.0], look: [0.6, 1.0, -1.5], fov: 48 }, blur: 2, kicks: [F(T.wagon) + 4] }),
   shot(F(T.jap1 - 0.08), F(T.n2 - 0.1), { from: { pos: [0.2, 1.5, 5.5], look: [-0.3, 1.2, -1], fov: 46 }, to: { pos: [0.1, 1.45, 4.2], look: [-0.4, 1.2, -1], fov: 44 }, glide: 14, blur: 4 }),
   // 2. rue : carte de visite
-  shot(F(T.n2 - 0.1), F(T.attr - 0.08), { from: { pos: [RX + 0.1, 1.45, 3.9], look: [RX + 0.05, 1.3, 0], fov: 42 }, to: { pos: [RX + 0.05, 1.45, 3.3], look: [RX + 0.05, 1.3, 0], fov: 40 }, blur: 4 }),
-  shot(F(T.attr - 0.08), F(T.pale - 0.1), { from: { pos: [RX - 0.2, 1.3, 3.2], look: [RX - 0.3, 1.1, 0], fov: 40 }, to: { pos: [RX - 0.25, 1.25, 2.8], look: [RX - 0.3, 1.05, 0], fov: 38 }, glide: 12, blur: 5, kicks: [F(T.hop) + 1] }),
+  shot(F(T.n2 - 0.1), F(T.attr - 0.08), { from: { pos: [RX + 0.1, 1.5, 4.9], look: [RX + 0.05, 1.35, 0], fov: 44 }, to: { pos: [RX + 0.05, 1.5, 4.3], look: [RX + 0.05, 1.35, 0], fov: 42 }, blur: 4 }),
+  shot(F(T.attr - 0.08), F(T.pale - 0.1), { from: { pos: [RX - 0.1, 1.4, 4.0], look: [RX - 0.1, 1.25, 0], fov: 42 }, to: { pos: [RX - 0.15, 1.4, 3.6], look: [RX - 0.15, 1.2, 0], fov: 40 }, glide: 12, blur: 5, kicks: [F(T.hop) + 1] }),
   shot(F(T.pale - 0.1), F(T.labas - 0.08), { from: { pos: [RX + 0.7, 1.55, 2.9], look: [RX + 0.65, 1.45, 0], fov: 36 }, to: { pos: [RX + 0.68, 1.55, 2.4], look: [RX + 0.65, 1.5, 0], fov: 34 }, blur: 7 }),
   shot(F(T.labas - 0.08), F(T.n3 - 0.1), { from: { pos: [RX - 1.8, 1.5, 3.6], look: [RX + 0.1, 1.3, 0], fov: 44 }, to: { pos: [RX - 1.4, 1.45, 3.0], look: [RX + 0.1, 1.3, 0], fov: 42 }, glide: 14, blur: 4 }),
   // 3. ramen
   shot(F(T.n3 - 0.1), F(T.sors - 0.08), { from: { pos: [KX + 3.6, 1.6, 3.2], look: [KX + 0.4, 1.0, -0.5], fov: 46 }, to: { pos: [KX + 3.1, 1.55, 2.6], look: [KX + 0.6, 1.0, -0.5], fov: 44 }, blur: 3 }),
   shot(F(T.sors - 0.08), F(T.compt - 0.08), { from: { pos: [KX + 2.2, 1.3, 2.9], look: [KX + 1.4, 1.0, 0], fov: 42 }, to: { pos: [KX + 2.1, 1.3, 2.5], look: [KX + 1.4, 1.02, 0], fov: 40 }, glide: 12, blur: 6, kicks: [F(T.tres) + 1] }),
   shot(F(T.compt - 0.08), F(T.fait - 0.08), { from: { pos: [KX + 3.4, 1.5, 2.4], look: [KX + 0.2, 1.0, -0.4], fov: 50 }, to: { pos: [KX + 3.1, 1.55, 2.1], look: [KX + 0.2, 1.0, -0.4], fov: 48 }, blur: 2, kicks: [F(T.compt) + 4] }),
-  shot(F(T.fait - 0.08), F(T.bilan - 0.1), { from: { pos: [KX + 1.6, 1.5, 4.0], look: [KX + 1.6, 1.15, 0], fov: 44 }, to: { pos: [KX + 2.6, 1.5, 3.8], look: [KX + 2.8, 1.15, 0.3], fov: 42 }, glide: 14, blur: 4 }),
+  shot(F(T.fait - 0.08), F(T.bilan - 0.1), { from: { pos: [KX + 1.6, 1.5, 4.0], look: [KX + 1.6, 1.15, 0], fov: 44 }, to: { pos: [KX + 3.0, 1.5, 3.9], look: [KX + 3.1, 1.15, 0.4], fov: 42 }, glide: 14, blur: 4 }),
   // fin : rue
   shot(F(T.bilan - 0.1), F(T.toi - 0.08), { from: { pos: [RX + 0.2, 1.7, 7.5], look: [RX, 1.3, 2], fov: 46 }, to: { pos: [RX + 0.1, 1.6, 6.6], look: [RX, 1.3, 2], fov: 44 }, blur: 3 }),
   shot(F(T.toi - 0.08), F(T.abo - 0.1), { from: { pos: [RX + 0.25, 1.55, 6.6], look: [RX, 1.6, 3.2], fov: 42 }, to: { pos: [RX + 0.15, 1.55, 6.1], look: [RX, 1.62, 3.2], fov: 40 }, glide: 14, blur: 6 }),
@@ -162,7 +162,7 @@ const build = (root: THREE.Group) => {
   b.add(box(KX, 0, -0.7, 5.6, 1.0, 0.7), mat("comptoir", { color: "#8b5a2b" }));
   b.add(box(KX, 1.0, -0.7, 5.8, 0.06, 0.8), mat("plan", { color: "#d8b98a" }));
   b.add(box(KX, 0, -2.6, 5.6, 0.95, 0.7), mat("cuisine", { color: "#9aa3ad" }));
-  for (let i = 0; i < 4; i++) { const x = KX - 1.5 + i; b.add(cyl(x, 0, 0.05, 0.05, 0.6, 10), mat("pied", { color: "#444" })); b.add(cyl(x, 0.6, 0.05, 0.22, 0.08, 16), mat("assise", { color: "#c0353a" })); b.add(cyl(x, 1.06, -0.65, 0.17, 0.12, 16, 0.2), mat("bol", { color: "#c0353a" })); }
+  for (let i = 0; i < 4; i++) { const x = KX - 1.5 + i; b.add(cyl(x, 0, 0.05, 0.05, 0.6, 10), mat("pied", { color: "#444" })); b.add(cyl(x, 0.6, 0.05, 0.2, 0.08, 16), mat("assise", { color: "#c0353a" })); b.add(cyl(x, 1.06, -0.65, 0.17, 0.12, 16, 0.2), mat("bol", { color: "#c0353a" })); }
   for (let i = 0; i < 5; i++) nc.add(cyl(KX - 2 + i, 2.6, -1.4, 0.2, 0.45, 12), glow("lanterne", "#ffd9a0", 1.2));
   { const nr = ctex("noren", 512, 256, (g) => { for (let i = 0; i < 4; i++) { g.fillStyle = "#1f3a6a"; g.fillRect(i * 128 + 4, 0, 120, 256); } g.fillStyle = "#fff"; g.textAlign = "center"; g.textBaseline = "middle"; g.font = '900 96px "Noto Sans CJK JP",sans-serif'; ["ら", "ー", "め", "ん"].forEach((c, i) => g.fillText(c, 64 + i * 128, 110)); });
     const m = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 1.0), new THREE.MeshBasicMaterial({ map: nr, side: THREE.DoubleSide, fog: false })); m.position.set(KX + 4.0, 2.6, -1.0); m.rotation.y = -Math.PI / 2; root.add(m); }
@@ -176,11 +176,11 @@ const build = (root: THREE.Group) => {
     if (t < T.n2 + 0.2) {
       const fache = t >= T.wagon - 0.05;
       const sp = [[-1.15, -2.2, 0], [-1.15, 2.0, 1], [1.15, -0.6, 2], [1.15, 1.7, 3], [1.15, -3.4, 4], [-1.15, -4.6, 5], [1.15, 3.9, 1]] as const;
-      sp.forEach(([x, z, v], i) => api.person({ o: PASSANTS[v], okey: "p" + i, x, z, seed: 10 + i, dir: fache ? [-1.15 - x, 0 - z] : [-x, 0], front: { expr: fache ? (i % 2 ? "stern" : "shock") : (i % 3 ? "neutral" : "dazed"), mode: "sit", blink: (f + i * 17) % 90 < 4 }, side: { expr: fache ? "stern" : "neutral", mode: "stand" } }));
+      sp.forEach(([x, z, v], i) => api.person({ o: PASSANTS[v], okey: "p" + i, x, z, seed: 10 + i, view: "front", front: { expr: fache ? (i % 2 ? "stern" : "shock") : (i % 3 ? "neutral" : "dazed"), mode: "sit", blink: (f + i * 17) % 90 < 4, look: fache ? (x > 0 ? -0.8 : 0.8) : 0, facing: fache ? (x > 0 ? -1 : 1) : 0 }, side: { expr: fache ? "stern" : "neutral", mode: "stand" } }));
       const parle = between(T.decro, T.jap1), gene = t >= T.jap1;
-      api.person({ o: YUKI, okey: "yuki", x: -1.15, z: 0, seed: 2, dir: [1, 0], front: { expr: parle ? (t > T.wagon + 0.4 ? "nervous" : "laugh") : gene ? (t > T.rapp ? "smile" : "nervous") : t > T.sonne ? "shock" : "smile", mode: "sit", arms: parle ? "cheeks" : undefined, armK: 0.5, look: parle ? 0.4 : 0 } });
+      api.person({ o: YUKI, okey: "yuki", x: -1.15, z: 0, seed: 2, view: "front", front: { expr: parle ? (t > T.wagon + 0.4 ? "nervous" : "laugh") : gene ? (t > T.rapp ? "smile" : "nervous") : t > T.sonne ? "shock" : "smile", mode: "sit", arms: parle ? "cheeks" : undefined, armK: 0.5, look: parle ? 0.4 : 0 } });
       const ring = between(T.sonne - 0.1, T.decro);
-      if (ring || parle) api.card({ key: "tel" + (ring ? Math.floor(t * 8) % 2 : 9), w: 300, h: 340, draw: telephone(ring ? 1 : 0), x: -0.9, y: ring ? 0.72 + 0.02 * Math.sin(t * 50) : 1.08, z: 0.2, W: 0.2, H: 0.23 });
+      if (ring || parle) api.card({ key: "tel" + (ring ? Math.floor(t * 8) % 2 : 9), w: 300, h: 340, draw: telephone(ring ? 1 : 0), x: -0.7, y: ring ? 0.72 + 0.02 * Math.sin(t * 50) : 0.93, z: 0.25, W: 0.2, H: 0.23 });
       if (ring) api.card({ key: "note" + (Math.floor(t * 4) % 2), w: 220, h: 260, draw: (p) => fxNote(p, Math.floor(t * 4) % 2, "#ffd935"), x: -0.6, y: 1.05 + 0.1 * Math.sin(t * 6), z: 0.25, W: 0.2, H: 0.24 });
       if (between(T.wagon + 0.2, T.jap1)) for (const [x, z] of [[-1.15, -2.2], [1.15, -0.6], [1.15, 1.7]] as const) api.card({ key: "regard", w: 300, h: 160, draw: regard, x, y: 1.75, z, W: 0.3, H: 0.16, soft: true });
       if (between(T.jap1 + 0.1, T.onne)) { const k = pop(ramp(t, T.jap1 + 0.1, T.jap1 + 0.45)); api.card({ key: "cloche", w: 300, h: 300, draw: cloche, x: -0.2, y: 1.75, z: 0.4, W: 0.55 * k, H: 0.55 * k }); }
@@ -194,14 +194,14 @@ const build = (root: THREE.Group) => {
       if (t < T.n1 + 0.2) { // intro : Yuki arrive
         const z = mix(0.5, 3.2, ss(ramp(t, 0, T.moi)));
         api.person({ o: YUKI, okey: "yuki", x: RX, z, seed: 2, front: { expr: t < T.moi ? "grin" : t < T.meme ? "sly" : "laugh", mode: t < T.moi ? "stroll" : "stand", phase: t * 1.2, arms: t > T.meme ? "hips" : undefined } });
-        if (t > T.meme) { const k = pop(ramp(t, T.meme, T.meme + 0.3)); [["1", "#3f6fb5"], ["2", "#2a8f6a"], ["3", "#c0353a"]].forEach(([n, c], i) => api.card({ key: "num" + n, w: 300, h: 300, draw: numero(n, c), x: RX - 0.55 + i * 0.55, y: 2.0, z: 3.0, W: 0.3 * k, H: 0.3 * k })); }
+        if (t > T.meme) { const k = pop(ramp(t, T.meme, T.meme + 0.3)); [["1", "#3f6fb5"], ["2", "#2a8f6a"], ["3", "#c0353a"]].forEach(([n, c], i) => api.card({ key: "num" + n, w: 300, h: 300, draw: numero(n, c), x: RX - 0.48 + i * 0.48, y: 2.0, z: 3.0, W: 0.28 * k, H: 0.3 * k })); }
       } else if (t < T.n3 + 0.2) { // carte de visite
         const dans = t >= T.hop;
         const sal = pale(SALARYMAN, ss(ramp(t, T.pale - 0.2, T.pale + 0.3)) * (t < T.labas ? 1 : 1 - ss(ramp(t, T.labas, T.labas + 0.5))));
         const salExpr = t < T.attr ? "smile" : t < T.pale - 0.1 ? "nervous" : t < T.labas ? "shock" : "smile";
-        api.person({ o: sal, okey: "sal", x: RX + 0.65, z: 0, seed: 7, dir: between(T.pale - 0.15, T.labas) ? undefined : [-1, 0.2], front: { expr: salExpr, mode: "stand", arms: t < T.attr + 0.3 ? "hold" : undefined, tilt: t < T.attr ? 12 : 0 } });
+        api.person({ o: sal, okey: "sal", x: RX + 0.65, z: 0, seed: 7, view: "front", front: { facing: between(T.pale - 0.15, T.labas) ? 0 : -1, look: between(T.pale - 0.15, T.labas) ? 0 : -0.8, expr: salExpr, mode: "stand", arms: t < T.attr + 0.3 ? "hold" : undefined, tilt: t < T.attr ? 12 : 0 } });
         const explique = t >= T.labas;
-        api.person({ o: YUKI, okey: "yuki", x: RX - 0.55, z: 0, seed: 2, dir: [1, 0], front: { expr: explique ? (t > T.lit ? "proud" : "smile") : t < T.attr ? "smile" : t < T.pale ? "grin" : "nervous", mode: "stand", arms: explique ? "hold" : between(T.attr, T.hop + 0.3) ? "point" : undefined, tilt: explique && t > T.deux ? 8 : 0 } });
+        api.person({ o: YUKI, okey: "yuki", x: RX - 0.55, z: 0, seed: 2, view: "front", front: { facing: explique ? 0 : 1, look: explique ? 0 : 0.8, expr: explique ? (t > T.lit ? "proud" : "smile") : t < T.attr ? "smile" : t < T.pale ? "grin" : "nervous", mode: "stand", arms: explique ? "hold" : between(T.attr, T.hop + 0.3) ? "point" : undefined, tilt: explique && t > T.deux ? 8 : 0 } });
         if (t < T.attr + 0.35) api.card({ key: "carte", w: 400, h: 250, draw: carteVisite, x: RX + mix(0.32, -0.2, ss(ramp(t, T.attr, T.attr + 0.35))), y: 1.05, z: 0.15, W: 0.28, H: 0.175 });
         else if (!explique) api.card({ key: "carte", w: 400, h: 250, draw: carteVisite, x: RX - 0.55 + mix(0.1, -0.28, ss(ramp(t, T.hop - 0.25, T.hop))), y: mix(1.0, 0.72, ss(ramp(t, T.hop - 0.25, T.hop))), z: mix(0.15, -0.12, ss(ramp(t, T.hop - 0.1, T.hop))), W: 0.2, H: 0.125, roll: mix(0, 1.2, ss(ramp(t, T.hop - 0.25, T.hop))) });
         if (between(T.hop, T.hop + 0.5)) api.card({ key: "burst" + Math.floor((t - T.hop) * 10), w: 500, h: 500, draw: (p) => fxBurst(p, (t - T.hop) / 0.5), x: RX - 0.75, y: 0.8, z: 0.1, W: 0.6, H: 0.6 });
@@ -211,20 +211,20 @@ const build = (root: THREE.Group) => {
         const k = ss(ramp(t, T.bilan, T.bilan + 0.6));
         api.person({ o: YUKI, okey: "yuki", x: RX, z: 3.2, seed: 2, front: { expr: t < T.toi ? "nervous" : t < T.abo ? "grin" : "laugh", mode: "stand", arms: t >= T.abo ? "up" : t >= T.toi ? "point" : "cheeks", wave: t >= T.abo ? t * 3 : undefined } });
         if (t < T.toi) [[PASSANTS[3], -1.2, 1.0], [SALARYMAN, 0, 0.5], [CHEF, 1.2, 1.0]].forEach(([o, dx, dz], i) => api.person({ o: o as Outfit, okey: "b" + i, x: RX + (dx as number), z: (dz as number) - (1 - k) * 2, seed: 40 + i, dir: [RX - (RX + (dx as number)), 3.2 - (dz as number)], front: { expr: "stern", mode: "stand", arms: "hips" } }));
-        if (between(T.toi, T.abo)) [[telephone(0), "#3f6fb5"], [carteVisite, "#2a8f6a"], [mouchoir(0), "#c0353a"]].forEach(([d, c], i) => { const kk = pop(ramp(t, T.toi + 0.15 * i, T.toi + 0.15 * i + 0.3)); api.card({ key: "n" + i, w: 300, h: 300, draw: numero(String(i + 1), c as string), x: RX - 0.6 + i * 0.6, y: 2.12, z: 3.0, W: 0.22 * kk, H: 0.26 * kk }); api.card({ key: "c" + i, w: i === 1 ? 400 : 300, h: i === 1 ? 250 : 340, draw: d as any, x: RX - 0.6 + i * 0.6, y: 1.88, z: 3.0, W: (i === 1 ? 0.3 : 0.2) * kk, H: (i === 1 ? 0.19 : 0.23) * kk }); });
+        if (between(T.toi, T.abo)) [[telephone(0), "#3f6fb5"], [carteVisite, "#2a8f6a"], [mouchoir(0), "#c0353a"]].forEach(([d, c], i) => { const kk = pop(ramp(t, T.toi + 0.15 * i, T.toi + 0.15 * i + 0.3)); api.card({ key: "n" + i, w: 300, h: 300, draw: numero(String(i + 1), c as string), x: RX - 0.5 + i * 0.5, y: 2.12, z: 3.0, W: 0.22 * kk, H: 0.26 * kk }); api.card({ key: "c" + i, w: i === 1 ? 400 : 300, h: i === 1 ? 250 : 340, draw: d as any, x: RX - 0.5 + i * 0.5, y: 1.88, z: 3.0, W: (i === 1 ? 0.3 : 0.2) * kk, H: (i === 1 ? 0.19 : 0.23) * kk }); });
       }
     }
     // ===== RAMEN =====
     if (between(T.n3 - 0.2, T.bilan + 0.1)) {
       const stare = t >= T.compt - 0.05 && t < T.fait + 0.6;
-      [[-1.5, 0], [-0.5, 3], [0.5, 4]].forEach(([dx, v], i) => api.person({ o: PASSANTS[v], okey: "k" + i, x: KX + dx, z: 0.12, seed: 50 + i, dir: stare ? [1.5 - dx, 0.6] : [0, -1], front: { expr: stare ? (i === 1 ? "shock" : "stern") : "lick", mode: "sit", arms: stare ? undefined : "rub", armK: t * 3 }, side: { expr: stare ? "stern" : "lick", mode: "stand" } }));
+      [[-1.5, 0], [-0.5, 3], [0.5, 4]].forEach(([dx, v], i) => api.person({ o: PASSANTS[v], okey: "k" + i, x: KX + dx, y: 0.3, z: 0.3, seed: 50 + i, view: stare ? "front" : undefined, dir: stare ? undefined : [0, -1], front: { expr: stare ? (i === 1 ? "shock" : "stern") : "lick", mode: "sit", arms: stare ? undefined : "rub", armK: t * 3, facing: stare ? 1 : 0, look: stare ? 0.8 : 0 }, side: { expr: stare ? "stern" : "lick", mode: "stand" } }));
       api.person({ o: CHEF, okey: "chef", x: KX - 0.3, z: -1.7, seed: 60, dir: stare ? [1.8, 1.5] : [0, 1], front: { expr: stare ? "shock" : "grin", mode: "stand", arms: stare ? "hips" : undefined } });
       const part = t >= T.reni + 0.3;
       const yx = part ? mix(KX + 1.5, KX + 3.2, ss(ramp(t, T.reni + 0.3, T.ecart + 0.3))) : KX + 1.5;
       const mouche = between(T.mouche - 0.05, T.compt + 0.3);
-      api.person({ o: YUKI, okey: "yuki", x: yx, z: part ? 0.6 : 0.12, seed: 2, dir: part ? [1, 0.3] : [-0.6, 1], front: { expr: mouche ? (t > T.tres ? "pained" : "nervous") : t >= T.fait ? (part ? "smile" : "nervous") : t > T.nez ? "sad" : "smile", mode: part ? "stand" : "sit", arms: between(T.sors, T.compt + 0.5) ? "cheeks" : undefined, armK: 0.8 }, side: { expr: "smile", mode: "march", phase: t * 1.3, stride: 0.7 } });
-      if (between(T.sors, T.compt + 0.5)) api.card({ key: "mouchoir", w: 300, h: 300, draw: mouchoir(mouche ? Math.floor(t * 12) % 3 : 0), x: KX + 1.5 + 0.02, y: 1.08 + (mouche ? 0.01 * Math.sin(t * 70) : 0), z: 0.3, W: 0.2, H: 0.2 });
-      if (between(T.tres, T.tres + 0.6)) api.card({ key: "puff" + Math.floor((t - T.tres) * 12), w: 300, h: 300, draw: (p) => fxPuff(p, (t - T.tres) / 0.6), x: KX + 1.55, y: 1.15, z: 0.35, W: 0.6, H: 0.6, soft: true });
+      api.person({ o: YUKI, okey: "yuki", x: yx, y: part ? 0 : 0.3, z: part ? 0.6 : 0.3, seed: 2, view: part ? undefined : "front", dir: part ? [1, 0.3] : undefined, front: { expr: mouche ? (t > T.tres ? "pained" : "nervous") : t >= T.fait ? (part ? "smile" : "nervous") : t > T.nez ? "sad" : "smile", mode: part ? "stand" : "sit", arms: between(T.sors, T.compt + 0.5) ? "cheeks" : undefined, armK: 0.8 }, side: { expr: "smile", mode: "march", phase: t * 1.3, stride: 0.7 } });
+      if (between(T.sors, T.compt + 0.5)) api.card({ key: "mouchoir", w: 300, h: 300, draw: mouchoir(mouche ? Math.floor(t * 12) % 3 : 0), x: KX + 1.5 + 0.02, y: 1.1 + (mouche ? 0.01 * Math.sin(t * 70) : 0), z: 0.5, W: 0.24, H: 0.24 });
+      if (between(T.tres, T.tres + 0.6)) api.card({ key: "puff" + Math.floor((t - T.tres) * 12), w: 300, h: 300, draw: (p) => fxPuff(p, (t - T.tres) / 0.6), x: KX + 1.55, y: 1.15, z: 0.55, W: 0.6, H: 0.6, soft: true });
       if (between(T.compt + 0.2, T.fait + 0.6)) for (const dx of [-1.5, -0.5, 0.5]) api.card({ key: "regard", w: 300, h: 160, draw: regard, x: KX + dx, y: 1.85, z: 0.2, W: 0.3, H: 0.16, soft: true });
       if (between(T.fait + 0.6, T.reni)) { const k = pop(ramp(t, T.fait + 0.6, T.fait + 0.95)); api.card({ key: "mx", w: 300, h: 300, draw: (p) => { mouchoir(0)(p); croix(p); }, x: KX + 0.6, y: 1.9, z: 0.4, W: 0.5 * k, H: 0.5 * k }); }
       if (t < T.sors) api.card({ key: "bol", w: 300, h: 300, draw: bol, x: KX + 1.5, y: 1.16, z: -0.45, W: 0.32, H: 0.32 });

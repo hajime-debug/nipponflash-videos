@@ -11,7 +11,7 @@ say = s.say
 for k in range(4): s.bruit(say("sonne") - 0.1 + k * 0.32, cloche(1568 if k % 2 else 1318, .25, .3))
 s.bruit(say("décroche") - 0.05, tic(.5))
 s.bruit(say("Tout le wagon") + 0.15, foule(.6, .3))
-s.coupe_musique(say("Personne") - 0.05, say("Au Japon") - 0.1)
+s.coupe_musique(say("Personne") - 0.05, say("Au Japon, le") - 0.1)
 s.bruit(say("silencieux") - 0.1, pop(900, .5))
 s.bruit(say("rappelle") - 0.05, pop(1200, .4))
 # 2. carte
