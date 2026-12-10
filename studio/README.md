@@ -78,7 +78,7 @@ MOTEUR TOON = moteur de la vidéo de 18h depuis le 2026-12-10 (choix de Hajime :
       Contrôle : cd toon && npx tsc --noEmit ; puis ./toon/make_toon.sh images <nom> 45,155,265,... (une image par plan) et regarder
       la planche : visage sous les sous-titres, sujet coupé, caméra dans un mur, carte hors cadre. Corriger, recommencer.
    4. toon/sons/<nom>.py (copier troiserreurs.py : bruitages sur say("mot"), coupe_musique sur la bascule, mixe -14 LUFS).
-   5. ./toon/make_toon.sh rendu <nom>  (~1,5 s par image : 40-60 min pour 70 s ; setsid nohup + log) -> out/NipponFlash_<nom>.mp4
+   5. ./toon/make_toon.sh rendu <nom>  (~3 s par image sur 2 CPU : 1 h 30 à 2 h pour 70 s ; setsid nohup + log) -> out/NipponFlash_<nom>.mp4
    6. Contrôle final : images extraites du mp4 + retranscription ; puis un agent vérificateur indépendant (Agent) qui ne voit que la vidéo
       (images extraites) et le script, jamais tes conclusions (étape 8 du skill).
   Ne jamais faire npm update (versions figées). Le moteur 3D en blocs (render2.js) reste disponible en secours si le moteur toon échoue.

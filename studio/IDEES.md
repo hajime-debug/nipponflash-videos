@@ -12,6 +12,7 @@
 - **Erreurs de touriste** (POV) : le sac réutilisable au konbini (5,8 M), le premier jour chez Don Quijote (2,5 M).
 
 ## Formats NipponFlash (on alterne)
+0. MOTEUR (depuis 2026-12-10) : vidéos de 18h au moteur toon (studio/toon), 65 à 80 s (TikTok ne paie qu'au-delà d'1 min).
 1. HISTOIRE « Dans ce lieu, tout le monde… sauf moi » (format d'origine) : au plus 1 histoire sur 2.
 2. LISTE « 3 choses au Japon qui devraient exister partout » : Yuki découvre 3 choses, avec un FAIT RÉEL pour chacune.
 3. « NE FAIS JAMAIS ÇA au Japon » : 3 erreurs de Yuki, avec la vraie règle à chaque fois.
@@ -32,7 +33,7 @@
 - Hanami (cerisiers) et réservation des places
 - Omiyage : rapporter des souvenirs au bureau
 - Inemuri déjà fait (train) ; ojigi déjà fait (salut)
-- Cartes de visite (meishi) tendues à deux mains
+- ~~Cartes de visite (meishi) tendues à deux mains~~ fait (troiserreurs, jamais, 2026-12-13) ; faits aussi : ~~téléphone dans le train~~, ~~se moucher en public~~
 - Pas de poubelles déjà fait ; tri des déchets
 - Uniformes et règles des écoles ; club après les cours (bukatsu)
 - Hôtels capsules
