@@ -1,270 +1,289 @@
 {
- "_info": "Planning NipponFlash : une entrée par jour (publication à 18:00 Europe/Brussels). youtube/tiktok = scheduled (programmé, confirmé à l'envoi) | probable (non vérifiable via vidIQ) | pending (pas encore envoyé) | failed. vidIQ n'affiche plus la date YouTube après l'envoi : ce fichier fait foi. Une entrée peut avoir \"extras\" : vidéos supplémentaires du même jour (autre heure). voice = pocket (Estelle, défaut) | vidiq (ElevenLabs, 1 par semaine) | kokoro. format = histoire | liste | jamais | vraifaux | prix | interactif. Bloc serie12 = série interactive 2D publiée chaque jour à 12:00 (tâche « NipponFlash série interactive 12h »).",
- "days": {
-  "2026-12-03": {
-   "video": "poubelles",
-   "file": "videos/poubelles.mp4",
-   "postId": "4f71d7c6-2a56-4d0d-b902-ecb30def1171",
-   "tiktok": "scheduled",
-   "youtube": "scheduled",
-   "youtubeUrl": "https://www.youtube.com/watch?v=dI5xXr6Di28",
-   "format": "histoire"
-  },
-  "2026-12-04": {
-   "video": "salut",
-   "file": "videos/salut.mp4",
-   "postId": "eb24aa06-5777-4630-b709-b6847d1e5353",
-   "tiktok": "scheduled",
-   "youtube": "scheduled",
-   "publicationIds": {
-    "youtube": "54337afb-40b0-434a-a2cb-fb57978ff350",
-    "tiktok": "90dfc2c4-63cd-428f-8f1c-f57ed5c4a859"
-   },
-   "youtubeUrl": "https://www.youtube.com/watch?v=YQRb0T2K5uY",
-   "format": "histoire"
-  },
-  "2026-12-05": {
-   "video": "noel",
-   "postId": "29c200fe-78a7-4e72-b2d6-e0e3f538dc0d",
-   "tiktok": "scheduled",
-   "youtube": "probable",
-   "youtubeUrl": "https://www.youtube.com/watch?v=vtxQwPPCGZ0",
-   "extras": [
-    {
-     "video": "pourboire",
-     "file": "videos/pourboire.mp4",
-     "time": "12:00",
-     "voice": "pocket",
-     "postId": "631c660f-cb96-40ea-8475-88ba3033be8b",
-     "publicationIds": {
-      "youtube": "7c2809e6-cd57-46cd-890c-5a5124bd0d2f",
-      "tiktok": "5f879ecd-f790-45c5-9dd4-60e52131e334"
-     },
-     "tiktok": "scheduled",
-     "youtube": "scheduled",
-     "youtubeUrl": "https://www.youtube.com/watch?v=OJBR_Nm1ahk"
+  "_info": "Planning NipponFlash : une entrée par jour (publication à 18:00 Europe/Brussels). youtube/tiktok = scheduled (programmé, confirmé à l'envoi) | probable (non vérifiable via vidIQ) | pending (pas encore envoyé) | failed. vidIQ n'affiche plus la date YouTube après l'envoi : ce fichier fait foi. Une entrée peut avoir \"extras\" : vidéos supplémentaires du même jour (autre heure). voice = pocket (Estelle, défaut) | vidiq (ElevenLabs, 1 par semaine) | kokoro. format = histoire | liste | jamais | vraifaux | prix | interactif. Bloc serie12 = série interactive 2D publiée chaque jour à 12:00 (tâche « NipponFlash série interactive 12h »).",
+  "days": {
+    "2026-12-03": {
+      "video": "poubelles",
+      "file": "videos/poubelles.mp4",
+      "postId": "4f71d7c6-2a56-4d0d-b902-ecb30def1171",
+      "tiktok": "scheduled",
+      "youtube": "scheduled",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dI5xXr6Di28",
+      "format": "histoire"
     },
-    {
-     "video": "distributeurs",
-     "file": "videos/distributeurs.mp4",
-     "time": "15:00",
-     "voice": "vidiq",
-     "postId": "8460f530-d67e-41a0-a7eb-a7ee0af8d3f6",
-     "publicationIds": {
-      "youtube": "18805c82-4c61-4c8d-9571-4c98290fdaf2",
-      "tiktok": "0f7a7501-7f0a-4c6f-bb41-bf6108f9a421"
-     },
-     "tiktok": "scheduled",
-     "youtube": "scheduled",
-     "youtubeUrl": "https://www.youtube.com/watch?v=XkHcy1b3poE"
+    "2026-12-04": {
+      "video": "salut",
+      "file": "videos/salut.mp4",
+      "postId": "eb24aa06-5777-4630-b709-b6847d1e5353",
+      "tiktok": "scheduled",
+      "youtube": "scheduled",
+      "publicationIds": {
+        "youtube": "54337afb-40b0-434a-a2cb-fb57978ff350",
+        "tiktok": "90dfc2c4-63cd-428f-8f1c-f57ed5c4a859"
+      },
+      "youtubeUrl": "https://www.youtube.com/watch?v=YQRb0T2K5uY",
+      "format": "histoire"
+    },
+    "2026-12-05": {
+      "video": "noel",
+      "postId": "29c200fe-78a7-4e72-b2d6-e0e3f538dc0d",
+      "tiktok": "scheduled",
+      "youtube": "probable",
+      "youtubeUrl": "https://www.youtube.com/watch?v=vtxQwPPCGZ0",
+      "extras": [
+        {
+          "video": "pourboire",
+          "file": "videos/pourboire.mp4",
+          "time": "12:00",
+          "voice": "pocket",
+          "postId": "631c660f-cb96-40ea-8475-88ba3033be8b",
+          "publicationIds": {
+            "youtube": "7c2809e6-cd57-46cd-890c-5a5124bd0d2f",
+            "tiktok": "5f879ecd-f790-45c5-9dd4-60e52131e334"
+          },
+          "tiktok": "scheduled",
+          "youtube": "scheduled",
+          "youtubeUrl": "https://www.youtube.com/watch?v=OJBR_Nm1ahk"
+        },
+        {
+          "video": "distributeurs",
+          "file": "videos/distributeurs.mp4",
+          "time": "15:00",
+          "voice": "vidiq",
+          "postId": "8460f530-d67e-41a0-a7eb-a7ee0af8d3f6",
+          "publicationIds": {
+            "youtube": "18805c82-4c61-4c8d-9571-4c98290fdaf2",
+            "tiktok": "0f7a7501-7f0a-4c6f-bb41-bf6108f9a421"
+          },
+          "tiktok": "scheduled",
+          "youtube": "scheduled",
+          "youtubeUrl": "https://www.youtube.com/watch?v=XkHcy1b3poE"
+        }
+      ],
+      "format": "histoire"
+    },
+    "2026-12-06": {
+      "video": "konbini",
+      "file": "videos/konbini.mp4",
+      "postId": "230767ea-abe9-4ce6-ab88-dc84d3082776",
+      "tiktok": "scheduled",
+      "youtube": "probable",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kKuQB4kMqOE",
+      "format": "histoire"
+    },
+    "2026-12-07": {
+      "video": "tabearuki",
+      "file": "videos/tabearuki.mp4",
+      "voice": "pocket",
+      "postId": "7d558115-a556-4d7e-8ca0-5ce8a079107e",
+      "publicationIds": {
+        "youtube": "b3c188a8-aa4c-4b6b-9b46-c0ec314d065a",
+        "tiktok": "c2799546-d9b7-4099-a22d-76ad5b716995"
+      },
+      "tiktok": "scheduled",
+      "youtube": "scheduled",
+      "youtubeUrl": "https://www.youtube.com/watch?v=c1iTojhOLE0",
+      "format": "histoire"
+    },
+    "2026-12-08": {
+      "video": "kyushoku",
+      "file": "videos/kyushoku.mp4",
+      "voice": "pocket",
+      "postId": "fee9dc90-0b28-42c1-829e-6c69f54f01b4",
+      "publicationIds": {
+        "youtube": "d5ffed7d-31e7-47cb-9371-4ceaa28e4cbc",
+        "tiktok": "8ff0812d-4e36-444f-be40-2cab0c56f8e2"
+      },
+      "tiktok": "scheduled",
+      "youtube": "scheduled",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Z2w77uWlq_c",
+      "format": "histoire"
+    },
+    "2026-12-09": {
+      "video": "chaussons",
+      "file": "videos/chaussons.mp4",
+      "voice": "pocket",
+      "postId": "c2519d7a-b03e-41f9-9b7c-6365b5e522c6",
+      "publicationIds": {
+        "youtube": "fe7f470e-dad0-4b8d-a1ba-8bd8d05b4e97",
+        "tiktok": "7104401c-f68e-4926-8480-2a712af34628"
+      },
+      "tiktok": "scheduled",
+      "youtube": "scheduled",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PTUP91OaaE8",
+      "format": "histoire"
+    },
+    "2026-12-10": {
+      "video": "baguettes",
+      "file": "videos/baguettes.mp4",
+      "voice": "pocket",
+      "postId": "8b69e753-49e3-4df5-8923-08a36cc5d7dd",
+      "publicationIds": {
+        "youtube": "7b18485b-72e4-4d25-8a25-58d6d3a0564f",
+        "tiktok": "af2ebc9d-9961-4998-8745-c0ec3b8a1a37"
+      },
+      "tiktok": "scheduled",
+      "youtube": "scheduled",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ENGeum9IqBk",
+      "format": "histoire"
+    },
+    "2026-12-11": {
+      "video": "troischoses",
+      "file": "videos/troischoses.mp4",
+      "format": "liste",
+      "voice": "vidiq",
+      "postId": "38248e13-5156-4522-b7f0-18fb044156a0",
+      "publicationIds": {
+        "youtube": "0bae876a-d592-4538-a2b3-00a9f1e60960",
+        "tiktok": "e7442418-c1b9-4a95-962c-a2d4d9bf6a6c"
+      },
+      "tiktok": "scheduled",
+      "youtube": "scheduled",
+      "youtubeUrl": "https://www.youtube.com/watch?v=GlR0WIr1Ms0",
+      "themes": [
+        "taxi porte automatique",
+        "housse à parapluie",
+        "toilettes washlet / Otohime"
+      ]
+    },
+    "2026-12-12": {
+      "video": "vraioufaux",
+      "file": "videos/vraioufaux.mp4",
+      "format": "vraifaux",
+      "voice": "omni",
+      "postId": "5c845fff-d133-46b1-a253-3d3f867d8d89",
+      "publicationIds": {
+        "youtube": "fda29e56-89cc-4a6b-af5c-db682da49994",
+        "tiktok": "a232567f-e483-42db-98e4-56b8845a435b"
+      },
+      "tiktok": "scheduled",
+      "youtube": "scheduled",
+      "youtubeUrl": "https://www.youtube.com/watch?v=VwadlfD8mKo",
+      "themes": [
+        "escalator Tokyo gauche / Osaka droite",
+        "sommet du mont Fuji appartenant au sanctuaire Sengen",
+        "argent perdu rapporté à la police de Tokyo"
+      ]
     }
-   ],
-   "format": "histoire"
   },
-  "2026-12-06": {
-   "video": "konbini",
-   "file": "videos/konbini.mp4",
-   "postId": "230767ea-abe9-4ce6-ab88-dc84d3082776",
-   "tiktok": "scheduled",
-   "youtube": "probable",
-   "youtubeUrl": "https://www.youtube.com/watch?v=kKuQB4kMqOE",
-   "format": "histoire"
+  "vidiqVoiceWeeks": {
+    "2026-W49": "distributeurs",
+    "2026-W50": "troischoses"
   },
-  "2026-12-07": {
-   "video": "tabearuki",
-   "file": "videos/tabearuki.mp4",
-   "voice": "pocket",
-   "postId": "7d558115-a556-4d7e-8ca0-5ce8a079107e",
-   "publicationIds": {
-    "youtube": "b3c188a8-aa4c-4b6b-9b46-c0ec314d065a",
-    "tiktok": "c2799546-d9b7-4099-a22d-76ad5b716995"
-   },
-   "tiktok": "scheduled",
-   "youtube": "scheduled",
-   "youtubeUrl": "https://www.youtube.com/watch?v=c1iTojhOLE0",
-   "format": "histoire"
-  },
-  "2026-12-08": {
-   "video": "kyushoku",
-   "file": "videos/kyushoku.mp4",
-   "voice": "pocket",
-   "postId": "fee9dc90-0b28-42c1-829e-6c69f54f01b4",
-   "publicationIds": {
-    "youtube": "d5ffed7d-31e7-47cb-9371-4ceaa28e4cbc",
-    "tiktok": "8ff0812d-4e36-444f-be40-2cab0c56f8e2"
-   },
-   "tiktok": "scheduled",
-   "youtube": "scheduled",
-   "youtubeUrl": "https://www.youtube.com/watch?v=Z2w77uWlq_c",
-   "format": "histoire"
-  },
-  "2026-12-09": {
-   "video": "chaussons",
-   "file": "videos/chaussons.mp4",
-   "voice": "pocket",
-   "postId": "c2519d7a-b03e-41f9-9b7c-6365b5e522c6",
-   "publicationIds": {
-    "youtube": "fe7f470e-dad0-4b8d-a1ba-8bd8d05b4e97",
-    "tiktok": "7104401c-f68e-4926-8480-2a712af34628"
-   },
-   "tiktok": "scheduled",
-   "youtube": "scheduled",
-   "youtubeUrl": "https://www.youtube.com/watch?v=PTUP91OaaE8",
-   "format": "histoire"
-  },
-  "2026-12-10": {
-   "video": "baguettes",
-   "file": "videos/baguettes.mp4",
-   "voice": "pocket",
-   "postId": "8b69e753-49e3-4df5-8923-08a36cc5d7dd",
-   "publicationIds": {
-    "youtube": "7b18485b-72e4-4d25-8a25-58d6d3a0564f",
-    "tiktok": "af2ebc9d-9961-4998-8745-c0ec3b8a1a37"
-   },
-   "tiktok": "scheduled",
-   "youtube": "scheduled",
-   "youtubeUrl": "https://www.youtube.com/watch?v=ENGeum9IqBk",
-   "format": "histoire"
-  },
-  "2026-12-11": {
-   "video": "troischoses",
-   "file": "videos/troischoses.mp4",
-   "format": "liste",
-   "voice": "vidiq",
-   "postId": "38248e13-5156-4522-b7f0-18fb044156a0",
-   "publicationIds": {
-    "youtube": "0bae876a-d592-4538-a2b3-00a9f1e60960",
-    "tiktok": "e7442418-c1b9-4a95-962c-a2d4d9bf6a6c"
-   },
-   "tiktok": "scheduled",
-   "youtube": "scheduled",
-   "youtubeUrl": "https://www.youtube.com/watch?v=GlR0WIr1Ms0",
-   "themes": [
-    "taxi porte automatique",
-    "housse à parapluie",
-    "toilettes washlet / Otohime"
-   ]
-  }
- },
- "vidiqVoiceWeeks": {
-  "2026-W49": "distributeurs",
-  "2026-W50": "troischoses"
- },
- "serie12": {
-  "arc": {
-   "titre": "La gare qui n'existe pas",
-   "slug": "kisaragi",
-   "episode": 2,
-   "totalPrevu": "3 à 5",
-   "resume": [
-    "Ép. 1 : Yuki s'endort dans le dernier train, se réveille seule ; le train s'arrête à Kisaragi, gare absente des cartes ; tambours, cloche ; un vieil homme lui dit de descendre car le train ne repartira pas ; les portes vont se fermer dans 10 secondes.",
-    "Ép. 2 (vote : J'appelle mes parents ; version longue 1 min 23 refaite le 10/12) : rappel « Précédemment » ; une barre de réseau, Yuki appelle, les portes se referment, elle reste dans le train ; le vieil homme, menaçant, frappe à la vitre ; maman : « on te cherche depuis trois jours ! » ; papa (voix deep) : « dis-moi ce que tu vois… cette gare n'existe pas » ; maman : papa appelle la police ; le train repart seul dans un tunnel, les lumières s'éteignent ; la voix de « maman » devient creepy : « descends au prochain arrêt… si, ma chérie » ; appel de 0:00 ; arrêt en plein tunnel, une silhouette aux yeux rouges marche sur les rails, et toutes les portes s'ouvrent d'un coup."
-   ],
-   "choix": [
-    "1 Je rappelle maman",
-    "2 Je sors dans le tunnel",
-    "3 Je me cache au fond"
-   ],
-   "vote": {
-    "episode1": {
-     "gagnant": "3 J'appelle mes parents",
-     "votes": {
-      "1": 0,
-      "2": 1,
-      "3": 2
-     },
-     "commentaireAffiche": "JAPPELLE PAPA ET MAMA (YouTube, 2 likes)"
+  "serie12": {
+    "arc": {
+      "titre": "La gare qui n'existe pas",
+      "slug": "kisaragi",
+      "episode": 2,
+      "totalPrevu": "3 à 5",
+      "resume": [
+        "Ép. 1 : Yuki s'endort dans le dernier train, se réveille seule ; le train s'arrête à Kisaragi, gare absente des cartes ; tambours, cloche ; un vieil homme lui dit de descendre car le train ne repartira pas ; les portes vont se fermer dans 10 secondes.",
+        "Ép. 2 (vote : J'appelle mes parents ; version longue 1 min 23 refaite le 10/12) : rappel « Précédemment » ; une barre de réseau, Yuki appelle, les portes se referment, elle reste dans le train ; le vieil homme, menaçant, frappe à la vitre ; maman : « on te cherche depuis trois jours ! » ; papa (voix deep) : « dis-moi ce que tu vois… cette gare n'existe pas » ; maman : papa appelle la police ; le train repart seul dans un tunnel, les lumières s'éteignent ; la voix de « maman » devient creepy : « descends au prochain arrêt… si, ma chérie » ; appel de 0:00 ; arrêt en plein tunnel, une silhouette aux yeux rouges marche sur les rails, et toutes les portes s'ouvrent d'un coup."
+      ],
+      "choix": [
+        "1 Je rappelle maman",
+        "2 Je sors dans le tunnel",
+        "3 Je me cache au fond"
+      ],
+      "vote": {
+        "episode1": {
+          "gagnant": "3 J'appelle mes parents",
+          "votes": {
+            "1": 0,
+            "2": 1,
+            "3": 2
+          },
+          "commentaireAffiche": "JAPPELLE PAPA ET MAMA (YouTube, 2 likes)"
+        }
+      },
+      "personnages": {
+        "yuki": "yuki_coat, voix narr (fille OmniVoice)",
+        "vieux": "oldman, voix oldman (Pocket charles)",
+        "maman": "au téléphone seulement, voix high (fille OmniVoice) ; fausse « maman » = creepy",
+        "ombre": "shadow (silhouette aux yeux rouges dans le tunnel), muette pour l'instant",
+        "papa": "au téléphone seulement, voix deep"
+      },
+      "decors": [
+        "phone",
+        "platform",
+        "train",
+        "train_side",
+        "tunnel"
+      ],
+      "choixPrecedents": {
+        "1": [
+          "1 Je descends",
+          "2 Je reste dans le train",
+          "3 J'appelle mes parents"
+        ]
+      }
+    },
+    "episodes": {
+      "2026-12-09": {
+        "video": "kisaragi1",
+        "file": "videos/kisaragi1.mp4",
+        "episode": 1,
+        "time": "12:00",
+        "voice": "omni",
+        "postId": "b6273eee-fd0e-4800-8c1c-d7cec58d513d",
+        "publicationIds": {
+          "youtube": "0218bd28-5fca-484d-9128-422eda427c99",
+          "tiktok": "0d6e13c7-9395-4553-a7a8-eaf90a0a7064"
+        },
+        "tiktok": "published",
+        "youtube": "published",
+        "youtubeUrl": "https://www.youtube.com/watch?v=F7DaWfupmO8",
+        "note": "Refait le 08/12 avec les voix OmniVoice ; l'ancienne version YouTube (7rLTHhLZBWg, voix Estelle) a été repassée en privé par vidIQ, à supprimer dans YouTube Studio."
+      },
+      "2026-12-10": {
+        "video": "kisaragi2",
+        "file": "videos/kisaragi2.mp4",
+        "episode": 2,
+        "time": "12:00",
+        "voice": "omni",
+        "postId": "46e475aa-a72d-4415-846f-6d7e5d095a6a",
+        "publicationIds": {
+          "youtube": "2027bb2b-e3f4-462b-bdfc-8751d2d9bd07",
+          "tiktok": "a5d44512-8e64-48b1-a3d4-e33b83bc8dc5"
+        },
+        "tiktok": "scheduled",
+        "youtube": "scheduled",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DvP_Kcq3cV4",
+        "duree": 83.5,
+        "postIdYoutube": "eae77dc6-760d-45b8-b530-54dca8d4c297",
+        "note": "Version longue sans bulle de commentaire (10/12, 2h). TikTok : même post 46e475aa, reprogrammé avec la nouvelle vidéo. YouTube : nouvelle vidéo DvP_Kcq3cV4 (post eae77dc6) ; l'ancienne version courte Ane4CVWj318 est passée en privé (5 crédits), à supprimer dans YouTube Studio."
+      }
+    },
+    "commentaires": {
+      "2026-12-09": {
+        "episodeLu": 1,
+        "luLe": "2026-12-09 21:10",
+        "tiktok": {
+          "commentaires": 0,
+          "credits": 0
+        },
+        "youtube": {
+          "commentaires": 3,
+          "credits": 5
+        },
+        "votes": {
+          "1": 0,
+          "2": 1,
+          "3": 2
+        },
+        "gagnant": "3 J'appelle mes parents (2 votes)",
+        "ideesRetenues": [
+          "« papa ET maman » : les deux parents interviennent (maman au téléphone, papa appelle la police)"
+        ],
+        "creditsDepenses": 5,
+        "soldeApres": 63,
+        "noteCredits": "+5 crédits le 10/12 pour passer en privé l'ancienne version YouTube de l'épisode 2"
+      }
+    },
+    "reglages": {
+      "depuis": "2026-12-10",
+      "duree": "90-120 s (~20 scènes, rappel « Précédemment »)",
+      "bulleCommentaire": false,
+      "note": "Demande de Hajime du 2026-12-10 : épisodes plus longs, plus de bulle de commentaire à l'écran."
     }
-   },
-   "personnages": {
-    "yuki": "yuki_coat, voix narr (fille OmniVoice)",
-    "vieux": "oldman, voix oldman (Pocket charles)",
-    "maman": "au téléphone seulement, voix high (fille OmniVoice) ; fausse « maman » = creepy",
-    "ombre": "shadow (silhouette aux yeux rouges dans le tunnel), muette pour l'instant",
-    "papa": "au téléphone seulement, voix deep"
-   },
-   "decors": [
-    "phone",
-    "platform",
-    "train",
-    "train_side",
-    "tunnel"
-   ],
-   "choixPrecedents": {
-    "1": [
-     "1 Je descends",
-     "2 Je reste dans le train",
-     "3 J'appelle mes parents"
-    ]
-   }
-  },
-  "episodes": {
-   "2026-12-09": {
-    "video": "kisaragi1",
-    "file": "videos/kisaragi1.mp4",
-    "episode": 1,
-    "time": "12:00",
-    "voice": "omni",
-    "postId": "b6273eee-fd0e-4800-8c1c-d7cec58d513d",
-    "publicationIds": {
-     "youtube": "0218bd28-5fca-484d-9128-422eda427c99",
-     "tiktok": "0d6e13c7-9395-4553-a7a8-eaf90a0a7064"
-    },
-    "tiktok": "published",
-    "youtube": "published",
-    "youtubeUrl": "https://www.youtube.com/watch?v=F7DaWfupmO8",
-    "note": "Refait le 08/12 avec les voix OmniVoice ; l'ancienne version YouTube (7rLTHhLZBWg, voix Estelle) a été repassée en privé par vidIQ, à supprimer dans YouTube Studio."
-   },
-   "2026-12-10": {
-    "video": "kisaragi2",
-    "file": "videos/kisaragi2.mp4",
-    "episode": 2,
-    "time": "12:00",
-    "voice": "omni",
-    "postId": "46e475aa-a72d-4415-846f-6d7e5d095a6a",
-    "publicationIds": {
-     "youtube": "2027bb2b-e3f4-462b-bdfc-8751d2d9bd07",
-     "tiktok": "a5d44512-8e64-48b1-a3d4-e33b83bc8dc5"
-    },
-    "tiktok": "scheduled",
-    "youtube": "scheduled",
-    "youtubeUrl": "https://www.youtube.com/watch?v=DvP_Kcq3cV4",
-    "duree": 83.5,
-    "postIdYoutube": "eae77dc6-760d-45b8-b530-54dca8d4c297",
-    "note": "Version longue sans bulle de commentaire (10/12, 2h). TikTok : même post 46e475aa, reprogrammé avec la nouvelle vidéo. YouTube : nouvelle vidéo DvP_Kcq3cV4 (post eae77dc6) ; l'ancienne version courte Ane4CVWj318 est passée en privé (5 crédits), à supprimer dans YouTube Studio."
-   }
-  },
-  "commentaires": {
-   "2026-12-09": {
-    "episodeLu": 1,
-    "luLe": "2026-12-09 21:10",
-    "tiktok": {
-     "commentaires": 0,
-     "credits": 0
-    },
-    "youtube": {
-     "commentaires": 3,
-     "credits": 5
-    },
-    "votes": {
-     "1": 0,
-     "2": 1,
-     "3": 2
-    },
-    "gagnant": "3 J'appelle mes parents (2 votes)",
-    "ideesRetenues": [
-     "« papa ET maman » : les deux parents interviennent (maman au téléphone, papa appelle la police)"
-    ],
-    "creditsDepenses": 5,
-    "soldeApres": 63,
-    "noteCredits": "+5 crédits le 10/12 pour passer en privé l'ancienne version YouTube de l'épisode 2"
-   }
-  },
-  "reglages": {
-   "depuis": "2026-12-10",
-   "duree": "90-120 s (~20 scènes, rappel « Précédemment »)",
-   "bulleCommentaire": false,
-   "note": "Demande de Hajime du 2026-12-10 : épisodes plus longs, plus de bulle de commentaire à l'écran."
   }
- }
 }
