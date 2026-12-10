@@ -75,14 +75,14 @@ def score(s, text):
 def synth(text, voice, check_text=None):
     name, pitch, extra = VOICES.get(voice, VOICES["narr"])
     best = None
-    for k in range(3):
+    for k in range(int(os.environ.get("NF_OMNI_TRIES", "3"))):
         if name.startswith("pocket:"):
             tmp = os.path.join(out, "_p.wav")
             subprocess.run([os.environ.get("PTTS", "/home/claude/ptts/bin/python"), os.path.join(HERE, "pocket_line.py"), name[7:], text, tmp], check=True, capture_output=True)
             import librosa as _lr
             pa, psr = sf.read(tmp, dtype="float32"); s = trim(_lr.resample(pa, orig_sr=psr, target_sr=SR) if psr != SR else pa)
         else:
-            a = model.generate(text=text, language="fr", voice_clone_prompt=state(name), num_step=16)
+            a = model.generate(text=text, language="fr", voice_clone_prompt=state(name), num_step=int(os.environ.get("NF_OMNI_STEPS", "16")))
             s = trim(np.asarray(a[0], dtype=np.float32))
         sc = score(s, check_text) if check_text else 1.0
         if best is None or sc > best[0]: best = (sc, s)

@@ -19,7 +19,8 @@ voix)
   if [ ! -x "$OMNI" ]; then python3 -m venv /home/claude/omni && /home/claude/omni/bin/pip install -q omnivoice faster-whisper librosa || true; fi
   if [ ! -x "$PTTS" ]; then python3 -m venv /home/claude/ptts && /home/claude/ptts/bin/pip install -q pocket-tts soundfile faster-whisper librosa || true; fi
   if [ ! -f $B/timings_brut.json ] && [ ! -f $B/timings.json ]; then
-    if [ -x "$OMNI" ] && "$OMNI" tts5.py stories/$N.json $B; then echo "VOIX: omnivoice"
+    # rapide (demande de Hajime du 2026-12-10) : 10 étapes au lieu de 16 (même retranscription au test), 2 essais max par phrase
+    if [ -x "$OMNI" ] && NF_OMNI_STEPS=${NF_OMNI_STEPS:-10} NF_OMNI_TRIES=${NF_OMNI_TRIES:-2} "$OMNI" tts5.py stories/$N.json $B; then echo "VOIX: omnivoice"
     elif [ -x "$PTTS" ] && "$PTTS" tts4.py stories/$N.json $B; then echo "VOIX: pocket (Estelle, repli : OmniVoice indisponible)"
     else echo "VOIX: kokoro (repli)"; python3 tts2.py stories/$N.json $B; fi
   fi

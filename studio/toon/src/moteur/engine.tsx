@@ -35,6 +35,7 @@ export type ShortDef = {
   moods: Record<string, Mood>; light: { f: number; mood: string; dur?: number }[];
   sun: V3; load?: () => Promise<any>; build: (root: THREE.Group, assets: any) => WorldFn;
   ink?: { widthNear?: number; widthFar?: number; creaseScale?: number }; captionY?: number; maxCap?: number;
+  /** flou d'objectif (blur des plans) : coûteux sans carte graphique (rendu 2,5 fois plus lent) ; désactivé par défaut pour NipponFlash */ lens?: boolean;
   /** NipponFlash : gros titres en haut de l'écran (images a -> b), ex. « N°1 », « FAIT RÉEL » ; col = jaune (défaut), vert, rouge */
   titles?: { a: number; b: number; txt: string; col?: string; y?: number; size?: number }[];
 };
@@ -270,7 +271,7 @@ const Inner: React.FC<{ d: ShortDef; assets: any }> = ({ d, assets }) => {
   useEffect(() => () => { (fx.ink as any).dispose?.(); }, [fx]);
   const post = useMemo(() => (
     <EffectComposer multisampling={4}>
-      <primitive object={fx.ink} dispose={null} /><primitive object={fx.lens.pre} dispose={null} /><primitive object={fx.lens.main} dispose={null} />
+      <primitive object={fx.ink} dispose={null} />{d.lens ? <><primitive object={fx.lens.pre} dispose={null} /><primitive object={fx.lens.main} dispose={null} /></> : null}
       <primitive object={fx.bloom} dispose={null} /><primitive object={fx.tone} dispose={null} /><primitive object={fx.grade} dispose={null} />
     </EffectComposer>
   ), [fx]);

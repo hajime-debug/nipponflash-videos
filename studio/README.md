@@ -71,14 +71,14 @@ MOTEUR TOON = moteur de la vidéo de 18h depuis le 2026-12-10 (choix de Hajime :
    1. stories/<nom>.py -> stories/<nom>.json : UNE phrase par "scene" ({"text", "say" si chiffres/prononciation, "voice"}), "engine": "toon",
       "music" (upbeat, school, island, disco, ninja, suspense, action). Script du skill : paradoxe ou question en 1re phrase, escalade,
       bascule (« En fait… »), chute courte ; phrases de moins de 12 mots ; 190 à 230 mots pour 65-80 s (TikTok ne paie qu'au-delà d'1 min).
-   2. ./toon/make_toon.sh voix <nom>   (~15-40 min : voix, pauses de 0,32 s, mots minutés, musique) -> lancer avec setsid nohup, suivre le log.
+   2. ./toon/make_toon.sh voix <nom>   (~10-15 min : voix, pauses de 0,32 s, mots minutés, musique) -> lancer avec setsid nohup, suivre le log.
       Vérifier la voix (faster-whisper) ; durée visée > 65 s (sinon ./toon/make_toon.sh voix <nom> 0.45 pour plus de pauses, ou rallonger le script).
    3. Écrire toon/src/shorts/<nom>.tsx (copier troiserreurs.tsx : say(), plans calés sur les mots, glissés, kicks, lumières, cartes 2D,
       titles) et l'ajouter dans toon/src/Root.tsx (import + liste). Composition id = nom avec majuscule (troiserreurs -> Troiserreurs).
       Contrôle : cd toon && npx tsc --noEmit ; puis ./toon/make_toon.sh images <nom> 45,155,265,... (une image par plan) et regarder
       la planche : visage sous les sous-titres, sujet coupé, caméra dans un mur, carte hors cadre. Corriger, recommencer.
    4. toon/sons/<nom>.py (copier troiserreurs.py : bruitages sur say("mot"), coupe_musique sur la bascule, mixe -14 LUFS).
-   5. ./toon/make_toon.sh rendu <nom>  (~3 s par image sur 2 CPU : 1 h 30 à 2 h pour 70 s ; setsid nohup + log) -> out/NipponFlash_<nom>.mp4
+   5. ./toon/make_toon.sh rendu <nom>  (~1,1 s par image : ≈ 40 min pour 70 s ; setsid nohup + log) -> out/NipponFlash_<nom>.mp4
    6. Contrôle final : une planche d'images extraites du mp4 (ffmpeg) + durée ; ré-encoder à crf 22 (~25 Mo) avant de le copier dans videos/.
   ÉCONOMIE (demande de Hajime du 2026-12-10 : « ne brûle pas mes tokens, le plus court possible, bonne qualité ») :
    - lire seulement SKILL_shorts-animes.md + troiserreurs.tsx/.py comme modèles (pas les exemples supermarche/prison, très longs) ;
