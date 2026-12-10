@@ -79,6 +79,11 @@ MOTEUR TOON = moteur de la vidéo de 18h depuis le 2026-12-10 (choix de Hajime :
       la planche : visage sous les sous-titres, sujet coupé, caméra dans un mur, carte hors cadre. Corriger, recommencer.
    4. toon/sons/<nom>.py (copier troiserreurs.py : bruitages sur say("mot"), coupe_musique sur la bascule, mixe -14 LUFS).
    5. ./toon/make_toon.sh rendu <nom>  (~3 s par image sur 2 CPU : 1 h 30 à 2 h pour 70 s ; setsid nohup + log) -> out/NipponFlash_<nom>.mp4
-   6. Contrôle final : images extraites du mp4 + retranscription ; puis un agent vérificateur indépendant (Agent) qui ne voit que la vidéo
-      (images extraites) et le script, jamais tes conclusions (étape 8 du skill).
+   6. Contrôle final : une planche d'images extraites du mp4 (ffmpeg) + durée ; ré-encoder à crf 22 (~25 Mo) avant de le copier dans videos/.
+  ÉCONOMIE (demande de Hajime du 2026-12-10 : « ne brûle pas mes tokens, le plus court possible, bonne qualité ») :
+   - lire seulement SKILL_shorts-animes.md + troiserreurs.tsx/.py comme modèles (pas les exemples supermarche/prison, très longs) ;
+   - réutiliser les décors et personnages de troiserreurs.tsx (copier-adapter), au plus 2 tours de planches d'images ;
+   - pas d'agent vérificateur ; pendant la voix et le rendu, attendre avec sleep 590 (timeout 600000) au lieu de petits sleeps ;
+   - le rendu (~2,6 s par image, 1 h 30 pour 70 s) ne se raccourcit ni avec --scale ni avec moins d'ombres : la limite vient de
+     l'émulation graphique (SwiftShader) ; ne pas lancer d'autres rendus ou previews pendant la voix (ça la ralentit).
   Ne jamais faire npm update (versions figées). Le moteur 3D en blocs (render2.js) reste disponible en secours si le moteur toon échoue.

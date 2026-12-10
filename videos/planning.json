@@ -163,6 +163,27 @@
     "sommet du mont Fuji appartenant au sanctuaire Sengen",
     "argent perdu rapporté à la police de Tokyo"
    ]
+  },
+  "2026-12-13": {
+   "video": "troiserreurs",
+   "file": "videos/troiserreurs.mp4",
+   "format": "jamais",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 67.7,
+   "postId": "6e13f3b8-b161-45b0-ba50-7c099dfaea5f",
+   "publicationIds": {
+    "youtube": "12314bbb-e848-4631-8ecc-af21700e8301",
+    "tiktok": "6fa800b6-3581-4596-8808-574d1b85b168"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=3ifnQFQ95p8",
+   "themes": [
+    "téléphone dans le train",
+    "carte de visite (meishi)",
+    "se moucher en public"
+   ]
   }
  },
  "vidiqVoiceWeeks": {
