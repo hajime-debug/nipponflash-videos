@@ -158,7 +158,7 @@
    "totalPrevu": "3 à 5",
    "resume": [
     "Ép. 1 : Yuki s'endort dans le dernier train, se réveille seule ; le train s'arrête à Kisaragi, gare absente des cartes ; tambours, cloche ; un vieil homme lui dit de descendre car le train ne repartira pas ; les portes vont se fermer dans 10 secondes.",
-    "Ép. 2 (vote : J'appelle mes parents) : une barre de réseau, Yuki appelle ; les portes se referment, elle reste dans le train ; le vieil homme devient menaçant ; maman décroche : « on te cherche depuis trois jours ! », papa appelle la police ; le train plonge dans un tunnel, la voix de « maman » devient une voix d'outre-tombe : « descends au prochain arrêt » ; l'écran indique un appel de 0:00 ; le train s'arrête en plein tunnel, une silhouette aux yeux rouges marche vers lui sur les rails."
+    "Ép. 2 (vote : J'appelle mes parents ; version longue 1 min 23 refaite le 10/12) : rappel « Précédemment » ; une barre de réseau, Yuki appelle, les portes se referment, elle reste dans le train ; le vieil homme, menaçant, frappe à la vitre ; maman : « on te cherche depuis trois jours ! » ; papa (voix deep) : « dis-moi ce que tu vois… cette gare n'existe pas » ; maman : papa appelle la police ; le train repart seul dans un tunnel, les lumières s'éteignent ; la voix de « maman » devient creepy : « descends au prochain arrêt… si, ma chérie » ; appel de 0:00 ; arrêt en plein tunnel, une silhouette aux yeux rouges marche sur les rails, et toutes les portes s'ouvrent d'un coup."
    ],
    "choix": [
     "1 Je rappelle maman",
@@ -180,7 +180,8 @@
     "yuki": "yuki_coat, voix narr (fille OmniVoice)",
     "vieux": "oldman, voix oldman (Pocket charles)",
     "maman": "au téléphone seulement, voix high (fille OmniVoice) ; fausse « maman » = creepy",
-    "ombre": "shadow (silhouette aux yeux rouges dans le tunnel), muette pour l'instant"
+    "ombre": "shadow (silhouette aux yeux rouges dans le tunnel), muette pour l'instant",
+    "papa": "au téléphone seulement, voix deep"
    },
    "decors": [
     "phone",
@@ -222,13 +223,15 @@
     "voice": "omni",
     "postId": "46e475aa-a72d-4415-846f-6d7e5d095a6a",
     "publicationIds": {
-     "youtube": "e945b480-ca66-4b3a-a974-44f4bd321c04",
-     "tiktok": "4837e9c9-bb99-4f8f-b231-810308a4fd4e"
+     "youtube": "2027bb2b-e3f4-462b-bdfc-8751d2d9bd07",
+     "tiktok": "a5d44512-8e64-48b1-a3d4-e33b83bc8dc5"
     },
     "tiktok": "scheduled",
     "youtube": "scheduled",
-    "youtubeUrl": "https://www.youtube.com/watch?v=Ane4CVWj318",
-    "duree": 52.4
+    "youtubeUrl": "https://www.youtube.com/watch?v=DvP_Kcq3cV4",
+    "duree": 83.5,
+    "postIdYoutube": "eae77dc6-760d-45b8-b530-54dca8d4c297",
+    "note": "Version longue sans bulle de commentaire (10/12, 2h). TikTok : même post 46e475aa, reprogrammé avec la nouvelle vidéo. YouTube : nouvelle vidéo DvP_Kcq3cV4 (post eae77dc6) ; l'ancienne version courte Ane4CVWj318 est passée en privé (5 crédits), à supprimer dans YouTube Studio."
    }
   },
   "commentaires": {
@@ -253,8 +256,15 @@
      "« papa ET maman » : les deux parents interviennent (maman au téléphone, papa appelle la police)"
     ],
     "creditsDepenses": 5,
-    "soldeApres": 68
+    "soldeApres": 63,
+    "noteCredits": "+5 crédits le 10/12 pour passer en privé l'ancienne version YouTube de l'épisode 2"
    }
+  },
+  "reglages": {
+   "depuis": "2026-12-10",
+   "duree": "90-120 s (~20 scènes, rappel « Précédemment »)",
+   "bulleCommentaire": false,
+   "note": "Demande de Hajime du 2026-12-10 : épisodes plus longs, plus de bulle de commentaire à l'écran."
   }
  }
 }
