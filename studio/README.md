@@ -58,3 +58,27 @@ DÉCOR street, nouveaux toggles (2026-12-10, vidéo vraioufaux) : "escalator": t
   voies x=-1.3 gauche / x=+1.3 droite ; pour un passager : "y" et "yTo" avec "pos"/"to"), "escCity": "tokyo" | "osaka" (panneau 東京駅 / 大阪駅),
   "koban": true (poste de police 交番 à gauche, façade x=-6.15, z=-8). Nouveau style "police", nouvel accessoire "wallet".
 FORMAT VRAI OU FAUX : scène question avec "choices": ["VRAI", "FAUX"], "countdown": 3, "hold": 3.2, puis scène réponse ("overlay": "VRAI !" + overlay_green, ou "FAUX !" + overlay_red).
+
+MOTEUR TOON = moteur de la vidéo de 18h depuis le 2026-12-10 (choix de Hajime : « changer 18h tout de suite », vidéos de PLUS d'1 minute)
+  C'est le skill « shorts-animes » de Maxence Tison (mode gratuit), copié dans studio/toon/ : personnages plats dessinés (toon.ts) avec
+  contour à l'encre dans un décor 3D (three.js dans Remotion), flou, lumières par ambiance, sous-titres calés au mot, titres en haut.
+  Recette complète : studio/toon/SKILL_shorts-animes.md (à lire), exemples : studio/toon/exemples/ (supermarche.tsx, prison.tsx, objets.ts)
+  et la première vidéo NipponFlash : studio/toon/src/shorts/troiserreurs.tsx (+ stories/troiserreurs.py, toon/sons/troiserreurs.py).
+  Adaptations NipponFlash : YUKI (cheveux longs, t-shirt jaune), SALARYMAN, CHEF dans toon.ts ; titres « titles » dans engine.tsx ;
+  rendu Linux sans GPU (--gl swangle + chromium préinstallé de Playwright : remotion.media est bloqué) ; mots minutés par mots_nf.py
+  (faster-whisper aligné sur le texte, car le modèle torchaudio MMS_FA vient d'un site bloqué) ; voix OmniVoice par tts5.py comme avant.
+  Étapes (depuis /home/claude/studio, lien symbolique vers studio/ du clone) :
+   1. stories/<nom>.py -> stories/<nom>.json : UNE phrase par "scene" ({"text", "say" si chiffres/prononciation, "voice"}), "engine": "toon",
+      "music" (upbeat, school, island, disco, ninja, suspense, action). Script du skill : paradoxe ou question en 1re phrase, escalade,
+      bascule (« En fait… »), chute courte ; phrases de moins de 12 mots ; 190 à 230 mots pour 65-80 s (TikTok ne paie qu'au-delà d'1 min).
+   2. ./toon/make_toon.sh voix <nom>   (~15-40 min : voix, pauses de 0,32 s, mots minutés, musique) -> lancer avec setsid nohup, suivre le log.
+      Vérifier la voix (faster-whisper) ; durée visée > 65 s (sinon ./toon/make_toon.sh voix <nom> 0.45 pour plus de pauses, ou rallonger le script).
+   3. Écrire toon/src/shorts/<nom>.tsx (copier troiserreurs.tsx : say(), plans calés sur les mots, glissés, kicks, lumières, cartes 2D,
+      titles) et l'ajouter dans toon/src/Root.tsx (import + liste). Composition id = nom avec majuscule (troiserreurs -> Troiserreurs).
+      Contrôle : cd toon && npx tsc --noEmit ; puis ./toon/make_toon.sh images <nom> 45,155,265,... (une image par plan) et regarder
+      la planche : visage sous les sous-titres, sujet coupé, caméra dans un mur, carte hors cadre. Corriger, recommencer.
+   4. toon/sons/<nom>.py (copier troiserreurs.py : bruitages sur say("mot"), coupe_musique sur la bascule, mixe -14 LUFS).
+   5. ./toon/make_toon.sh rendu <nom>  (~1,5 s par image : 40-60 min pour 70 s ; setsid nohup + log) -> out/NipponFlash_<nom>.mp4
+   6. Contrôle final : images extraites du mp4 + retranscription ; puis un agent vérificateur indépendant (Agent) qui ne voit que la vidéo
+      (images extraites) et le script, jamais tes conclusions (étape 8 du skill).
+  Ne jamais faire npm update (versions figées). Le moteur 3D en blocs (render2.js) reste disponible en secours si le moteur toon échoue.

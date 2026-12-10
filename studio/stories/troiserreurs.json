@@ -1,0 +1,87 @@
+{
+ "name": "troiserreurs",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Trois gestes normaux chez toi… qui choquent tout le monde au Japon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, je les ai faits tous les trois. Le même jour.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro un. Dans le train, mon téléphone sonne.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je décroche. Et je raconte ma journée, bien fort.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tout le wagon se tourne vers moi. Personne ne dit rien.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, le téléphone reste en mode silencieux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et on ne parle pas au téléphone dans le train. On rappelle en descendant.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro deux. Un monsieur me tend sa carte de visite.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, je l'attrape d'une main… et hop, dans ma poche arrière !",
+   "voice": "narr"
+  },
+  {
+   "text": "Il devient tout pâle.",
+   "voice": "narr"
+  },
+  {
+   "text": "Là-bas, la carte, c'est un peu la personne.",
+   "voice": "narr"
+  },
+  {
+   "text": "On la tient à deux mains. On la lit. Puis on la range dans un étui.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro trois. Au restaurant de ramen, j'ai le nez qui coule.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je sors un mouchoir… et je me mouche. Très fort.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tout le comptoir arrête de manger.",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, se moucher en public, c'est très mal vu au Japon.",
+   "voice": "narr"
+  },
+  {
+   "text": "On renifle discrètement, et on va se moucher à l'écart.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bilan : trois gestes, trois regards gênés.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, lequel tu aurais fait ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}

@@ -2,3 +2,6 @@ studio/build_*/
 studio/chk/
 studio/node_modules/
 studio/out/
+studio/toon/node_modules/
+studio/toon/out/
+studio/toon/public/

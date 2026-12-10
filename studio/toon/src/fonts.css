@@ -1,0 +1,3 @@
+/* Police des sous-titres et panneaux : dépose ton fichier (ex. Titre.otf) dans src/ et enlève les commentaires.
+@font-face { font-family: "Titre"; src: url("./Titre.otf"); font-weight: 900; }
+Sans fichier, le rendu utilise Arial Black. */
