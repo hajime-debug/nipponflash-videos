@@ -330,6 +330,55 @@ defSet('phone', (g, sc) => { // gros plan sur un téléphone tenu en main (sc.ca
     if (sc.glitch) { const gl = rnd(Math.floor(t * 14)) > 0.6; scr.setAttribute('fill', gl ? '#3a0d14' : '#0f1830'); ph.setAttribute('transform', `translate(${540 + (gl ? 14 : 0)},980) rotate(-6)`); } };
 });
 
+defSet('tracks', (g, sc) => { // dehors, voie ferrée de nuit dans la montagne (sc.tunnel : entrée de tunnel au fond ; sc.lanterns : lanternes lointaines ; sc.headlights : phares d'une voiture à droite)
+  R(g, -400, -200, 1900, 1600, '#0d1026', { stroke: 'none' });
+  for (let i = 0; i < 50; i++) el('circle', { cx: rnd(i + 3) * 1080, cy: rnd(i + 70) * 800, r: 2 + rnd(i + 19) * 3, fill: '#fff', opacity: 0.6 }, g);
+  el('circle', W({ cx: 830, cy: 300, r: 75, fill: '#f6f1d3' }), g);
+  el('path', { d: 'M-400 1100 L-150 700 L120 950 L380 640 L640 900 L900 620 L1500 1050 L1500 1400 L-400 1400 Z', fill: '#1a1f3d' }, g);
+  el('path', { d: 'M-400 1200 L0 950 L300 1120 L620 980 L900 1150 L1500 980 L1500 1400 L-400 1400 Z', fill: '#141830' }, g);
+  const far = el('g', {}, g); if (sc.lanterns !== false) [[170, 1150], [230, 1165], [290, 1150]].forEach(([x, y]) => { el('circle', { cx: x, cy: y, r: 55, fill: 'url(#redglow)' }, far); el('circle', { cx: x, cy: y, r: 8, fill: '#ff6b5b' }, far); });
+  if (sc.tunnel) { el('path', W({ d: 'M250 1330 L250 1060 Q540 820 830 1060 L830 1330 Z', fill: '#3a3f55', 'stroke-width': 9 }), g);
+    el('path', { d: 'M360 1330 L360 1120 Q540 960 720 1120 L720 1330 Z', fill: '#05060c' }, g);
+    if (sc.tunnelSign) { R(g, 440, 960, 200, 60, '#e8e8e8', { rx: 6, 'stroke-width': 5 }); T_(g, 540, 1006, sc.tunnelSign, 40, '#111', { class: 'jp' }); } }
+  R(g, -400, 1320, 1900, 900, '#2a2620', { stroke: 'none' });
+  for (let i = 0; i < 60; i++) el('circle', { cx: rnd(i + 5) * 1300 - 100, cy: 1340 + rnd(i + 40) * 860, r: 4 + rnd(i) * 6, fill: '#3d372e' }, g);
+  for (let i = 0; i < 14; i++) { const z = Math.pow(i / 13, 2.2), y = 1335 + z * 860, w = 40 + z * 900; R(g, 540 - w / 2, y, w, 8 + z * 30, '#4a3a2a', { stroke: 'none' }); }
+  el('line', { x1: 525, y1: 1330, x2: 60, y2: 2200, stroke: '#9aa1a8', 'stroke-width': 14 }, g); el('line', { x1: 555, y1: 1330, x2: 1020, y2: 2200, stroke: '#9aa1a8', 'stroke-width': 14 }, g);
+  const hl = el('g', {}, g); if (sc.headlights) { el('path', { d: 'M930 1300 L-200 1150 L-200 1700 Z', fill: '#fff6c9', opacity: 0.18 }, hl);
+    R(hl, 860, 1220, 330, 120, '#2c2f3a', { rx: 30, 'stroke-width': 7 }); [905, 985].forEach(x => { el('circle', { cx: x, cy: 1290, r: 90, fill: 'url(#lampglow)' }, hl); el('circle', W({ cx: x, cy: 1290, r: 22, fill: '#fffbe6', 'stroke-width': 4 }), hl); }); }
+  const fog = el('rect', { x: -400, y: 1000, width: 1900, height: 600, fill: 'url(#fogg)' }, g);
+  return (t) => { far.setAttribute('opacity', 0.55 + 0.45 * Math.abs(Math.sin(t * 4))); fog.setAttribute('x', -400 + Math.sin(t * 0.5) * 60); hl.setAttribute('opacity', 0.85 + 0.15 * Math.sin(t * 9)); };
+});
+
+defSet('car', (g, sc, fg) => { // intérieur de voiture de nuit vu depuis le capot : conducteur à gauche (x~300), passager à droite (x~780), act "sit" ; sc.drive : la route défile ; sc.mirrorEyes : yeux rouges dans le rétroviseur ; sc.locked : voyant de verrouillage rouge
+  R(g, -400, -200, 1900, 2400, '#14161f', { stroke: 'none' });
+  R(g, 60, 420, 960, 420, '#0b0e22', { rx: 60, 'stroke-width': 9 }); // lunette arrière
+  const outside = el('g', {}, g);
+  R(g, -400, 820, 1900, 1400, '#1f2230', { stroke: 'none' });
+  [300, 780].forEach(x => { R(g, x - 190, 760, 380, 560, '#3a2f2a', { rx: 50, 'stroke-width': 8 }); R(g, x - 110, 640, 220, 150, '#3a2f2a', { rx: 40, 'stroke-width': 8 }); });
+  // premier plan : montants, rétroviseur, tableau de bord, volant
+  el('path', W({ d: 'M-400 -200 L180 -200 L-40 1400 L-400 1400 Z', fill: '#262a36', 'stroke-width': 9 }), fg);
+  el('path', W({ d: 'M1480 -200 L900 -200 L1120 1400 L1480 1400 Z', fill: '#262a36', 'stroke-width': 9 }), fg);
+  R(fg, -400, -200, 1900, 300, '#262a36', { 'stroke-width': 9 });
+  el('line', W({ x1: 540, y1: 100, x2: 540, y2: 250, 'stroke-width': 10 }), fg);
+  R(fg, 380, 240, 320, 110, '#1a1d26', { rx: 26, 'stroke-width': 8 }); const mir = R(fg, 400, 258, 280, 74, '#3a4060', { rx: 18, stroke: 'none' });
+  const eyes = el('g', {}, fg); if (sc.mirrorEyes) { el('ellipse', { cx: 540, cy: 295, rx: 150, ry: 50, fill: 'url(#redglow)' }, eyes); [500, 580].forEach(x => el('ellipse', { cx: x, cy: 295, rx: 20, ry: 9, fill: '#ff3b3b' }, eyes)); }
+  let clock = null; const lockL = el('g', {}, fg); if (!sc.closeup) {
+  el('circle', W({ cx: 300, cy: 1330, r: 190, fill: 'none', 'stroke-width': 34, stroke: '#2b1e16' }), fg); el('circle', { cx: 300, cy: 1330, r: 190, fill: 'none', 'stroke-width': 20, stroke: '#3c3f4c' }, fg);
+  el('path', W({ d: 'M-400 1300 Q540 1220 1480 1300 L1480 2200 L-400 2200 Z', fill: '#1b1d26', 'stroke-width': 9 }), fg);
+  R(fg, 430, 1330, 220, 90, '#0e2a2a', { rx: 14, 'stroke-width': 6 }); clock = T_(fg, 540, 1392, sc.clock || '00:00', 52, '#5fffd0');
+  lockL.appendChild(el('circle', W({ cx: 760, cy: 1375, r: 20, fill: sc.locked ? '#ff3b3b' : '#3a4060', 'stroke-width': 5 })));
+  }
+  el('path', { d: 'M-40 600 L180 -100', stroke: '#ffffff', 'stroke-width': 10, opacity: 0.08 }, fg);
+  return (t) => { while (outside.firstChild) outside.removeChild(outside.firstChild);
+    const sp = sc.drive === false ? 0 : 1;
+    for (let i = 0; i < 6; i++) { const xx = ((rnd(i) * 1200 + t * 700 * sp * (0.7 + rnd(i + 4))) % 1300) - 100; if (xx < 70 || xx > 1010) continue;
+      el('path', { d: `M${xx - 50} 840 L${xx} ${560 + rnd(i + 2) * 120} L${xx + 50} 840 Z`, fill: '#16233a' }, outside); }
+    el('rect', { x: 500, y: 780, width: 80, height: 10, fill: '#ff3b3b', opacity: 0.25 + 0.15 * Math.sin(t * 3) }, outside);
+    if (sc.mirrorEyes) eyes.setAttribute('opacity', (t % 2.6) < 0.12 ? 0.2 : 1);
+    if (sc.locked && lockL.firstChild) lockL.firstChild.setAttribute('fill', Math.floor(t * 3) % 2 ? '#ff3b3b' : '#a01010'); };
+});
+
 defSet('room', (g, sc) => { // chambre / pièce de nuit
   const night = sc.time !== 'day';
   R(g, -400, -200, 1900, 1600, night ? '#3b3f6b' : '#f3e3c3', { stroke: 'none' });
@@ -365,14 +414,14 @@ function fxLayer(sc, t, D, used) {
 const actors = new Map(); let STORY = null, TIM = null; const setCache = {};
 function getSet(name, sc, key) {
   const k = name + '|' + key; if (setCache[k]) return setCache[k];
-  const g = el('g', {}, $('setL')); const upd = SETS[name](g, sc) || (() => {}); setCache[k] = { g, upd }; return setCache[k];
+  const g = el('g', {}, $('setL')); const fg = el('g', {}, $('fgL')); const upd = SETS[name](g, sc, fg) || (() => {}); setCache[k] = { g, fg, upd }; return setCache[k];
 }
 function speakerOf(sc, idx, line) { if (line.by) return line.by; if (line.voice && line.voice !== 'narr' && line.voice !== 'whisper') return null; return sc.speaker || 'yuki'; }
 window.setStory = (s, tim) => { STORY = s; TIM = tim; };
 window.renderAt = (idx, t, D) => {
   const sc = STORY.scenes[idx]; const tm = TIM ? TIM[idx] : null;
-  Object.values(setCache).forEach(s => s.g.style.display = 'none');
-  const set = getSet(sc.set, sc, idx); set.g.style.display = ''; set.upd(t, D);
+  Object.values(setCache).forEach(s => { s.g.style.display = 'none'; s.fg.style.display = 'none'; });
+  const set = getSet(sc.set, sc, idx); set.g.style.display = ''; set.fg.style.display = ''; set.upd(t, D);
   // lignes parlées : qui parle maintenant ?
   const absT = (tm ? tm.start : 0) + t; let talking = null;
   if (tm) (tm.lines || []).forEach((ln, k) => { if (absT >= ln.t + 0.05 && absT <= ln.t + ln.d - 0.1) { const src = (sc.lines || [{ text: sc.text }])[k] || {}; talking = speakerOf(sc, idx, Object.assign({ voice: ln.voice }, src)); } });
