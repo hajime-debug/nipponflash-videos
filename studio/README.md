@@ -84,6 +84,8 @@ MOTEUR TOON = moteur de la vidéo de 18h depuis le 2026-12-10 (choix de Hajime :
    - lire seulement SKILL_shorts-animes.md + troiserreurs.tsx/.py comme modèles (pas les exemples supermarche/prison, très longs) ;
    - réutiliser les décors et personnages de troiserreurs.tsx (copier-adapter), au plus 2 tours de planches d'images ;
    - pas d'agent vérificateur ; pendant la voix et le rendu, attendre avec sleep 590 (timeout 600000) au lieu de petits sleeps ;
-   - le rendu (~2,6 s par image, 1 h 30 pour 70 s) ne se raccourcit ni avec --scale ni avec moins d'ombres : la limite vient de
-     l'émulation graphique (SwiftShader) ; ne pas lancer d'autres rendus ou previews pendant la voix (ça la ralentit).
+   - PLUS COURT (demande de Hajime) : flou d'objectif allégé dans look/lensblur.ts (24+12 taps au lieu de 64+32, image identique) :
+     ~1,8 s par image, ~1 h pour 70 s ; --scale et les ombres ne changent rien (limite = SwiftShader, flou = le plus cher).
+   - Gagner du temps : lancer la voix, puis ./toon/make_toon.sh estime <nom> et écrire le .tsx PENDANT que la voix calcule
+     (vérifier avec npx tsc --noEmit, pas d'images pendant la voix : ça la ralentit) ; images de contrôle juste après la voix, puis rendu.
   Ne jamais faire npm update (versions figées). Le moteur 3D en blocs (render2.js) reste disponible en secours si le moteur toon échoue.
