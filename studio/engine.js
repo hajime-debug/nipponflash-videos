@@ -177,6 +177,7 @@ Object.assign(STYLES, {
   toban: { shirt: 0xffffff, sleeves: 0xffffff, pants: 0x1f2a5a, hair: 0x111111, cap: 0xffffff, shoes: 0xffffff },
   toban_f: { shirt: 0xffffff, sleeves: 0xffffff, pants: SKIN, skirt: 0x1f2a5a, hair: 0x1a1210, long: true, bangs: true, cap: 0xffffff, shoes: 0xffffff },
   yuki_toban: { shirt: 0xffffff, sleeves: 0xffffff, pants: SKIN, skirt: 0x1f2a5a, hair: 0x2a1a14, long: true, bangs: true, cap: 0xffffff, shoes: 0xffffff, stripe: 0xffc928 },
+  police: { shirt: 0x8fb3d9, sleeves: 0x8fb3d9, pants: 0x1f2a44, tie: 0x1f2a44, cap: 0x1f2a44, hair: 0x111111, shoes: 0x111111, belt: 0x111111 },
   santa: { shirt: 0xd62828, sleeves: 0xd62828, pants: 0xd62828, hair: 0xffffff, beard: true, belt: 0x111111, shoes: 0x111111, hands: 0xffffff }
 });
 CROWD.forEach((c, i) => STYLES['crowd' + i] = { ...c, shoes: 0x222222 });
@@ -197,6 +198,7 @@ function makeProps(arm) {
   { const o = g('bucket'); cyl(0.55, 0.42, 0.9, 0xd62828, 0, 0.2, 0.7, o, 12); cyl(0.57, 0.57, 0.14, 0xffffff, 0, 0.7, 0.7, o, 12, false); cyl(0.4, 0.4, 0.12, 0xc98a3a, 0, 0.84, 0.7, o, 8, false); }
   { const o = g('cake'); box(1.1, 0.5, 1.1, 0xffe9d6, 0, 0, 0.7, o); box(1.15, 0.12, 1.15, 0xffffff, 0, 0.3, 0.7, o, false); box(0.25, 0.25, 0.25, 0xe11d48, 0, 0.5, 0.7, o, false); }
   { const o = g('phone'); box(0.45, 0.8, 0.12, 0x111111, 0, 0.4, 0.8, o); box(0.36, 0.66, 0.03, glow(0x7dd3fc, 0.9), 0, 0.4, 0.88, o, false); }
+  { const o = g('wallet'); box(0.75, 0.5, 0.18, 0x6b3f1d, 0, 0.3, 0.8, o); box(0.77, 0.08, 0.2, 0xc98a3a, 0, 0.42, 0.8, o, false); }
   { const o = g('towel'); box(1.1, 0.35, 0.8, 0xffffff, 0, 0.1, 0.8, o); box(1.12, 0.1, 0.82, 0x3b6fd4, 0, 0.2, 0.8, o, false); }
   { const o = g('can'); cyl(0.28, 0.28, 0.75, 0x1d9bf0, 0, 0.2, 0.7, o, 12); cyl(0.29, 0.29, 0.12, 0xdddddd, 0, 0.6, 0.7, o, 12, false); }
   { const o = g('trash'); box(0.35, 0.12, 0.25, 0xe8e2d0, 0, 0.0, 0.7, o); box(0.3, 0.3, 0.3, 0xffffff, 0, 0.15, 0.75, o, false); }
@@ -441,8 +443,31 @@ const buildStreet = (g, opt = {}) => {
   const door = new THREE.Group(); door.position.set(1.4, 0, z0 + 3.05); TX.add(door);
   box(3.6, 2.6, 0.2, TC, 1.8, 2.5, 0, door); box(3.4, 2.2, 0.15, 0x0f172a, 1.8, 5.0, 0, door, false); box(3.6, 0.25, 0.22, 0xd4af37, 1.8, 3.0, 0, door, false);
   box(3.6, 0.3, 0.25, TC, 1.8, 6.2, 0, door, false); box(0.6, 0.15, 0.1, 0xcccccc, 3.0, 3.6, 0.15, door, false);
-  g.userData.toggles = (sc, x = 0) => { TX.visible = !!sc.taxi; const d = sc.taxiDoor; door.rotation.y = d === 'open' ? -1.25 : d === 'opening' ? -1.25 * ease((x - 0.25) / 0.3) : 0; };
-  return (t) => { lanterns.forEach((l, i) => l.rotation.z = Math.sin(t * 1.5 + i) * 0.05); };
+  // escalator de gare ("escalator": true ; "escCity": "tokyo" | "osaka") : monte de z=2 (y=0) à z=-14 (y=8) ; marche à y = (2 - z) / 2 ; voies x=-1.3 (gauche) et x=+1.3 (droite)
+  const ESC = new THREE.Group(); ESC.visible = false; g.add(ESC);
+  const stepTex = canvasTex(128, 64, (c) => { c.fillStyle = '#9aa3ad'; c.fillRect(0, 0, 128, 64); c.fillStyle = '#6b7380'; for (let k = 0; k < 16; k++) c.fillRect(k * 8, 0, 3, 64); c.fillStyle = '#ffd60a'; c.fillRect(0, 0, 128, 5); c.fillRect(0, 0, 5, 64); c.fillRect(123, 0, 5, 64); });
+  stepTex.wrapS = stepTex.wrapT = THREE.RepeatWrapping; stepTex.repeat.set(1, 18);
+  const ang = Math.atan2(8, 16), len = Math.hypot(8, 16);
+  { const slab = new THREE.Mesh(new THREE.PlaneGeometry(5.2, len), new THREE.MeshLambertMaterial({ map: stepTex })); slab.rotation.x = -Math.PI / 2 + ang; slab.position.set(0, 4.02, -6); slab.receiveShadow = true; ESC.add(slab); }
+  for (const sx of [-3.0, 3.0]) { const bal = box(0.6, 2.4, len, 0x2b3240, sx, 4 + 0.7, -6, ESC); bal.rotation.x = ang;
+    const glass = box(0.12, 1.6, len, mat(0xbfe6ff, { transparent: true, opacity: 0.45 }), sx, 4 + 2.6, -6, ESC, false); glass.rotation.x = ang;
+    const rail = box(0.35, 0.3, len + 0.6, 0x111111, sx, 4 + 3.5, -6, ESC, false); rail.rotation.x = ang; }
+  { const side = box(7, 8, 0.6, 0xcfd5dc, 0, 4, 2.6, ESC, false); side.visible = false; }
+  box(12, 8, 8, 0xe8ebef, 0, 4, -18.2, ESC); box(12.2, 0.4, 8.2, 0x6b7380, 0, 8.1, -18.2, ESC, false); box(7, 0.3, 3, 0x9aa3ad, 0, 0.15, 3.5, ESC, false);
+  box(12, 4, 0.4, 0x2b3240, 0, 15, -14.4, ESC); const escSigns = {};
+  for (const [k, jp, fr, col] of [['tokyo', '東京駅', 'TOKYO', '#1d4ed8'], ['osaka', '大阪駅', 'OSAKA', '#c81e3a']]) {
+    const t2 = canvasTex(512, 160, (c) => { c.fillStyle = col; c.fillRect(0, 0, 512, 160); c.fillStyle = '#fff'; c.font = `bold 70px ${JP}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(jp, 256, 58); c.font = 'bold 40px "DejaVu Sans"'; c.fillText(fr, 256, 128); });
+    escSigns[k] = texPlane(t2, 11.4, 3.6, ESC, 0, 15, -14.15, 0, false); }
+  // koban (poste de police de quartier, "koban": true) côté gauche de la rue
+  const KB = new THREE.Group(); KB.visible = false; g.add(KB);
+  box(6, 6, 6, 0xf1ede4, -9.2, 3, -8, KB); box(6.8, 0.6, 6.8, 0x3a3f4b, -9.2, 6.3, -8, KB);
+  box(0.15, 3.6, 2.4, 0x7aa6c2, -6.15, 1.8, -8, KB, false); box(0.15, 1.6, 1.4, glow(0xffe6a8, 0.5), -6.15, 4.2, -9.8, KB, false);
+  { const lamp = new THREE.Mesh(new THREE.SphereGeometry(0.6, 12, 10), glow(0xff2a2a, 1.0)); lamp.position.set(-9.2, 7.1, -8); KB.add(lamp);
+    const kt = canvasTex(256, 96, (c) => { c.fillStyle = '#1f2a44'; c.fillRect(0, 0, 256, 96); c.fillStyle = '#fff'; c.font = `bold 44px ${JP}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('交番', 128, 34); c.font = 'bold 26px "DejaVu Sans"'; c.fillText('KOBAN', 128, 76); });
+    texPlane(kt, 3.4, 1.3, KB, -6.12, 5.1, -8, Math.PI / 2, false); }
+  g.userData.toggles = (sc, x = 0) => { TX.visible = !!sc.taxi; const d = sc.taxiDoor; door.rotation.y = d === 'open' ? -1.25 : d === 'opening' ? -1.25 * ease((x - 0.25) / 0.3) : 0;
+    ESC.visible = !!sc.escalator; for (const k in escSigns) escSigns[k].visible = (sc.escCity || 'tokyo') === k; KB.visible = !!sc.koban; };
+  return (t) => { lanterns.forEach((l, i) => l.rotation.z = Math.sin(t * 1.5 + i) * 0.05); stepTex.offset.y = -t * 0.55; };
 };
 defineSet('street', 'day', buildStreet, { wide: { from: [0, 8, 32], to: [0, 6.5, 18], look: [0, 4, -10], look2: [0, 4.5, 2] } });
 

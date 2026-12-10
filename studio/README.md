@@ -53,3 +53,8 @@ VOIX OMNIVOICE (DÉFAUT depuis le 2026-12-08, NF_TTS=omni ; NF_TTS=pocket pour r
   Voix choisies par Hajime (2026-12-08) : fille / Yuki = "narr" (voices/fille_ref.wav, voix créée OmniVoice) ; méchant = "mechant" (voices/mechant_ref.wav) ;
   vieil homme = "oldman" (Pocket « charles », via pocket_line.py) ; autres hommes = "deep"/"mid" (deep_ref.wav). Repli automatique sur Estelle si OmniVoice échoue.
   1 vidéo de 18h par semaine garde la voix ElevenLabs de vidIQ (NF_TTS=vidiq, 28 crédits), si le solde le permet.
+
+DÉCOR street, nouveaux toggles (2026-12-10, vidéo vraioufaux) : "escalator": true (escalator de gare au milieu de la rue, monte de z=2 à z=-14, marche à y=(2-z)/2,
+  voies x=-1.3 gauche / x=+1.3 droite ; pour un passager : "y" et "yTo" avec "pos"/"to"), "escCity": "tokyo" | "osaka" (panneau 東京駅 / 大阪駅),
+  "koban": true (poste de police 交番 à gauche, façade x=-6.15, z=-8). Nouveau style "police", nouvel accessoire "wallet".
+FORMAT VRAI OU FAUX : scène question avec "choices": ["VRAI", "FAUX"], "countdown": 3, "hold": 3.2, puis scène réponse ("overlay": "VRAI !" + overlay_green, ou "FAUX !" + overlay_red).

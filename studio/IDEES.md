@@ -24,8 +24,9 @@
 - Parapluies transparents partagés ou oubliés (housses à parapluie déjà faites dans troischoses)
 - Gachapon et capsules
 - ~~Taxis à porte automatique~~ fait (troischoses) ; reste : chauffeurs en gants blancs
-- Escalator : à gauche à Tokyo, à droite à Osaka
-- Objets perdus rendus (portefeuilles rapportés à la police)
+- ~~Escalator : à gauche à Tokyo, à droite à Osaka~~ fait (vraioufaux, vrai/faux, 2026-12-12)
+- ~~Objets perdus rendus (argent rapporté à la police)~~ fait (vraioufaux, 2026-12-12)
+- ~~Le sommet du mont Fuji appartient à un sanctuaire~~ fait (vraioufaux, 2026-12-12)
 - Masques en hiver (politesse quand on est malade)
 - Natto au petit-déjeuner
 - Hanami (cerisiers) et réservation des places
