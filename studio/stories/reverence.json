@@ -1,0 +1,123 @@
+{
+ "name": "reverence",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si un Japonais te salue en s'inclinant plus bas que toi…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens s'inclinent vite, encore plus bas.",
+   "voice": "narr"
+  },
+  {
+   "text": "Puis ils se relèvent, gênés, en espérant que c'est fini.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Regarde : lui, il descend encore plus bas.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il ne se relèvera jamais avant toi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, plus on s'incline, plus on montre de respect.",
+   "voice": "narr"
+  },
+  {
+   "text": "15 degrés pour dire bonjour.",
+   "say": "Quinze degrés pour dire bonjour.",
+   "voice": "narr"
+  },
+  {
+   "text": "30 pour un client.",
+   "say": "Trente pour un client.",
+   "voice": "narr"
+  },
+  {
+   "text": "45 pour s'excuser.",
+   "say": "Quarante-cinq pour s'excuser.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, ne te relève jamais le premier.",
+   "voice": "narr"
+  },
+  {
+   "text": "Descends doucement. Dix degrés de plus. Puis dix encore.",
+   "voice": "narr"
+  },
+  {
+   "text": "S'il te demande si ça va, réponds juste : hai.",
+   "say": "S'il te demande si ça va, réponds juste : haï.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, quand ton front touche le trottoir, continue.",
+   "voice": "narr"
+  },
+  {
+   "text": "Creuse un peu. Passe sous la rue.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ressors de l'autre côté, toujours incliné.",
+   "voice": "narr"
+  },
+  {
+   "text": "Un monsieur te tend sa carte. Prends-la à deux mains.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les passants applaudissent. Salue-les aussi, bien sûr.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, emporte ta révérence au travail.",
+   "voice": "narr"
+  },
+  {
+   "text": "Incline-toi dans le métro, au bureau, devant la machine à café.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ton patron s'incline. Puis toute l'entreprise.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bientôt, tout Tokyo est plié en deux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les trains roulent penchés. Les chats aussi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et personne n'ose se relever le premier.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu t'arrêtes à quelle étape ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}
