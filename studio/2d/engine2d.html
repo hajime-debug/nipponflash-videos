@@ -319,13 +319,25 @@ defSet('phone', (g, sc) => { // gros plan sur un téléphone tenu en main (sc.ca
   const scr = R(ph, -265, -560, 530, 1060, '#0f1830', { rx: 40, 'stroke-width': 4 });
   T_(ph, -150, -495, sc.clock || '00:00', 40, '#fff');
   for (let i = 0; i < 4; i++) R(ph, 120 + i * 30, -505 - i * 14, 20, 20 + i * 14, i < (sc.bars ?? 0) ? '#ffffff' : '#3a4060', { stroke: 'none', rx: 4 });
-  const waves = el('g', {}, ph);
+  const waves = el('g', {}, ph); let pin = null;
+  if (sc.map) { // carte de position (sc.map ; sc.mapLabel ; sc.pinTo : [dx, dy] déplacement du point pendant la scène ; sc.status = bandeau du bas)
+    const mp = el('g', {}, ph); R(mp, -265, -440, 530, 820, '#e9e4d6', { stroke: 'none' });
+    for (let i = 0; i < 7; i++) el('path', { d: `M-265 ${-400 + i * 120} Q0 ${-440 + i * 120 + (rnd(i) - 0.5) * 120} 265 ${-380 + i * 110}`, stroke: '#cfc8b4', 'stroke-width': 6, fill: 'none' }, mp);
+    el('path', { d: 'M-265 -80 Q-60 -200 60 -40 T265 60', stroke: '#f4c95d', 'stroke-width': 18, fill: 'none' }, mp);
+    el('path', { d: 'M-265 120 L265 260', stroke: '#9aa1a8', 'stroke-width': 10, 'stroke-dasharray': '22 14', fill: 'none' }, mp);
+    el('path', { d: 'M-40 -440 Q60 -200 -20 0 Q-120 200 40 380 L265 380 L265 -440 Z', fill: '#b9c9a3', opacity: 0.55 }, mp);
+    R(ph, -265, -440, 530, 70, '#0f1830', { stroke: 'none', opacity: 0.85 }); T_(ph, 0, -392, sc.mapLabel || 'Ma position', 38, '#fff');
+    pin = el('g', {}, ph); el('circle', { cx: 0, cy: 0, r: 70, fill: '#e63946', opacity: 0.25 }, pin);
+    el('path', W({ d: 'M0 30 Q-46 -20 -46 -52 A46 46 0 1 1 46 -52 Q46 -20 0 30 Z', fill: '#e63946', 'stroke-width': 6 }), pin); el('circle', { cx: 0, cy: -54, r: 16, fill: '#fff' }, pin);
+    R(ph, -265, 380, 530, 120, '#0f1830', { stroke: 'none' }); T_(ph, 0, 455, sc.status || 'Position envoyée', 40, sc.ended ? '#ff6b6b' : '#9fe0a8');
+  } else {
   el('circle', W({ cx: 0, cy: -290, r: 120, fill: '#ff9aa2', 'stroke-width': 6 }), ph);
   el('circle', { cx: 0, cy: -320, r: 44, fill: '#fff' }, ph); el('path', { d: 'M-78 -205 Q0 -300 78 -205 Z', fill: '#fff' }, ph);
   T_(ph, 0, -110, sc.caller || 'Maman', 76, '#fff');
   T_(ph, 0, -30, sc.status || 'Appel…', 44, sc.ended ? '#ff6b6b' : '#9fe0a8');
-  el('circle', W({ cx: 0, cy: 330, r: 80, fill: '#e63946', 'stroke-width': 6 }), ph); R(ph, -40, 318, 80, 24, '#fff', { stroke: 'none', rx: 12 });
+  el('circle', W({ cx: 0, cy: 330, r: 80, fill: '#e63946', 'stroke-width': 6 }), ph); R(ph, -40, 318, 80, 24, '#fff', { stroke: 'none', rx: 12 }); }
   return (t) => { while (waves.firstChild) waves.removeChild(waves.firstChild);
+    if (pin) { const d = sc.pinTo || [0, 0], k = Math.min(1, t / Math.max(0.5, (sc._dur || 4) * 0.8)); pin.setAttribute('transform', `translate(${d[0] * k},${-60 + d[1] * k}) scale(${1 + 0.06 * Math.sin(t * 6)})`); }
     if (sc.call && !sc.ended) for (let k = 0; k < 3; k++) { const p = (t * 0.8 + k / 3) % 1; el('circle', { cx: 0, cy: -290, r: 120 + p * 140, fill: 'none', stroke: '#9fe0a8', 'stroke-width': 6, opacity: 1 - p }, waves); }
     if (sc.glitch) { const gl = rnd(Math.floor(t * 14)) > 0.6; scr.setAttribute('fill', gl ? '#3a0d14' : '#0f1830'); ph.setAttribute('transform', `translate(${540 + (gl ? 14 : 0)},980) rotate(-6)`); } };
 });
