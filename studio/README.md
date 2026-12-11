@@ -57,6 +57,7 @@ VOIX OMNIVOICE (DÉFAUT depuis le 2026-12-08, NF_TTS=omni ; NF_TTS=pocket pour r
 DÉCOR street, nouveaux toggles (2026-12-10, vidéo vraioufaux) : "escalator": true (escalator de gare au milieu de la rue, monte de z=2 à z=-14, marche à y=(2-z)/2,
   voies x=-1.3 gauche / x=+1.3 droite ; pour un passager : "y" et "yTo" avec "pos"/"to"), "escCity": "tokyo" | "osaka" (panneau 東京駅 / 大阪駅),
   "koban": true (poste de police 交番 à gauche, façade x=-6.15, z=-8). Nouveau style "police", nouvel accessoire "wallet".
+FORMAT TUTO ABSURDE (16h, depuis le 2026-12-11) : modèle studio/stories/reverence.py + toon/src/shorts/reverence.tsx ; s'incliner = front.tilt (degrés, signe = facing).
 FORMAT VRAI OU FAUX : scène question avec "choices": ["VRAI", "FAUX"], "countdown": 3, "hold": 3.2, puis scène réponse ("overlay": "VRAI !" + overlay_green, ou "FAUX !" + overlay_red).
 
 MOTEUR TOON = moteur de la vidéo de 18h depuis le 2026-12-10 (choix de Hajime : « changer 18h tout de suite », vidéos de PLUS d'1 minute)

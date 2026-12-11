@@ -1,5 +1,5 @@
 {
- "_info": "Planning NipponFlash : une entrée par jour (publication à 18:00 Europe/Brussels). youtube/tiktok = scheduled (programmé, confirmé à l'envoi) | probable (non vérifiable via vidIQ) | pending (pas encore envoyé) | failed. vidIQ n'affiche plus la date YouTube après l'envoi : ce fichier fait foi. Une entrée peut avoir \"extras\" : vidéos supplémentaires du même jour (autre heure). voice = pocket (Estelle, défaut) | vidiq (ElevenLabs, 1 par semaine) | kokoro. format = histoire | liste | jamais | vraifaux | prix | interactif. Bloc serie12 = série interactive 2D publiée chaque jour à 12:00 (tâche « NipponFlash série interactive 12h »).",
+ "_info": "Planning NipponFlash : une entrée par jour (publication à 18:00 Europe/Brussels). youtube/tiktok = scheduled (programmé, confirmé à l'envoi) | probable (non vérifiable via vidIQ) | pending (pas encore envoyé) | failed. vidIQ n'affiche plus la date YouTube après l'envoi : ce fichier fait foi. Une entrée peut avoir \"extras\" : vidéos supplémentaires du même jour (autre heure). voice = pocket (Estelle, défaut) | vidiq (ElevenLabs, 1 par semaine) | kokoro. format = histoire | liste | jamais | vraifaux | prix | interactif. Bloc serie12 = série interactive 2D publiée chaque jour à 12:00 (tâche « NipponFlash série interactive 12h »). Bloc tuto16 = « tuto absurde » publié chaque jour à 16:00 (tâche « NipponFlash tuto absurde 16h », demande de Hajime du 2026-12-11).",
  "days": {
   "2026-12-03": {
    "video": "poubelles",
@@ -420,5 +420,27 @@
    "note": "Demande de Hajime du 2026-12-10 : épisodes plus longs, plus de bulle de commentaire à l'écran."
   },
   "alerteCredits": "2026-12-11"
+ },
+ "tuto16": {
+  "2026-12-12": {
+   "video": "reverence",
+   "file": "videos/reverence.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 84.9,
+   "themes": [
+    "révérences (ojigi) : 15°/30°/45°"
+   ],
+   "postId": "0d7e1742-1546-4cf5-9624-6bb38cae8a7d",
+   "publicationIds": {
+    "tiktok": "b2b9c5a8-0227-46f7-a8a8-488dc70f8c52",
+    "youtube": "ec7e1b8b-a4cc-40c1-875d-4d9fd4c296c7"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": null,
+   "heure": "16:00 Europe/Brussels"
+  }
  }
 }

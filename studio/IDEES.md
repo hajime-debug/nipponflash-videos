@@ -40,3 +40,6 @@
 - Ekiben : bentos des gares
 - Hôtels avec robots, cafés à chats ou à hiboux
 - Saisons : kotatsu en hiver, nouvel an (osechi, hatsumode), Setsubun (lancer de haricots)
+
+## Tuto absurde 16h (format « si tu… la plupart des gens… mais c'est une erreur, 3 étapes », fin qui boucle)
+- ~~Révérences (ojigi) : guerre des révérences~~ (reverence, 12/12)
