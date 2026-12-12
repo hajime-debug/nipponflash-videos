@@ -31,7 +31,7 @@
 - Masques en hiver (politesse quand on est malade)
 - Natto au petit-déjeuner
 - Hanami (cerisiers) et réservation des places
-- Omiyage : rapporter des souvenirs au bureau
+- ~~Omiyage : rapporter des souvenirs au bureau~~ fait (omiyage, tuto 16h, 2026-12-13)
 - Inemuri déjà fait (train) ; ojigi déjà fait (salut)
 - ~~Cartes de visite (meishi) tendues à deux mains~~ fait (troiserreurs, jamais, 2026-12-13) ; faits aussi : ~~téléphone dans le train~~, ~~se moucher en public~~
 - Pas de poubelles déjà fait ; tri des déchets
@@ -43,3 +43,4 @@
 
 ## Tuto absurde 16h (format « si tu… la plupart des gens… mais c'est une erreur, 3 étapes », fin qui boucle)
 - ~~Révérences (ojigi) : guerre des révérences~~ (reverence, 12/12)
+- ~~Omiyage : les souvenirs pour les collègues, tout le Japon en voyage~~ (omiyage, 13/12)

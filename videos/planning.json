@@ -441,6 +441,26 @@
    "youtube": "scheduled",
    "youtubeUrl": null,
    "heure": "16:00 Europe/Brussels"
+  },
+  "2026-12-13": {
+   "video": "omiyage",
+   "file": "videos/omiyage.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 80.3,
+   "themes": [
+    "omiyage : souvenirs rapportés aux collègues après un voyage"
+   ],
+   "postId": "1f1e21bf-c31f-47e0-b42e-0185b2bf2d7f",
+   "publicationIds": {
+    "tiktok": "3f05b87d-bb60-4f81-9ac9-71615c1af0f4",
+    "youtube": "f749fc05-7d20-4384-8f10-9498c805a761"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=GGHeg8md0eY",
+   "heure": "16:00 Europe/Brussels"
   }
  }
 }
