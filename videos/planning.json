@@ -194,18 +194,19 @@
   "arc": {
    "titre": "La gare qui n'existe pas",
    "slug": "kisaragi",
-   "episode": 4,
+   "episode": 5,
    "totalPrevu": "5",
    "resume": [
     "Ép. 1 : Yuki s'endort dans le dernier train, se réveille seule ; le train s'arrête à Kisaragi, gare absente des cartes ; tambours, cloche ; un vieil homme lui dit de descendre car le train ne repartira pas ; les portes vont se fermer dans 10 secondes.",
     "Ép. 2 (vote : J'appelle mes parents ; version longue 1 min 23 refaite le 10/12) : rappel « Précédemment » ; une barre de réseau, Yuki appelle, les portes se referment, elle reste dans le train ; le vieil homme, menaçant, frappe à la vitre ; maman : « on te cherche depuis trois jours ! » ; papa (voix deep) : « dis-moi ce que tu vois… cette gare n'existe pas » ; maman : papa appelle la police ; le train repart seul dans un tunnel, les lumières s'éteignent ; la voix de « maman » devient creepy : « descends au prochain arrêt… si, ma chérie » ; appel de 0:00 ; arrêt en plein tunnel, une silhouette aux yeux rouges marche sur les rails, et toutes les portes s'ouvrent d'un coup.",
     "Ép. 3 (aucun vote : Yuki choisit seule « Je sors dans le tunnel ») : elle saute sur les rails, lampe du téléphone, des pas derrière elle, elle court vers la sortie ; dehors montagnes, lune, tambours ; le vieil homme est déjà là, sur les rails : « Ne monte dans aucune voiture », puis il disparaît ; papa au téléphone : la police ne trouve aucune gare Kisaragi, « reste près des rails, on arrive » ; une voiture s'arrête, le chauffeur connaît son prénom : « c'est ton papa qui m'envoie » ; elle monte ; il tourne vers les montagnes au lieu de la gare ; papa : « Quel chauffeur ? Sors de cette voiture ! » ; portière verrouillée ; yeux rouges dans le rétroviseur : « On est bientôt arrivés, Yuki. »",
-    "Ép. 4 (vote : J'envoie ma position, 2 votes YouTube) : Yuki cache son téléphone et envoie sa position ; sur la carte, le point est au milieu de nulle part ; le chauffeur (mechant) : « Tu écris à qui ? » ; papa : aucune route à cet endroit ; la voiture accélère, Yuki pense à sauter (clin d'œil au vote 1) mais trop vite ; le vieil homme surgit dans les phares, le chauffeur pile, la portière se déverrouille, Yuki court vers lui ; « Ceux d'ici ne ramènent jamais personne » ; la voiture a disparu ; retournement : son point revient sur la gare, la voiture tournait en rond, elle est de nouveau sur le quai de Kisaragi ; le vieil homme : « Le dernier train arrive. Monte, et surtout ne te retourne pas » ; les portes s'ouvrent ; derrière elle, la voix creepy de « maman » : « retourne-toi ! », l'ombre aux yeux rouges approche."
+    "Ép. 4 (vote : J'envoie ma position, 2 votes YouTube) : Yuki cache son téléphone et envoie sa position ; sur la carte, le point est au milieu de nulle part ; le chauffeur (mechant) : « Tu écris à qui ? » ; papa : aucune route à cet endroit ; la voiture accélère, Yuki pense à sauter (clin d'œil au vote 1) mais trop vite ; le vieil homme surgit dans les phares, le chauffeur pile, la portière se déverrouille, Yuki court vers lui ; « Ceux d'ici ne ramènent jamais personne » ; la voiture a disparu ; retournement : son point revient sur la gare, la voiture tournait en rond, elle est de nouveau sur le quai de Kisaragi ; le vieil homme : « Le dernier train arrive. Monte, et surtout ne te retourne pas » ; les portes s'ouvrent ; derrière elle, la voix creepy de « maman » : « retourne-toi ! », l'ombre aux yeux rouges approche.",
+    "Ép. 5 FIN (vote : Je monte sans regarder, 5 votes ; idée « 1 et 3 » d'un spectateur) : la fausse « maman » (creepy) supplie Yuki de se retourner, elle refuse (« Tu n'es pas ma mère ») ; sans se retourner elle tend la main au vieil homme et l'emmène ; portes qui claquent, yeux rouges contre la vitre ; dans le train, le vieil homme avoue avoir pris un dernier train il y a très longtemps ; papa : son point bouge vers une vraie gare ; tunnel, haut-parleur creepy « Prochain arrêt : Kisaragi » ; le vieil homme : ferme les yeux, pense à ta maison ; lumière au bout du tunnel, lever du soleil, le vieil homme devient transparent (« grâce à toi, j'ai revu le soleil ») ; gare d'Akebono, papa et maman l'attendent ; dans sa poche un ticket jauni « Kisaragi, aller simple » ; SMS d'un numéro inconnu : « À bientôt, Yuki. » ; FIN + Kisaragi = vraie légende urbaine née sur Internet en 2004 ; vote pour la prochaine histoire."
    ],
    "choix": [
-    "1 Je monte sans regarder",
-    "2 Je regarde maman",
-    "3 J'emmène le vieil homme"
+    "1 L'hôtel hanté",
+    "2 Perdue en montagne",
+    "3 Évasion d'une île"
    ],
    "vote": {
     "episode1": {
@@ -232,14 +233,22 @@
       "2": 2,
       "3": 0
      }
+    },
+    "episode4": {
+     "gagnant": "1 Je monte sans regarder (+ idée « 1 et 3 » : elle emmène aussi le vieil homme)",
+     "votes": {
+      "1": 5,
+      "2": 0,
+      "3": 1
+     }
     }
    },
    "personnages": {
     "yuki": "yuki_coat, voix narr (fille OmniVoice)",
-    "vieux": "oldman, voix oldman (Pocket charles) ; ép. 4 : sauve Yuki en surgissant dans les phares, la ramène au quai, « ne te retourne pas »",
-    "maman": "au téléphone seulement, voix high ; fausse « maman » = creepy (ép. 4 : appelle Yuki derrière elle sur le quai)",
+    "vieux": "oldman, voix oldman (Pocket charles) ; ép. 4 : sauve Yuki en surgissant dans les phares, la ramène au quai, « ne te retourne pas » ; ép. 5 : Yuki l'emmène dans le train, il devient transparent au lever du soleil et disparaît",
+    "maman": "voix high (vraie maman, ép. 5 à l'écran, style maman) ; fausse « maman » = creepy",
     "ombre": "shadow (silhouette aux yeux rouges), muette ; ép. 4 : approche derrière Yuki sur le quai",
-    "papa": "au téléphone seulement, voix deep",
+    "papa": "voix deep ; ép. 5 : à l'écran (style papa, pull orange) sur le quai d'Akebono",
     "chauffeur": "man (costume), voix mid quand il fait le gentil, mechant quand il se révèle ; ép. 4 : disparaît avec sa voiture"
    },
    "decors": [
@@ -249,7 +258,8 @@
     "train_side",
     "tunnel",
     "tracks",
-    "car"
+    "car",
+    "platform (time: day, gare AKEBONO)"
    ],
    "choixPrecedents": {
     "1": [
@@ -266,8 +276,15 @@
      "1 Je saute en marche",
      "2 J'envoie ma position",
      "3 Je fais comme si de rien"
+    ],
+    "4": [
+     "1 Je monte sans regarder",
+     "2 Je regarde maman",
+     "3 J'emmène le vieil homme"
     ]
-   }
+   },
+   "termine": true,
+   "questionFinale": "Quelle histoire ensuite ? (vote pour le nouvel arc du 2026-12-14)"
   },
   "episodes": {
    "2026-12-09": {
@@ -337,6 +354,23 @@
     "voice": "omni",
     "duree": 92.6,
     "note": "Voix OmniVoice ; à la retranscription « Je cache le téléphone » sonne comme « le télé » (réplique 4, mineur). YouTube envoyé le 11/12 (privé jusqu'au 12/12 12h) ; 2 envois YouTube vidIQ restants ce jour-là."
+   },
+   "2026-12-13": {
+    "video": "kisaragi5",
+    "file": "videos/kisaragi5.mp4",
+    "episode": 5,
+    "time": "12:00",
+    "postId": "5afb385c-ffc9-4b7a-8c8b-4cfb9a4a457c",
+    "publicationIds": {
+     "tiktok": "9a049cc1-0e58-47d6-9919-777ef9453cd5",
+     "youtube": "3c5b39c9-56d1-4c80-8b8f-539290bd0ab4"
+    },
+    "tiktok": "scheduled",
+    "youtube": "scheduled",
+    "youtubeUrl": "https://www.youtube.com/watch?v=RKJ3gqxs-kc",
+    "voice": "omni",
+    "duree": 108.1,
+    "note": "Dernier épisode de l'arc Kisaragi ; vote pour la prochaine histoire. YouTube envoyé le 12/12 (privé jusqu'au 13/12 12h) ; 1 envoi YouTube vidIQ restant ce jour-là."
    }
   },
   "commentaires": {
@@ -411,6 +445,31 @@
     ],
     "creditsDepenses": 5,
     "soldeApres": 43
+   },
+   "2026-12-12": {
+    "episodeLu": 4,
+    "luLe": "2026-12-12 21:15",
+    "tiktok": {
+     "commentaires": 0,
+     "credits": 0,
+     "note": "0 commentaire, 5 crédits remboursés"
+    },
+    "youtube": {
+     "commentaires": 5,
+     "credits": 5,
+     "video": "ahQfXIyZflk"
+    },
+    "votes": {
+     "1": 5,
+     "2": 0,
+     "3": 1
+    },
+    "gagnant": "1 Je monte sans regarder (5 votes : « je monteee sans regarder ! », « Hmje monte sans regarder !!! », « 1 », « 1 », « 1 et 3 »)",
+    "ideesRetenues": [
+     "« 1 et 3 » : Yuki monte sans se retourner ET emmène le vieil homme"
+    ],
+    "creditsDepenses": 5,
+    "soldeApres": 38
    }
   },
   "reglages": {
