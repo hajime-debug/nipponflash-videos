@@ -43,6 +43,8 @@ const STYLES = {
   mika:      { hair: '#1b1b1b', hairStyle: 'bob', shirt: '#ff7ab8', skirt: '#ffffff', legs: SKIN, shoes: '#ff7ab8' },
   conductor: { hair: '#1b1b1b', hairStyle: 'short', shirt: '#1f2a5a', pants: '#1f2a5a', shoes: '#111', cap: '#1f2a5a', capBand: '#d4a017', gloves: '#fff' },
   police:    { hair: '#1b1b1b', hairStyle: 'short', shirt: '#2a4a8a', pants: '#1f2a5a', shoes: '#111', cap: '#1f2a5a', capBand: '#d4a017' },
+  papa:      { hair: '#2b1e16', hairStyle: 'short', shirt: '#b5651d', pants: '#4a4f5a', shoes: '#2b1e16' },
+  maman:     { hair: '#3a2418', hairStyle: 'bob', shirt: '#e76f51', skirt: '#3d405b', legs: SKIN, shoes: '#2b1e16' },
   shadow:    { hair: '#0b0b10', hairStyle: 'long', shirt: '#0b0b10', pants: '#0b0b10', shoes: '#0b0b10', skin: '#0b0b10', glowEyes: true, outline: '#0b0b10' },
 };
 
@@ -249,12 +251,14 @@ defSet('train', (g, sc) => { // intérieur de wagon, vue de face sur le mur aux 
   };
 });
 
-defSet('platform', (g, sc) => { // quai de gare de nuit, brouillard, panneau de gare
-  R(g, -400, -200, 1900, 1600, '#0d1026', { stroke: 'none' });
-  for (let i = 0; i < 40; i++) el('circle', { cx: rnd(i) * 1080, cy: rnd(i + 50) * 700, r: 2 + rnd(i + 9) * 3, fill: '#fff', opacity: 0.6 }, g);
-  el('path', { d: 'M-400 1000 L-100 760 L150 900 L420 700 L700 880 L950 720 L1500 1000 Z', fill: '#1a1f3d' }, g);
+defSet('platform', (g, sc) => { // quai de gare de nuit, brouillard, panneau de gare (sc.time: 'day' = quai au lever du jour, sans brouillard ni lanternes)
+  const day = sc.time === 'day';
+  R(g, -400, -200, 1900, 1600, day ? '#ffc98b' : '#0d1026', { stroke: 'none' });
+  if (day) { R(g, -400, -200, 1900, 700, '#9fd8ff', { stroke: 'none' }); el('circle', { cx: 860, cy: 640, r: 110, fill: '#fff3c4', opacity: 0.95 }, g); }
+  else for (let i = 0; i < 40; i++) el('circle', { cx: rnd(i) * 1080, cy: rnd(i + 50) * 700, r: 2 + rnd(i + 9) * 3, fill: '#fff', opacity: 0.6 }, g);
+  el('path', { d: 'M-400 1000 L-100 760 L150 900 L420 700 L700 880 L950 720 L1500 1000 Z', fill: day ? '#6a9a6e' : '#1a1f3d' }, g);
   // lanternes rouges lointaines
-  const far = el('g', {}, g); [[760, 930], [820, 945], [880, 930]].forEach(([x, y]) => { el('circle', { cx: x, cy: y, r: 60, fill: 'url(#redglow)' }, far); el('circle', { cx: x, cy: y, r: 9, fill: '#ff6b5b' }, far); });
+  const far = el('g', {}, g); if (!day) [[760, 930], [820, 945], [880, 930]].forEach(([x, y]) => { el('circle', { cx: x, cy: y, r: 60, fill: 'url(#redglow)' }, far); el('circle', { cx: x, cy: y, r: 9, fill: '#ff6b5b' }, far); });
   // auvent + poteaux + lampes
   R(g, -400, 300, 1900, 60, '#3a3f55'); [60, 1020].forEach(x => R(g, x - 18, 360, 36, 1000, '#4a5068'));
   const lamps = el('g', {}, g); [300, 780].forEach(x => { el('ellipse', { cx: x, cy: 900, rx: 330, ry: 520, fill: 'url(#lampglow)', opacity: 0.55 }, lamps); R(lamps, x - 60, 360, 120, 40, '#fffbe6', { rx: 10 }); });
@@ -267,7 +271,7 @@ defSet('platform', (g, sc) => { // quai de gare de nuit, brouillard, panneau de 
   // quai
   R(g, -400, 1320, 1900, 900, '#5a5e6e', { stroke: 'none' }); R(g, -400, 1320, 1900, 40, '#e0c341', { 'stroke-width': 0 });
   for (let x = -380; x < 1500; x += 60) R(g, x, 1325, 30, 30, '#cfb43a', { stroke: 'none' });
-  const fog = el('rect', { x: -400, y: 900, width: 1900, height: 700, fill: 'url(#fogg)' }, g);
+  const fog = el('rect', { x: -400, y: 900, width: 1900, height: 700, fill: 'url(#fogg)', opacity: day ? 0 : 1 }, g);
   return (t) => { far.setAttribute('opacity', 0.6 + 0.4 * Math.sin(t * 3)); fog.setAttribute('x', -400 + Math.sin(t * 0.5) * 60); lamps.setAttribute('opacity', sc.flicker ? (rnd(Math.floor(t * 10)) > 0.8 ? 0.3 : 1) : 1); };
 });
 
@@ -452,6 +456,7 @@ window.renderAt = (idx, t, D) => {
     const P = pose(ch, act === 'walk' || act === 'run' || act === 'run_scared' ? act : act, t + k * 0.7, moving);
     let flip = a.flip; if (a.to && a.flip === undefined) flip = a.to[0] < (a.x ?? 540);
     applyPose(ch, P, x, y, a.scale || 1, flip);
+    ch.root.setAttribute('opacity', a.opacity !== undefined ? (Array.isArray(a.opacity) ? lerp(a.opacity[0], a.opacity[1], clamp(p)) : a.opacity) : 1); // "opacity": 0.4 ou [1, 0.3] (fondu)
     ch.x = x; ch.y = y; ch.scale = a.scale || 1;
     const blink = ((t + k * 1.3) % 3.1) < 0.11;
     const mo = (talking === key) ? 0.25 + 0.75 * Math.abs(Math.sin(absT * 16 + Math.sin(absT * 7))) : 0;
