@@ -1,0 +1,113 @@
+{
+ "name": "omiyage",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si tu rentres de vacances au bureau, au Japon…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens racontent juste leur voyage.",
+   "voice": "narr"
+  },
+  {
+   "text": "Avec des photos. Beaucoup de photos.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Regarde : tes collègues fixent tes mains vides.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, après un voyage, on rapporte des omiyage.",
+   "say": "Au Japon, après un voyage, on rapporte des omiyagué.",
+   "voice": "narr"
+  },
+  {
+   "text": "Des douceurs de la région visitée.",
+   "voice": "narr"
+  },
+  {
+   "text": "Emballées une par une, pour en donner à chaque collègue.",
+   "voice": "narr"
+  },
+  {
+   "text": "On en vend partout, dans les gares et les aéroports.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, achète une boîte par collègue.",
+   "voice": "narr"
+  },
+  {
+   "text": "Puis une pour le patron. Et une pour le patron du patron.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ta valise déborde. Porte tes vêtements sur toi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, distribue-les. À tout le monde.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le gardien. Le chauffeur de taxi. Un pigeon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Chacun reçoit son gâteau, à deux mains, avec un merci.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais au Japon, un cadeau appelle souvent un cadeau.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, quand on te rend un omiyage, rends-en un aussi.",
+   "say": "Troisièmement, quand on te rend un omiyagué, rends-en un aussi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pour ça, tu dois repartir en voyage.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tu reviens, ils repartent. Ils reviennent, tu repars.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bientôt, tout le Japon est en voyage.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les trains débordent de boîtes de gâteaux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et plus personne ne sait qui doit un gâteau à qui.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu t'arrêtes à quelle étape ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}
