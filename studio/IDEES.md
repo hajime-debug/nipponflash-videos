@@ -44,3 +44,4 @@
 ## Tuto absurde 16h (format « si tu… la plupart des gens… mais c'est une erreur, 3 étapes », fin qui boucle)
 - ~~Révérences (ojigi) : guerre des révérences~~ (reverence, 12/12)
 - ~~Omiyage : les souvenirs pour les collègues, tout le Japon en voyage~~ (omiyage, 13/12)
+- ~~Oshiya : les pousseurs du train bondé, tout Tokyo dans un wagon~~ (oshiya, 14/12)

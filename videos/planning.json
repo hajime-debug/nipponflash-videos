@@ -520,6 +520,26 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=GGHeg8md0eY",
    "heure": "16:00 Europe/Brussels"
+  },
+  "2026-12-14": {
+   "video": "oshiya",
+   "file": "videos/oshiya.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 78.4,
+   "themes": [
+    "oshiya : pousseurs du train bondé aux heures de pointe à Tokyo"
+   ],
+   "postId": "1eb1a48b-414d-425c-a905-3d2dd4f81f23",
+   "publicationIds": {
+    "tiktok": "aa9993b2-ab5a-45dd-8945-b7fd98b28d18",
+    "youtube": "c1270b3a-98bb-48dd-8a0d-1ffdf23e0537"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=pkTQXOWWMDQ",
+   "heure": "16:00 Europe/Brussels"
   }
  }
 }
