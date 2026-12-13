@@ -1,0 +1,116 @@
+{
+ "name": "oshiya",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si tu veux monter dans un train bondé, à Tokyo…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens attendent le suivant.",
+   "voice": "narr"
+  },
+  {
+   "text": "Poliment. Sur le quai. Pendant des heures.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Regarde : le suivant est bondé aussi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Aux heures de pointe, certaines gares ont des pousseurs.",
+   "voice": "narr"
+  },
+  {
+   "text": "On les appelle les oshiya.",
+   "say": "On les appelle les ochiya.",
+   "voice": "narr"
+  },
+  {
+   "text": "En gants blancs, ils poussent les passagers dans le wagon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pour que les portes puissent se fermer.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et ce métier existe depuis des dizaines d'années.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, entre dans le wagon dos en premier.",
+   "voice": "narr"
+  },
+  {
+   "text": "Respire un grand coup. Après, ce ne sera plus possible.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les pousseurs poussent. Toi, tu deviens tout plat.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ton sac, lui, reste dehors.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, deviens pousseur toi-même.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mets des gants blancs. Pousse ton voisin.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ton voisin pousse le sien. Tout le monde dit pardon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais le quai, lui, est toujours plein.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, ne t'arrête plus jamais de pousser.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pousse le quai. Puis la gare. Puis tout le quartier.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les pousseurs poussent les pousseurs.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bientôt, tout Tokyo tient dans un seul wagon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et les portes se ferment enfin.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu t'arrêtes à quelle étape ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}
