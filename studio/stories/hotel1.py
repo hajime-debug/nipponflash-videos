@@ -1,0 +1,91 @@
+import json
+# Série interactive (12h) — nouvel arc « L'hôtel hanté », épisode 1 (moteur 2D), pour le 2026-12-14.
+# Vote de fin de l'arc Kisaragi (épisode 5, lu le 2026-12-13 au soir) : TikTok 0 commentaire ; YouTube 3 commentaires :
+# « LA 1 ! », « 1 », « 1 » -> gagnant : 1 L'hôtel hanté (3 votes). Aucune autre idée proposée.
+# Fiction (hôtel Tsubaki inventé). Seul fait réel affirmé : au Japon, beaucoup d'hôtels et d'hôpitaux évitent le chiffre 4,
+# car « shi » (四, quatre) se prononce comme 死 (la mort) — tétraphobie, https://fr.wikipedia.org/wiki/Tétraphobie
+Y = lambda **kw: {"id": "yuki", "style": "yuki_coat", **kw}
+MIKA = lambda **kw: {"id": "mika", "style": "mika", **kw}
+REC = lambda **kw: {"id": "recep", "style": "man", **kw}
+EXT = {"set": "hotel_ext"}
+LOB = {"set": "lobby", "clock": "23:40"}
+COR = {"set": "corridor", "floor": "4", "nums": ["441", "442", "443", "444"]}
+ROOM = {"set": "hotel_room", "roomNo": "444"}
+
+story = {"name": "hotel1", "engine": "2d", "music": "suspense", "scenes": [
+    {**EXT, "lit": [[0, 3]], "eyes4": True, "fadeIn": 0.5,
+     "text": "Cette nuit-là, j'ai dormi dans un hôtel… fermé depuis plus de trente ans.",
+     "badge": "ÉPISODE 1", "overlay": "L'HÔTEL\\NHANTÉ", "overlay_red": True,
+     "actors": [], "cam": {"z": [1.0, 1.15], "y": [900, 850]}, "fx": ["rain", "vignette", {"type": "lightning", "at": 0.1}], "sfx": [["thunder", 0.15]]},
+    {**EXT, "lit": [[0, 3]],
+     "text": "Vous avez choisi, avec trois votes : l'hôtel hanté ! Alors, écoutez bien.",
+     "actors": [Y(x=540, y=1700, scale=1.0, act="talk", face="determined")], "cam": {"z": [1.05, 1.2], "y": [1100, 1150]}, "fx": ["rain", "vignette", {"type": "exclaim", "at": 0.35}], "sfx": [["pop", 0.1]]},
+    {**EXT, "bus": True, "lit": [[0, 3]],
+     "text": "Classe de neige. Notre car tombe en panne en pleine montagne, sous l'orage.",
+     "actors": [Y(x=620, y=1700, scale=0.85, act="idle", face="sad"), MIKA(x=860, y=1700, scale=0.82, act="cower", face="scared")], "cam": {"z": [1.0, 1.08], "y": [1000, 1050]}, "fx": ["rain", "vignette", {"type": "lightning", "at": 0.4}], "sfx": [["engine", 0.0], ["thunder", 0.5]]},
+    {**EXT, "bus": True, "lit": [[0, 3]],
+     "lines": [{"text": "Yuki, regarde ! Là-haut, il y a de la lumière !", "voice": "high", "who": "Mika", "by": "mika"}],
+     "actors": [MIKA(x=700, y=1720, scale=1.05, act="point", face="surprised", flip=True)], "cam": {"z": [1.1, 1.25], "x": [620, 620], "y": [1100, 1100]}, "fx": ["rain", "vignette"], "sfx": [["gasp", 0.1]]},
+    {**EXT, "lit": [[0, 3]], "eyes4": True,
+     "text": "Un vieil hôtel. Pas de réseau. On monte demander de l'aide.",
+     "actors": [Y(x=430, y=1760, scale=0.8, act="walk", to=[500, 1500], face="scared"), MIKA(x=650, y=1760, scale=0.78, act="walk", to=[600, 1500], face="scared")], "cam": {"z": [1.0, 1.1], "y": [950, 900]}, "fx": ["rain", "vignette"], "sfx": [["step", 0.3], ["step", 0.55], ["door", 0.85]]},
+    {**LOB, "desk": False,
+     "text": "À l'intérieur, tout est propre. Trop propre. Et pas un seul client.",
+     "actors": [Y(x=380, y=1700, scale=0.9, act="idle", face="think"), MIKA(x=700, y=1700, scale=0.88, act="idle", face="scared")], "cam": {"z": [1.0, 1.1], "y": [960, 1000]}, "fx": ["vignette"], "sfx": [["creak", 0.3]]},
+    {**LOB,
+     "lines": [{"text": "Bienvenue, Yuki. Bienvenue, Mika. On vous attendait.", "voice": "mechant", "who": "Le réceptionniste", "by": "recep"}],
+     "actors": [REC(x=540, y=1650, scale=0.95, act="talk", face="happy")], "cam": {"z": [1.15, 1.3], "y": [1050, 1000]}, "fx": ["vignette"], "sfx": [["ding", 0.05]]},
+    {**LOB,
+     "lines": [{"text": "Comment vous connaissez nos prénoms ?", "voice": "narr", "who": "Yuki", "by": "yuki"},
+               {"text": "Yuki… son badge date de 1994.", "voice": "whisper", "who": "Mika", "by": "mika"}],
+     "actors": [REC(x=540, y=1650, scale=0.9, act="idle", face="happy"), Y(x=190, y=1760, scale=0.85, act="idle", face="surprised"), MIKA(x=890, y=1760, scale=0.83, act="idle", face="scared", flip=True)], "cam": {"z": [0.95, 1.0], "y": [1050, 1050]}, "fx": ["vignette", {"type": "question", "at": 0.1, "target": "yuki"}], "sfx": [["heartbeat", 0.6]]},
+    {**LOB,
+     "lines": [{"text": "Votre chambre : la quatre cent quarante-quatre. Et respectez bien les règles.", "voice": "mechant", "who": "Le réceptionniste", "by": "recep"}],
+     "overlay": "CHAMBRE 444", "overlay_red": True,
+     "actors": [REC(x=540, y=1650, scale=1.0, act="hold", prop="key", face="happy")], "cam": {"z": [1.2, 1.35], "y": [1000, 980]}, "fx": ["vignette", "red"], "sfx": [["click", 0.3]]},
+    {"set": "note", "noteTitle": "RÈGLES DE L'HÔTEL", "redLast": True,
+     "noteItems": ["1. Ne sortez jamais\\napres minuit.".replace("apres", "après"), "2. Si on frappe trois fois,\\nn'ouvrez pas.", "3. N'allez jamais\\nau 4e étage."],
+     "text": "Règle un : ne sortez jamais après minuit. Règle deux : si on frappe trois fois, n'ouvrez pas. Règle trois : n'allez jamais au quatrième étage.",
+     "actors": [], "cam": {"z": [1.0, 1.08]}, "fx": ["vignette"], "sfx": [["scratch", 0.1]]},
+    {**COR,
+     "text": "Sauf que notre chambre… est au quatrième étage.",
+     "actors": [Y(x=420, y=1800, scale=1.0, act="idle", face="shock"), MIKA(x=680, y=1800, scale=0.98, act="scared", face="scared")], "cam": {"z": [1.0, 1.15], "y": [1050, 1050]}, "fx": ["vignette", {"type": "exclaim", "at": 0.5, "target": "mika"}], "sfx": [["ding", 0.05], ["boom", 0.6]]},
+    {**COR,
+     "text": "Au Japon, beaucoup d'hôtels évitent le chiffre quatre. En japonais, « shi », quatre, se prononce comme le mot « mort ».",
+     "actors": [Y(x=540, y=1820, scale=1.1, act="think", face="think")], "cam": {"z": [1.05, 1.2], "y": [1100, 1100]}, "fx": ["vignette"], "sfx": [["bell_far", 0.2]]},
+    {**COR, "flicker": True,
+     "text": "Les lampes grésillent. Et derrière la porte quatre cent quarante-trois… quelqu'un fredonne.",
+     "actors": [Y(x=380, y=1800, scale=0.95, act="walk", to=[460, 1700], face="scared"), MIKA(x=640, y=1800, scale=0.92, act="walk", to=[620, 1700], face="scared")], "cam": {"z": [1.0, 1.12], "y": [1000, 980]}, "fx": ["vignette", "dark"], "sfx": [["static", 0.2], ["creak", 0.6]]},
+    {**ROOM, "clock": "23:50",
+     "lines": [{"text": "J'ai trouvé un vieil article sur l'hôtel. Yuki… lis ça.", "voice": "high", "who": "Mika", "by": "mika"}],
+     "actors": [MIKA(x=840, y=1500, scale=0.9, act="sit+phone", prop="phone", face="scared"), Y(x=470, y=1500, scale=0.9, act="sit", face="neutral")], "cam": {"z": [1.0, 1.1], "y": [1000, 1000]}, "fx": ["vignette"], "sfx": [["click", 0.4]]},
+    {"set": "phone", "bars": 0, "clock": "23:51", "caller": "Hôtel Tsubaki", "status": "FERMÉ DEPUIS 1994", "ended": True, "glitch": True,
+     "text": "Hôtel Tsubaki. Fermé depuis 1994. Plus personne n'y travaille.",
+     "actors": [], "cam": {"z": [1.0, 1.15]}, "fx": ["vignette", "red"], "sfx": [["static", 0.1], ["heartbeat", 0.5]]},
+    {**ROOM, "clock": "23:56",
+     "lines": [{"text": "Alors qui nous a donné la clé ? J'ai trop soif… je vais au distributeur, je reviens.", "voice": "high", "who": "Mika", "by": "mika"},
+               {"text": "Mika, non ! Il est presque minuit !", "voice": "narr", "who": "Yuki", "by": "yuki"}],
+     "actors": [MIKA(x=300, y=1700, scale=0.95, act="walk", to=[180, 1700], move=[0.45, 0.8], face="scared"), Y(x=760, y=1700, scale=0.95, act="idle", act2="beckon", act2At=0.6, face="scared")], "cam": {"z": [1.0, 1.08], "y": [1050, 1050]}, "fx": ["vignette"], "sfx": [["door", 0.82]]},
+    {**ROOM, "clock": "00:00",
+     "text": "Elle sort. Une minute. Cinq minutes. Minuit.",
+     "actors": [Y(x=540, y=1720, scale=1.0, act="sit+scared", face="scared")], "cam": {"z": [1.1, 1.3], "y": [1100, 1150]}, "fx": ["vignette", "dark"], "sfx": [["tick", 0.15], ["tick", 0.4], ["bell_far", 0.7]]},
+    {**ROOM, "clock": "00:00", "knock": True,
+     "text": "Et là… on frappe à la porte. Trois fois.",
+     "actors": [Y(x=700, y=1720, scale=0.95, act="scared", face="shock")], "cam": {"z": [1.0, 1.12], "x": [480, 430], "y": [1050, 1050]}, "fx": ["vignette", "red"], "sfx": [["knock", 0.35]]},
+    {**ROOM, "clock": "00:01", "knock": True, "under": True,
+     "lines": [{"text": "Yuki, ouvre ! C'est moi, Mika ! Vite, ouvre !", "voice": "high", "who": "Mika ?"}],
+     "actors": [Y(x=600, y=1720, scale=0.95, act="idle", face="scared")], "cam": {"z": [1.1, 1.3], "x": [400, 320], "y": [1050, 1100]}, "fx": ["vignette"], "sfx": [["knock", 0.05]]},
+    {"set": "phone", "bars": 0, "clock": "00:01", "caller": "Mika", "status": "N'ouvre à personne !", "call": False, "glitch": True,
+     "text": "Au même moment, mon téléphone vibre. Sans réseau. Un message de Mika : « Je suis coincée dans l'ascenseur, au quatrième. N'ouvre à personne ! »",
+     "actors": [], "cam": {"z": [1.0, 1.2]}, "fx": ["vignette", "red", "shake"], "sfx": [["static", 0.05], ["boom", 0.3]]},
+    {**ROOM, "clock": "00:02", "handle": True, "under": True,
+     "text": "Alors… qui est derrière ma porte ? La poignée se met à tourner.",
+     "actors": [Y(x=560, y=1720, scale=1.0, act="cower", face="shock")], "cam": {"z": [1.0, 1.3], "x": [480, 300], "y": [1050, 980]}, "fx": ["vignette", "red", "shake"], "sfx": [["creak", 0.3], ["heartbeat", 0.6], ["heartbeat", 0.8]]},
+    {**ROOM, "clock": "00:02",
+     "text": "Tu fais quoi ? Réponds un, deux ou trois en commentaire, ou propose ta propre idée. Le choix le plus voté décide de la suite. Abonne-toi pour voir l'épisode deux !",
+     "choices": ["J'ouvre la porte", "Je bloque la porte", "Je fuis par la fenêtre"], "choices_at": 0.04, "choices_cta": "RÉPONDS 1, 2 OU 3 !",
+     "countdown": 3, "hold": 3.2,
+     "actors": [Y(x=540, y=2620, scale=1.4, act="think", face="scared")], "cam": {"z": [1.0, 1.04]}, "fx": ["vignette"], "sfx": [["tick", 0.75]]},
+]}
+json.dump(story, open("stories/hotel1.json", "w"), ensure_ascii=False, indent=1)
+print(len(story["scenes"]), "scenes", sum(len(s.get("text", "")) + sum(len(l["text"]) for l in s.get("lines", [])) for s in story["scenes"]), "caractères")

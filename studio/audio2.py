@@ -231,6 +231,9 @@ def s_static():
     t = T(1.0); return hp(np.random.default_rng(9).standard_normal(len(t)), 2000) * 0.25 * (0.6 + 0.4 * np.sign(np.sin(t * 40)))
 def s_bell_far(): return bell(mf(70), 3.0) * 0.5 + bell(mf(77), 3.0) * 0.25
 
+def s_knock():  # trois coups secs à une porte en bois (hotel1)
+    t = T(1.3); k = lambda t0: (np.sin(2 * np.pi * 120 * (t - t0)) + 0.6 * lp(np.random.default_rng(17).standard_normal(len(t)), 1200)) * np.exp(-np.maximum(0, t - t0) * 40) * (t >= t0)
+    return (k(0) + k(0.42) + k(0.84)) * 1.1
 def s_step():
     t = T(0.35); return lp(np.random.default_rng(11).standard_normal(len(t)), 400) * np.exp(-t * 18) * 1.4
 def s_click():
@@ -242,7 +245,7 @@ SFX = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 SFXV = {"whoosh": 0.35, "pop": 0.45, "ding": 0.35, "fail": 0.5, "poof": 0.5, "meow": 0.4, "boing": 0.45, "slurp": 0.55, "cheer": 0.6,
         "sparkle": 0.4, "drum": 0.55, "swish": 0.45, "punch": 0.6, "splash": 0.5, "gasp": 0.6, "tick": 0.35, "bell_shrine": 0.4,
         "sneeze": 0.6, "crash": 0.55, "scratch": 0.5, "rise": 0.4, "wave": 0.35, "horn": 0.4,
-        "heartbeat": 0.7, "thunder": 0.6, "boom": 0.6, "creak": 0.35, "door": 0.5, "static": 0.3, "bell_far": 0.35, "step": 0.5, "click": 0.5, "engine": 0.45}
+        "heartbeat": 0.7, "thunder": 0.6, "boom": 0.6, "creak": 0.35, "door": 0.5, "static": 0.3, "bell_far": 0.35, "step": 0.5, "click": 0.5, "engine": 0.45, "knock": 0.8}
 cache = {}
 sfx = np.zeros(N)
 for i, (sc, t) in enumerate(zip(story["scenes"], tm)):
