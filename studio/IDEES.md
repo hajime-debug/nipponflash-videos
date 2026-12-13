@@ -23,7 +23,7 @@
 ## Réserve de thèmes pas encore traités (à vérifier avant usage, puis à barrer)
 - ~~Toilettes high-tech (washlet, bruit d'eau « Otohime »)~~ fait (troischoses, liste, 2026-12-11)
 - Parapluies transparents partagés ou oubliés (housses à parapluie déjà faites dans troischoses)
-- Gachapon et capsules
+- ~~Gachapon et capsules~~ fait (combien, prix, 2026-12-14)
 - ~~Taxis à porte automatique~~ fait (troischoses) ; reste : chauffeurs en gants blancs
 - ~~Escalator : à gauche à Tokyo, à droite à Osaka~~ fait (vraioufaux, vrai/faux, 2026-12-12)
 - ~~Objets perdus rendus (argent rapporté à la police)~~ fait (vraioufaux, 2026-12-12)
@@ -36,7 +36,7 @@
 - ~~Cartes de visite (meishi) tendues à deux mains~~ fait (troiserreurs, jamais, 2026-12-13) ; faits aussi : ~~téléphone dans le train~~, ~~se moucher en public~~
 - Pas de poubelles déjà fait ; tri des déchets
 - Uniformes et règles des écoles ; club après les cours (bukatsu)
-- Hôtels capsules
+- ~~Hôtels capsules~~ fait (combien, prix, 2026-12-14) ; fait aussi : ~~melons de Yubari à 5,8 M de yens (enchères 2026)~~
 - Ekiben : bentos des gares
 - Hôtels avec robots, cafés à chats ou à hiboux
 - Saisons : kotatsu en hiver, nouvel an (osechi, hatsumode), Setsubun (lancer de haricots)

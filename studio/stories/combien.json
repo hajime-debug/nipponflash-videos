@@ -1,0 +1,118 @@
+{
+ "name": "combien",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Au Japon, deux fruits coûtent plus cher qu'une petite voiture.",
+   "voice": "narr"
+  },
+  {
+   "text": "Avant de les voir, devine trois prix avec moi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Prix numéro un. Une machine pleine de petites boules.",
+   "voice": "narr"
+  },
+  {
+   "text": "On tourne la poignée… et un jouet surprise tombe.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ça s'appelle un gachapon. Il y en a partout.",
+   "say": "Ça s'appelle un gatchapone. Il y en a partout.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors, combien ? Réponds dans ta tête.",
+   "voice": "narr"
+  },
+  {
+   "text": "Entre 300 et 500 yens.",
+   "say": "Entre trois cents et cinq cents yènes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Soit deux ou trois euros. Facile !",
+   "voice": "narr"
+  },
+  {
+   "text": "Prix numéro deux. Une nuit dans un hôtel capsule.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ton lit, c'est une boîte. Juste assez grande pour s'allonger.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais il y a une lampe, une prise et un rideau.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tu dirais combien, la nuit ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Souvent entre 3000 et 6000 yens.",
+   "say": "Souvent entre trois mille et six mille yènes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Vingt à trente-cinq euros. Pas mal pour Tokyo !",
+   "voice": "narr"
+  },
+  {
+   "text": "Prix numéro trois. Deux melons. Juste deux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Des melons de Yubari, sur l'île d'Hokkaido.",
+   "say": "Des melons de Youbari, sur l'île d'Hokkaïdo.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bien ronds, orange dedans, avec une petite tige en T.",
+   "say": "Bien ronds, orange dedans, avec une petite tige en thé.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors ? Dix euros ? Cent euros ?",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait… en mai 2026, ils passent aux enchères.",
+   "say": "En fait… en mai deux mille vingt-six, ils passent aux enchères.",
+   "voice": "narr"
+  },
+  {
+   "text": "5 800 000 yens. Pour la paire !",
+   "say": "Cinq millions huit cent mille yènes. Pour la paire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Plus de trente mille euros. Un record !",
+   "voice": "narr"
+  },
+  {
+   "text": "Pourquoi ? C'est la toute première vente de la saison.",
+   "voice": "narr"
+  },
+  {
+   "text": "L'acheteur paie surtout pour la fête… et la publicité.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, avec ce prix, j'achète une voiture. Et des melons.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu avais deviné lequel ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}
