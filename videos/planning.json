@@ -184,6 +184,28 @@
     "carte de visite (meishi)",
     "se moucher en public"
    ]
+  },
+  "2026-12-14": {
+   "video": "combien",
+   "file": "videos/combien.mp4",
+   "format": "prix",
+   "engine": "toon",
+   "voice": "omnivoice (narr)",
+   "duree": 82.2,
+   "themes": [
+    "gachapon (300-500 yens)",
+    "hôtel capsule (3000-6000 yens la nuit)",
+    "melons de Yubari 5,8 M de yens aux enchères (mai 2026)"
+   ],
+   "postId": "df5a7a85-a264-4022-8c24-6af2b467763a",
+   "publicationIds": {
+    "tiktok": "c4ba9f88-a611-46c6-8395-1649660c53d3",
+    "youtube": "db297d60-d192-4547-8cde-76bcac93904d"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=ZJ7qJjWJM2o",
+   "note": "voix vidIQ ElevenLabs reportée (W51) : solde 23 crédits < 60"
   }
  },
  "vidiqVoiceWeeks": {
