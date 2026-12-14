@@ -1,0 +1,108 @@
+{
+ "name": "fileattente",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si tu vois une longue file devant un restaurant au Japon…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens passent leur chemin.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ils cherchent un restaurant vide, pour manger tout de suite.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Regarde : le restaurant vide, personne n'y entre.",
+   "voice": "narr"
+  },
+  {
+   "text": "Même le chef s'ennuie.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, une longue file, c'est un signe de qualité.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ça s'appelle le gyôretsu. Certains attendent des heures pour un ramen.",
+   "say": "Ça s'appelle le guiyorétsou. Certains attendent des heures pour un ramène.",
+   "voice": "narr"
+  },
+  {
+   "text": "Même sur le quai, on fait la queue sur des lignes au sol.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, entre dans la file, même sans savoir pourquoi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ne demande rien. Attends. Souris.",
+   "voice": "narr"
+  },
+  {
+   "text": "Derrière toi, la file grandit déjà.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, quand ton tour arrive, ne rentre pas.",
+   "voice": "narr"
+  },
+  {
+   "text": "Retourne tranquillement à la fin de la file.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les gens te suivent. Ils pensent que c'est encore meilleur.",
+   "voice": "narr"
+  },
+  {
+   "text": "La file fait le tour du quartier, puis le tour de la ville.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, ne t'arrête plus jamais.",
+   "voice": "narr"
+  },
+  {
+   "text": "La file monte dans le Shinkansen, en rang, bien sûr.",
+   "voice": "narr"
+  },
+  {
+   "text": "Elle descend à Osaka. Elle continue jusqu'à la mer.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bientôt, tout le Japon fait la queue.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et plus personne ne sait pourquoi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu t'arrêtes à quelle étape ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}
