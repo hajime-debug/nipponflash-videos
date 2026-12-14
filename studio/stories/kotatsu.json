@@ -1,0 +1,116 @@
+{
+ "name": "kotatsu",
+ "engine": "toon",
+ "music": "school",
+ "scenes": [
+  {
+   "text": "Chez ma famille d'accueil, l'hiver, tout le monde vit sous une table.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tout le monde… sauf moi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premier soir à Tokyo. Il fait 12 degrés dans le salon.",
+   "say": "Premier soir à Tokyo. Il fait douze degrés dans le salon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je cherche le radiateur. Il n'y en a pas.",
+   "voice": "narr"
+  },
+  {
+   "text": "Beaucoup de maisons japonaises n'ont pas de chauffage central.",
+   "voice": "narr"
+  },
+  {
+   "text": "On chauffe pièce par pièce. Et parfois… pas du tout.",
+   "voice": "narr"
+  },
+  {
+   "text": "Essai numéro un : trois pulls, deux paires de chaussettes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je ressemble à un bonhomme de neige. Et j'ai toujours froid.",
+   "voice": "narr"
+  },
+  {
+   "text": "Essai numéro deux : du thé brûlant, debout, en sautillant.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ma famille me regarde, assise par terre, sans bouger.",
+   "voice": "narr"
+  },
+  {
+   "text": "Leurs jambes sont cachées sous une couverture, autour d'une table basse.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mamie soulève la couverture et me dit : viens !",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait… cette table, c'est un kotatsu.",
+   "say": "En fait… cette table, c'est un kotatsou.",
+   "voice": "narr"
+  },
+  {
+   "text": "Dessous, il y a un petit chauffage électrique.",
+   "voice": "narr"
+  },
+  {
+   "text": "La couverture garde toute la chaleur autour des jambes.",
+   "voice": "narr"
+  },
+  {
+   "text": "L'idée a sept cents ans. Avant, on y mettait du charbon de bois.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je glisse mes jambes dessous. C'est le paradis.",
+   "voice": "narr"
+  },
+  {
+   "text": "Une heure plus tard, impossible de sortir.",
+   "voice": "narr"
+  },
+  {
+   "text": "On mange, on joue et on regarde la télé dessous.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les Japonais disent que dormir sous un kotatsu donne un rhume.",
+   "say": "Les Japonais disent que dormir sous un kotatsou donne un rhume.",
+   "voice": "narr"
+  },
+  {
+   "text": "Évidemment… je m'endors quand même.",
+   "voice": "narr"
+  },
+  {
+   "text": "Une chanson pour enfants de 1911 s'appelle… Yuki.",
+   "say": "Une chanson pour enfants de mille neuf cent onze s'appelle… Yuki.",
+   "voice": "narr"
+  },
+  {
+   "text": "Elle dit que le chat se roule en boule dans le kotatsu.",
+   "say": "Elle dit que le chat se roule en boule dans le kotatsou.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ce soir-là, le chat, c'était moi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu sortirais de sous la table ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}
