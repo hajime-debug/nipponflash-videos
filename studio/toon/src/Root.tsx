@@ -8,9 +8,8 @@ import { TESTYUKI } from "./shorts/testyuki";
 import { TROISERREURS } from "./shorts/troiserreurs";
 import { COMBIEN } from "./shorts/combien";
 import { REVERENCE } from "./shorts/reverence";
-import { POURBOIRE } from "./shorts/pourboire";
 import { OMIYAGE } from "./shorts/omiyage";
 import { OSHIYA_SHORT } from "./shorts/oshiya";
 
 const C = (d: any) => <Composition key={d.id} id={d.id} component={() => <Short d={d} />} durationInFrames={d.frames} fps={30} width={1080} height={1920} />;
-export const RemotionRoot: React.FC = () => <>{[EXEMPLE, TESTYUKI, TROISERREURS, REVERENCE, OMIYAGE, OSHIYA_SHORT, COMBIEN, POURBOIRE].map(C)}</>;
+export const RemotionRoot: React.FC = () => <>{[EXEMPLE, TESTYUKI, TROISERREURS, REVERENCE, OMIYAGE, OSHIYA_SHORT, COMBIEN].map(C)}</>;

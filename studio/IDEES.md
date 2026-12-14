@@ -45,4 +45,3 @@
 - ~~Révérences (ojigi) : guerre des révérences~~ (reverence, 12/12)
 - ~~Omiyage : les souvenirs pour les collègues, tout le Japon en voyage~~ (omiyage, 13/12)
 - ~~Oshiya : les pousseurs du train bondé, tout Tokyo dans un wagon~~ (oshiya, 14/12)
-- ~~Pourboire : pas de pourboire au Japon, le serveur te court après, tout le Japon court~~ (pourboire, 15/12)
