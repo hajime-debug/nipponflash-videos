@@ -239,15 +239,16 @@
   "arc": {
    "titre": "L'hôtel hanté",
    "slug": "hotel",
-   "episode": 1,
+   "episode": 2,
    "totalPrevu": "4-5",
    "resume": [
-    "Ép. 1 (vote fin Kisaragi : « 1 L'hôtel hanté », 3 votes YouTube) : classe de neige, le car tombe en panne dans la montagne sous l'orage ; Yuki et Mika montent à l'hôtel Tsubaki (fictif) ; hall trop propre, aucun client ; le réceptionniste (voix mechant) connaît leurs prénoms, son badge date de 1994 ; chambre 444 ; règles : 1 ne pas sortir après minuit, 2 si on frappe trois fois n'ouvrez pas, 3 n'allez jamais au 4e étage — or la chambre est au 4e ; fait réel : beaucoup d'hôtels japonais évitent le 4 (« shi » = mort) ; quelqu'un fredonne derrière la 443 ; article : hôtel fermé depuis 1994 ; Mika sort au distributeur juste avant minuit ; à minuit trois coups ; « Yuki, ouvre, c'est moi Mika ! » ; en même temps SMS de Mika sans réseau : « coincée dans l'ascenseur au 4e, n'ouvre à personne » ; la poignée tourne."
+    "Ép. 1 (vote fin Kisaragi : « 1 L'hôtel hanté », 3 votes YouTube) : classe de neige, le car tombe en panne dans la montagne sous l'orage ; Yuki et Mika montent à l'hôtel Tsubaki (fictif) ; hall trop propre, aucun client ; le réceptionniste (voix mechant) connaît leurs prénoms, son badge date de 1994 ; chambre 444 ; règles : 1 ne pas sortir après minuit, 2 si on frappe trois fois n'ouvrez pas, 3 n'allez jamais au 4e étage — or la chambre est au 4e ; fait réel : beaucoup d'hôtels japonais évitent le 4 (« shi » = mort) ; quelqu'un fredonne derrière la 443 ; article : hôtel fermé depuis 1994 ; Mika sort au distributeur juste avant minuit ; à minuit trois coups ; « Yuki, ouvre, c'est moi Mika ! » ; en même temps SMS de Mika sans réseau : « coincée dans l'ascenseur au 4e, n'ouvre à personne » ; la poignée tourne.",
+    "Ép. 2 (vote : 2 Je bloque la porte, 3 votes YouTube) : Yuki barricade la 444 (table de nuit, valise) ; la poignée s'arrête ; la fausse Mika (voix creepy) : « pourquoi tu ne m'ouvres pas ? » ; Yuki : « tu n'es pas Mika ! » ; les pas s'éloignent vers l'ascenseur ; le téléphone de la chambre sonne : le réceptionniste félicite Yuki d'avoir respecté la règle 2, mais Mika est sortie après minuit et « ceux qui sortent après minuit ne quittent plus jamais l'hôtel » ; « où est-elle ? » « au 4e, comme vous » ; une 4e règle apparaît en rouge : « ne suivez jamais votre double » ; SMS de Mika : quelqu'un l'appelle dans le couloir avec la voix de Yuki ; Yuki enfreint la règle 1 et sort ; au fond du couloir, devant l'ascenseur ouvert, Mika… et une autre Yuki (même manteau, même visage, voix creepy) : « Mika, viens, c'est moi » ; Mika : « laquelle est la vraie ? » ; l'autre Yuki se retourne et sourit."
    ],
    "choix": [
-    "1 J'ouvre la porte",
-    "2 Je bloque la porte",
-    "3 Je fuis par la fenêtre"
+    "1 Je crie : cours, Mika !",
+    "2 Je prouve que c'est moi",
+    "3 Je retourne m'enfermer (piège)"
    ],
    "vote": {
     "finKisaragi": {
@@ -257,13 +258,22 @@
       "2": 0,
       "3": 0
      }
+    },
+    "ep1": {
+     "gagnant": "2 Je bloque la porte",
+     "votes": {
+      "1": 0,
+      "2": 3,
+      "3": 0
+     }
     }
    },
    "personnages": {
     "yuki": "yuki_coat, voix narr",
     "mika": "style mika (amie de Yuki), voix high (whisper pour chuchoter) ; ép. 1 : sortie au distributeur, « coincée dans l'ascenseur au 4e »",
-    "recep": "réceptionniste, style man, voix mechant (souriant, badge de 1994)",
-    "fausseMika": "voix high derrière la porte (on ne la voit pas)"
+    "recep": "réceptionniste, style man, voix mechant (souriant, badge de 1994) ; ép. 2 : appelle la chambre au téléphone",
+    "fausseMika": "voix high derrière la porte en ép. 1, devient creepy en ép. 2 (on ne la voit pas)",
+    "fakeyuki": "« l'autre Yuki », double de Yuki : style yuki_coat (id fakeyuki), voix creepy ; apparaît en ép. 2"
    },
    "decors": [
     "hotel_ext (bus, lit, eyes4)",
@@ -273,8 +283,20 @@
     "note (noteTitle, noteItems, redLast)",
     "phone"
    ],
-   "choixPrecedents": {},
-   "termine": false
+   "choixPrecedents": {
+    "1": [
+     "1 J'ouvre la porte",
+     "2 Je bloque la porte",
+     "3 Je fuis par la fenêtre"
+    ]
+   },
+   "termine": false,
+   "regles": [
+    "1 ne pas sortir après minuit (Yuki l'enfreint en ép. 2)",
+    "2 si on frappe trois fois n'ouvrez pas",
+    "3 n'allez jamais au 4e étage",
+    "4 (apparue en ép. 2, rouge) ne suivez jamais votre double"
+   ]
   },
   "episodes": {
    "2026-12-09": {
@@ -378,6 +400,23 @@
     "voice": "omni",
     "duree": 107.8,
     "note": "Nouvel arc L'hôtel hanté. Réplique de Mika (badge « 1994 ») refaite seule et recollée (accélérée x1,15) car OmniVoice avait dit « 1980 ». YouTube envoyé le 13/12 (privé jusqu'au 14/12 12h) : 3e et dernier envoi YouTube vidIQ du jour, réouverture 2026-12-14 08:00 UTC."
+   },
+   "2026-12-15": {
+    "video": "hotel2",
+    "file": "videos/hotel2.mp4",
+    "episode": 2,
+    "time": "12:00",
+    "postId": "cf8003d4-21f0-41b8-874c-d242d3417c33",
+    "publicationIds": {
+     "tiktok": "fd0e529e-3478-46a4-862e-1479e6b9ef1a",
+     "youtube": "ea136f3c-6da9-4e6f-ab43-681c2e2e5533"
+    },
+    "tiktok": "scheduled",
+    "youtube": "scheduled",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ka7WqR1kP50",
+    "voice": "omni",
+    "duree": 106.4,
+    "note": "Voix OmniVoice (retranscription complète ; « ma valise » entendu « m'avalise », homophone). YouTube envoyé le 14/12 (privé jusqu'au 15/12 12h) : 3e et dernier envoi YouTube vidIQ du jour, réouverture 2026-12-15 08:00 UTC."
    }
   },
   "commentaires": {
@@ -500,6 +539,30 @@
     "ideesRetenues": [],
     "creditsDepenses": 5,
     "soldeApres": 18
+   },
+   "2026-12-14": {
+    "episodeLu": "hotel 1",
+    "luLe": "2026-12-14 21:15",
+    "tiktok": {
+     "commentaires": 0,
+     "credits": 0,
+     "note": "0 commentaire, 5 crédits remboursés"
+    },
+    "youtube": {
+     "commentaires": 3,
+     "credits": 5,
+     "video": "sgdjeSLQ93c"
+    },
+    "votes": {
+     "1": 0,
+     "2": 3,
+     "3": 0
+    },
+    "gagnant": "2 Je bloque la porte (3 votes : « Je bloque la porte » (1 like), « 2 », « 2 »)",
+    "ideesRetenues": [],
+    "note": "Aucune idée ou théorie proposée en dehors des votes.",
+    "creditsDepenses": 5,
+    "soldeApres": 13
    }
   },
   "reglages": {
@@ -508,7 +571,7 @@
    "bulleCommentaire": false,
    "note": "Demande de Hajime du 2026-12-10 : épisodes plus longs, plus de bulle de commentaire à l'écran."
   },
-  "alerteCredits": "2026-12-11",
+  "alerteCredits": "2026-12-14",
   "arcsTermines": [
    {
     "titre": "La gare qui n'existe pas",
