@@ -206,6 +206,29 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=ZJ7qJjWJM2o",
    "note": "voix vidIQ ElevenLabs reportée (W51) : solde 23 crédits < 60"
+  },
+  "2026-12-15": {
+   "video": "kotatsu",
+   "file": "videos/kotatsu.mp4",
+   "format": "histoire",
+   "engine": "toon",
+   "voice": "omnivoice (narr), accélérée x1.12 (atempo) pour tenir 78 s",
+   "duree": 78.0,
+   "themes": [
+    "kotatsu (table chauffante, idée du XIVe siècle, charbon de bois)",
+    "pas de chauffage central dans beaucoup de maisons",
+    "dicton : dormir sous le kotatsu donne un rhume",
+    "chanson pour enfants « Yuki » (1911) : le chat dans le kotatsu"
+   ],
+   "postId": "91e8f2b1-3ee1-46a0-bd1a-7b5d48f00902",
+   "publicationIds": {
+    "tiktok": "28add17d-9ab4-4180-8588-8fa13fc2bb10",
+    "youtube": "7b0acb20-f0d8-4411-9d6f-a4038e08693f"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=_N9csaRNOgU",
+   "note": "voix vidIQ ElevenLabs reportée (W51) : solde 18 crédits < 60"
   }
  },
  "vidiqVoiceWeeks": {

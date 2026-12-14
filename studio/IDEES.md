@@ -39,7 +39,7 @@
 - ~~Hôtels capsules~~ fait (combien, prix, 2026-12-14) ; fait aussi : ~~melons de Yubari à 5,8 M de yens (enchères 2026)~~
 - Ekiben : bentos des gares
 - Hôtels avec robots, cafés à chats ou à hiboux
-- Saisons : kotatsu en hiver, nouvel an (osechi, hatsumode), Setsubun (lancer de haricots)
+- Saisons : ~~kotatsu en hiver~~ fait (kotatsu, histoire, 2026-12-15) ; reste : nouvel an (osechi, hatsumode), Setsubun (lancer de haricots)
 
 ## Tuto absurde 16h (format « si tu… la plupart des gens… mais c'est une erreur, 3 étapes », fin qui boucle)
 - ~~Révérences (ojigi) : guerre des révérences~~ (reverence, 12/12)
