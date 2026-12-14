@@ -636,6 +636,26 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=pkTQXOWWMDQ",
    "heure": "16:00 Europe/Brussels"
+  },
+  "2026-12-15": {
+   "video": "fileattente",
+   "file": "videos/fileattente.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 79.9,
+   "themes": [
+    "file d'attente (gyōretsu) : une longue file = gage de qualité"
+   ],
+   "postId": "9574bd0d-ad65-4971-aede-af08b5cdd31a",
+   "publicationIds": {
+    "tiktok": "29c9298a-b8fa-42c2-99da-89aae1fcb880",
+    "youtube": "c5437947-1252-4674-a694-5e39c2104649"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=BnkPhnCnb0Q",
+   "heure": "16:00 Europe/Brussels"
   }
  }
 }
