@@ -505,6 +505,24 @@ defSet('hotel_room', (g, sc) => { // chambre d'hôtel de nuit : porte à gauche 
     bolt.setAttribute('opacity', ((t + 0.7) % 3.3) < 0.1 ? 0.8 : 0); ck.setAttribute('opacity', Math.floor(t * 2) % 2 ? 1 : 0.6); };
 });
 
+defSet('stairs', (g, sc) => { // escalier de service d'hôtel : palier en béton, marches qui descendent vers la droite, gros numéro d'étage peint au mur (sc.floor), néon vert (sc.flicker), sc.dark
+  R(g, -400, -200, 1900, 1600, '#4b5a52', { stroke: 'none' });
+  for (let y = -160; y < 1400; y += 140) R(g, -400, y, 1900, 5, '#42504a', { stroke: 'none' });
+  // grand numéro d'étage peint
+  const fs = el('g', { transform: 'translate(300,560)' }, g); el('circle', W({ cx: 0, cy: 0, r: 190, fill: '#f4ecd8', 'stroke-width': 10 }), fs);
+  T_(fs, 0, 95, sc.floor || '4', 280, '#c0262d', { 'font-weight': 900, 'font-family': 'Arial Black, sans-serif' }); T_(fs, 0, 255, 'ÉTAGE', 48, '#f4ecd8', { 'font-weight': 900 });
+  // néon de secours
+  const neon = el('g', {}, g); el('ellipse', { cx: 760, cy: 180, rx: 300, ry: 200, fill: 'url(#lampglow)', opacity: 0.6 }, neon); R(neon, 640, 150, 240, 50, '#5dff9a', { rx: 10, 'stroke-width': 5 });
+  // palier + marches qui descendent vers la droite
+  R(g, -400, 1320, 1900, 900, '#6d6f6a', { stroke: 'none' });
+  for (let i = 0; i < 7; i++) R(g, 640 + i * 70, 1320 + i * 60, 900, 60, i % 2 ? '#7d7f79' : '#8a8c86', { 'stroke-width': 5 });
+  el('line', W({ x1: 600, y1: 1060, x2: 1100, y2: 1490, 'stroke-width': 12 }), g);
+  [640, 780, 920, 1060].forEach((x, i) => el('line', W({ x1: x, y1: 1094 + (x - 600) * 0.86 - 34, x2: x, y2: 1320 + i * 120, 'stroke-width': 7 }), g));
+  T_(g, 900, 1000, '↓', 120, '#f4ecd8', { 'font-weight': 900 });
+  if (sc.dark) R(g, -400, -200, 1900, 2400, '#000', { stroke: 'none', opacity: 0.45 });
+  return (t) => { neon.setAttribute('opacity', sc.flicker ? (rnd(Math.floor(t * 9)) > 0.75 ? 0.2 : 1) : 1); };
+});
+
 defSet('note', (g, sc) => { // gros plan sur une feuille posée sur un bureau (sc.noteTitle ; sc.noteItems : lignes qui apparaissent une à une ; sc.redLast : dernière ligne en rouge)
   R(g, -400, -200, 1900, 2400, '#3b2418', { stroke: 'none' });
   for (let i = 0; i < 8; i++) R(g, -400, -200 + i * 300, 1900, 6, '#33200f', { stroke: 'none' });
