@@ -745,6 +745,26 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=BnkPhnCnb0Q",
    "heure": "16:00 Europe/Brussels"
+  },
+  "2026-12-16": {
+   "video": "sumimasen",
+   "file": "videos/sumimasen.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 81.2,
+   "themes": [
+    "appeler le serveur au restaurant : lever la main + « sumimasen ! » ou bouton d'appel sur la table"
+   ],
+   "postId": "bcdb3d75-3a28-4841-8d57-7193c56a17e8",
+   "publicationIds": {
+    "tiktok": "4143b440-2e5f-4776-8b08-da08d37ebce7",
+    "youtube": "f7e75c65-31a4-4c20-be30-665824106cc6"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=-iLBCJeuIAo",
+   "heure": "16:00 Europe/Brussels"
   }
  }
 }
