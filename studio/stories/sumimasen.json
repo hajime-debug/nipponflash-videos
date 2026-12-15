@@ -1,0 +1,114 @@
+{
+ "name": "sumimasen",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si tu attends qu'un serveur japonais vienne à ta table…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens attendent poliment, en souriant.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ils cherchent son regard. Ils font un petit signe timide.",
+   "voice": "narr"
+  },
+  {
+   "text": "Dix minutes passent. Puis vingt.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, le serveur ne viendra pas te déranger.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il attend que tu l'appelles.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ici, on lève la main et on dit : sumimasen !",
+   "say": "Ici, on lève la main et on dit : Soumimassène !",
+   "voice": "narr"
+  },
+  {
+   "text": "Ou on appuie sur le petit bouton posé sur la table.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, lève la main et dis sumimasen.",
+   "say": "Premièrement, lève la main et dis Soumimassène.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pas de réponse ? Plus fort. Debout sur ta chaise.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tout le restaurant se retourne. Salue-les poliment.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, appuie sur le bouton.",
+   "voice": "narr"
+  },
+  {
+   "text": "Une fois pour l'eau. Une fois par bouchée.",
+   "voice": "narr"
+  },
+  {
+   "text": "Puis une fois pour chaque grain de riz.",
+   "voice": "narr"
+  },
+  {
+   "text": "La sonnerie résonne dans toute la rue.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les serveurs des restaurants voisins arrivent en courant.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, monte sur le toit le plus haut de la ville.",
+   "voice": "narr"
+  },
+  {
+   "text": "Lève la main vers le ciel. Crie sumimasen vers le mont Fuji.",
+   "say": "Lève la main vers le ciel. Crie Soumimassène vers le mont Fuji.",
+   "voice": "narr"
+  },
+  {
+   "text": "Dans tout le Japon, des serveurs lâchent leur plateau.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les trains s'arrêtent. Les chats lèvent la patte.",
+   "voice": "narr"
+  },
+  {
+   "text": "Un serveur arrive enfin en hélicoptère, avec ton verre d'eau.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu t'arrêtes à quelle étape ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}
