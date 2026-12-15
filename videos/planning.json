@@ -229,6 +229,28 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=_N9csaRNOgU",
    "note": "voix vidIQ ElevenLabs reportée (W51) : solde 18 crédits < 60"
+  },
+  "2026-12-16": {
+   "video": "gares",
+   "file": "videos/gares.mp4",
+   "format": "liste",
+   "engine": "toon",
+   "voice": "omnivoice (narr) ; phrase « Le premier ekiben… » régénérée seule (mot répété)",
+   "duree": 74.7,
+   "themes": [
+    "certificat de retard (遅延証明書, JR East dès 5 min)",
+    "ekiben (bentos de gare, premier en 1885 à Utsunomiya)",
+    "tampons de gare (eki stamp) à collectionner"
+   ],
+   "postId": "c08443f5-e8e0-41be-a3b9-63af75ed1be3",
+   "publicationIds": {
+    "tiktok": "02aa5343-fe34-45ec-b310-fba4e0de8fca",
+    "youtube": "bc9f85fe-0330-4f43-a2c3-57ed57af3828"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=5RLsQBYDLNI",
+   "note": "voix vidIQ ElevenLabs reportée (W51) : solde 13 crédits < 60"
   }
  },
  "vidiqVoiceWeeks": {

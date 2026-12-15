@@ -37,7 +37,7 @@
 - Pas de poubelles déjà fait ; tri des déchets
 - Uniformes et règles des écoles ; club après les cours (bukatsu)
 - ~~Hôtels capsules~~ fait (combien, prix, 2026-12-14) ; fait aussi : ~~melons de Yubari à 5,8 M de yens (enchères 2026)~~
-- Ekiben : bentos des gares
+- ~~Ekiben : bentos des gares~~ fait (gares, liste, 2026-12-16) ; faits aussi : ~~certificat de retard~~, ~~tampons de gare (eki stamp)~~ ; reste : mélodies de départ (beaucoup supprimées par JR East en 2025, vérifier)
 - Hôtels avec robots, cafés à chats ou à hiboux
 - Saisons : ~~kotatsu en hiver~~ fait (kotatsu, histoire, 2026-12-15) ; reste : nouvel an (osechi, hatsumode), Setsubun (lancer de haricots)
 
