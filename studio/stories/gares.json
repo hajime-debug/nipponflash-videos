@@ -1,0 +1,98 @@
+{
+ "name": "gares",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Au Japon, un retard de train te donne… un papier officiel.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et ce n'est même pas le plus étrange dans les gares.",
+   "voice": "narr"
+  },
+  {
+   "text": "Voici trois choses des gares japonaises qui devraient exister partout.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro un. Mon train arrive avec dix minutes de retard.",
+   "voice": "narr"
+  },
+  {
+   "text": "À la sortie, un employé distribue des petits papiers.",
+   "voice": "narr"
+  },
+  {
+   "text": "C'est un certificat de retard. Gratuit.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je le montre à mon professeur… et je ne suis pas punie !",
+   "voice": "narr"
+  },
+  {
+   "text": "Chez JR East, il existe dès cinq minutes de retard.",
+   "say": "Chez JR Iste, il existe dès cinq minutes de retard.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro deux. J'ai faim, juste avant le train.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pas de sandwich triste ici.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le quai vend des bentos de gare : les ekiben.",
+   "say": "Le quai vend des bentos de gare : les ékibenne.",
+   "voice": "narr"
+  },
+  {
+   "text": "Chaque région a les siens. Bœuf, crabe, poulpe…",
+   "voice": "narr"
+  },
+  {
+   "text": "On les mange assis, en regardant le paysage.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le premier ekiben date de 1885 !",
+   "say": "Le premier ékibenne date de mille huit cent quatre-vingt-cinq !",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro trois. Près du guichet, je vois un gros tampon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il est là, en libre service. Avec de l'encre.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je tamponne mon carnet. Un dessin unique de la gare !",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, beaucoup de gares ont leur propre tampon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et des voyageurs font tout le pays pour les collectionner.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, j'en ai déjà trois. Il m'en reste des centaines…",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors, laquelle tu voudrais chez toi ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}
