@@ -240,7 +240,7 @@
    "titre": "L'hôtel hanté",
    "slug": "hotel",
    "episode": 2,
-   "totalPrevu": "4-5",
+   "totalPrevu": 4,
    "resume": [
     "Ép. 1 (vote fin Kisaragi : « 1 L'hôtel hanté », 3 votes YouTube) : classe de neige, le car tombe en panne dans la montagne sous l'orage ; Yuki et Mika montent à l'hôtel Tsubaki (fictif) ; hall trop propre, aucun client ; le réceptionniste (voix mechant) connaît leurs prénoms, son badge date de 1994 ; chambre 444 ; règles : 1 ne pas sortir après minuit, 2 si on frappe trois fois n'ouvrez pas, 3 n'allez jamais au 4e étage — or la chambre est au 4e ; fait réel : beaucoup d'hôtels japonais évitent le 4 (« shi » = mort) ; quelqu'un fredonne derrière la 443 ; article : hôtel fermé depuis 1994 ; Mika sort au distributeur juste avant minuit ; à minuit trois coups ; « Yuki, ouvre, c'est moi Mika ! » ; en même temps SMS de Mika sans réseau : « coincée dans l'ascenseur au 4e, n'ouvre à personne » ; la poignée tourne.",
     "Ép. 2 (vote : 2 Je bloque la porte, 3 votes YouTube) : Yuki barricade la 444 (table de nuit, valise) ; la poignée s'arrête ; la fausse Mika (voix creepy) : « pourquoi tu ne m'ouvres pas ? » ; Yuki : « tu n'es pas Mika ! » ; les pas s'éloignent vers l'ascenseur ; le téléphone de la chambre sonne : le réceptionniste félicite Yuki d'avoir respecté la règle 2, mais Mika est sortie après minuit et « ceux qui sortent après minuit ne quittent plus jamais l'hôtel » ; « où est-elle ? » « au 4e, comme vous » ; une 4e règle apparaît en rouge : « ne suivez jamais votre double » ; SMS de Mika : quelqu'un l'appelle dans le couloir avec la voix de Yuki ; Yuki enfreint la règle 1 et sort ; au fond du couloir, devant l'ascenseur ouvert, Mika… et une autre Yuki (même manteau, même visage, voix creepy) : « Mika, viens, c'est moi » ; Mika : « laquelle est la vraie ? » ; l'autre Yuki se retourne et sourit."
@@ -296,7 +296,9 @@
     "2 si on frappe trois fois n'ouvrez pas",
     "3 n'allez jamais au 4e étage",
     "4 (apparue en ép. 2, rouge) ne suivez jamais votre double"
-   ]
+   ],
+   "finPrevue": "épisode 4 (final, prévu le 2026-12-17) ; un choix piégé à l'épisode 3 peut provoquer une fin anticipée tragique mais expliquée",
+   "verite": "Le réceptionniste est le gardien de l'hôtel Tsubaki : en 1994, la nuit de la fermeture, il a promis de ne plus jamais laisser partir un client. L'hôtel « garde » ceux qui enfreignent ses règles : il fabrique leur double (même visage, voix en écho), qui sort à leur place au lever du jour pendant que le vrai reste prisonnier au 4e étage. Le double ne connaît pas les souvenirs secrets de la personne qu'il copie, et il ne peut pas franchir une porte qu'on lui ferme au nez trois fois. Pour s'en sortir : reconnaître la vraie personne par un souvenir partagé, rendre la clé 444 au comptoir (ce qui annule la réservation) et franchir la porte principale avant l'aube sans se retourner. Bonne fin : Yuki et Mika sortent, l'hôtel s'éteint pour de bon. Fin tragique : l'une des deux reste et son double rentre à sa place."
   },
   "episodes": {
    "2026-12-09": {
@@ -569,7 +571,8 @@
    "depuis": "2026-12-10",
    "duree": "90-120 s (~20 scènes, rappel « Précédemment »)",
    "bulleCommentaire": false,
-   "note": "Demande de Hajime du 2026-12-10 : épisodes plus longs, plus de bulle de commentaire à l'écran."
+   "note": "Demande de Hajime du 2026-12-10 : épisodes plus longs, plus de bulle de commentaire à l'écran.",
+   "vraiesFins": "Demande de Hajime du 2026-12-15 : chaque arc a une vraie fin complète (vérité révélée, sort de chaque personnage, épilogue), choisie par le vote ; vérité cachée et fin prévue notées dès le début de l'arc."
   },
   "alerteCredits": "2026-12-14",
   "arcsTermines": [
