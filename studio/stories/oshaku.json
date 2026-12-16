@@ -1,0 +1,111 @@
+{
+ "name": "oshaku",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si ton verre est vide au restaurant japonais…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens prennent la bouteille.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et ils se servent eux-mêmes, tranquillement.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Regarde : toute la table te fixe en silence.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, on ne se sert jamais soi-même.",
+   "voice": "narr"
+  },
+  {
+   "text": "On remplit le verre des autres.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et ce sont eux qui remplissent le tien.",
+   "voice": "narr"
+  },
+  {
+   "text": "Quand on te sert, tiens ton verre à deux mains.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, remplis le verre de ton voisin.",
+   "voice": "narr"
+  },
+  {
+   "text": "Même s'il est déjà plein. Surtout s'il est plein.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il comprendra le message. Il te servira à son tour.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, ne quitte plus jamais la bouteille.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ton voisin te ressert. Tu le ressers.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le serveur passe. Ressers aussi le serveur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le cuisinier sort. Il tend son verre à deux mains.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, sors dans la rue avec ta bouteille.",
+   "voice": "narr"
+  },
+  {
+   "text": "Sers les passants. Ils te serviront aussi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Puis le chauffeur de bus. Puis toute la ville.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bientôt, tout le Japon tient une bouteille.",
+   "voice": "narr"
+  },
+  {
+   "text": "Cent vingt millions de verres pleins. Personne ne boit.",
+   "voice": "narr"
+  },
+  {
+   "text": "Parce que personne n'a encore dit : kanpaï !",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu t'arrêtes à quelle étape ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}

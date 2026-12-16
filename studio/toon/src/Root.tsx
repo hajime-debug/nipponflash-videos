@@ -9,6 +9,7 @@ import { TROISERREURS } from "./shorts/troiserreurs";
 import { COMBIEN } from "./shorts/combien";
 import { REVERENCE } from "./shorts/reverence";
 import { SUMIMASEN } from "./shorts/sumimasen";
+import { OSHAKU } from "./shorts/oshaku";
 import { FILEATTENTE } from "./shorts/fileattente";
 import { OMIYAGE } from "./shorts/omiyage";
 import { OSHIYA_SHORT } from "./shorts/oshiya";
@@ -16,4 +17,4 @@ import { KOTATSU } from "./shorts/kotatsu";
 import { GARES } from "./shorts/gares";
 
 const C = (d: any) => <Composition key={d.id} id={d.id} component={() => <Short d={d} />} durationInFrames={d.frames} fps={30} width={1080} height={1920} />;
-export const RemotionRoot: React.FC = () => <>{[EXEMPLE, TESTYUKI, TROISERREURS, REVERENCE, OMIYAGE, OSHIYA_SHORT, COMBIEN, FILEATTENTE, KOTATSU, SUMIMASEN, GARES].map(C)}</>;
+export const RemotionRoot: React.FC = () => <>{[EXEMPLE, TESTYUKI, TROISERREURS, REVERENCE, OMIYAGE, OSHIYA_SHORT, COMBIEN, FILEATTENTE, KOTATSU, SUMIMASEN, GARES, OSHAKU].map(C)}</>;

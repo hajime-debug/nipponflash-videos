@@ -47,3 +47,4 @@
 - ~~Oshiya : les pousseurs du train bondé, tout Tokyo dans un wagon~~ (oshiya, 14/12)
 - ~~File d'attente (gyōretsu) : une longue file = gage de qualité, tout le Japon fait la queue~~ (fileattente, 15/12)
 - ~~Appeler le serveur (sumimasen + bouton d'appel) : tout le Japon accourt~~ (sumimasen, 16/12)
+- ~~Verser à boire (oshaku) : ne jamais se servir soi-même, tout le Japon tient une bouteille~~ (oshaku, 17/12)
