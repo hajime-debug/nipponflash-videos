@@ -845,6 +845,26 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=-iLBCJeuIAo",
    "heure": "16:00 Europe/Brussels"
+  },
+  "2026-12-17": {
+   "video": "oshaku",
+   "file": "videos/oshaku.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 78.4,
+   "themes": [
+    "oshaku : au Japon on ne se sert jamais soi-même à boire, on remplit le verre des autres"
+   ],
+   "postId": "40b54d09-63ec-4ab5-9355-4d5eea3bf4ef",
+   "publicationIds": {
+    "tiktok": "1768ccd6-9e21-4d08-b8f7-de8dd387f7e8",
+    "youtube": "ee145284-8a6c-4b61-9bb1-fff547f931ed"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=YAPs4hQUmG0",
+   "heure": "16:00 Europe/Brussels"
   }
  }
 }
