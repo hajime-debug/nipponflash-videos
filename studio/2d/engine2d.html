@@ -405,9 +405,11 @@ defSet('room', (g, sc) => { // chambre / pièce de nuit
 });
 
 // ---- Arc « L'hôtel hanté » (hotel1, 2026-12-13) : hotel_ext, lobby, corridor, hotel_room, note
-defSet('hotel_ext', (g, sc) => { // vieil hôtel de montagne la nuit sous l'orage (sc.lit : fenêtres allumées [étage 0-3, col 0-4] ; sc.bus : car en panne au premier plan ; sc.eyes4 : silhouette à une fenêtre du 4e ; sc.signJp / sc.signRo)
-  R(g, -400, -200, 1900, 1700, '#0a0d1f', { stroke: 'none' });
-  el('path', { d: 'M-400 900 L-120 520 L160 760 L460 470 L760 740 L1040 500 L1500 900 L1500 1500 L-400 1500 Z', fill: '#151a33' }, g);
+defSet('hotel_ext', (g, sc) => { // vieil hôtel de montagne la nuit sous l'orage (sc.lit : fenêtres allumées [étage 0-3, col 0-4] ; sc.bus : car en panne au premier plan ; sc.eyes4 : silhouette à une fenêtre du 4e ; sc.signJp / sc.signRo ; sc.dawn : lever du soleil, ciel orangé ; sc.off : hôtel éteint, enseigne et porte sombres)
+  R(g, -400, -200, 1900, 1700, sc.dawn ? '#f2a65a' : '#0a0d1f', { stroke: 'none' });
+  if (sc.dawn) { R(g, -400, -200, 1900, 500, '#8fb3d9', { stroke: 'none', opacity: 0.8 }); R(g, -400, 300, 1900, 300, '#f6c58a', { stroke: 'none', opacity: 0.7 });
+    el('circle', { cx: 860, cy: 640, r: 260, fill: 'url(#lampglow)' }, g); el('circle', W({ cx: 860, cy: 640, r: 110, fill: '#ffe08a', 'stroke-width': 7 }), g); }
+  el('path', { d: 'M-400 900 L-120 520 L160 760 L460 470 L760 740 L1040 500 L1500 900 L1500 1500 L-400 1500 Z', fill: sc.dawn ? '#5a6b7e' : '#151a33' }, g);
   const H = el('g', {}, g);
   el('path', W({ d: 'M120 470 Q540 300 960 470 L900 500 L180 500 Z', fill: '#3b2a2a', 'stroke-width': 9 }), H);
   R(H, 180, 500, 720, 820, '#6b5a4e', { 'stroke-width': 9 });
@@ -418,8 +420,8 @@ defSet('hotel_ext', (g, sc) => { // vieil hôtel de montagne la nuit sous l'orag
     const w = R(H, x, y, 90, 120, on ? '#ffd98a' : '#1d2035', { 'stroke-width': 6 }); el('line', { x1: x + 45, y1: y, x2: x + 45, y2: y + 120, stroke: '#2b1e16', 'stroke-width': 5 }, H); if (on) wins.push(w); }
   if (sc.eyes4) { el('path', { d: 'M282 655 Q260 590 305 575 Q350 590 328 655 Z', fill: '#05060c' }, H); [295, 315].forEach(x => el('circle', { cx: x, cy: 600, r: 4, fill: '#ff3b3b' }, H)); }
   // entrée + enseigne
-  const door = R(H, 470, 1110, 140, 210, '#ffd98a', { 'stroke-width': 8 }); el('line', { x1: 540, y1: 1110, x2: 540, y2: 1320, stroke: '#2b1e16', 'stroke-width': 6 }, H);
-  el('ellipse', { cx: 540, cy: 1330, rx: 260, ry: 60, fill: 'url(#lampglow)', opacity: 0.6 }, H);
+  const door = R(H, 470, 1110, 140, 210, sc.off ? '#2a2420' : '#ffd98a', { 'stroke-width': 8 }); el('line', { x1: 540, y1: 1110, x2: 540, y2: 1320, stroke: '#2b1e16', 'stroke-width': 6 }, H);
+  if (!sc.off) el('ellipse', { cx: 540, cy: 1330, rx: 260, ry: 60, fill: 'url(#lampglow)', opacity: 0.6 }, H);
   const sign = el('g', { transform: 'translate(540,1060)' }, H); R(sign, -200, -45, 400, 80, '#2b1e16', { rx: 8, 'stroke-width': 6, stroke: '#c9a227' });
   const sj = T_(sign, -70, 20, sc.signJp || 'ホテル椿', 46, '#ff6b5b', { class: 'jp' }); T_(sign, 110, 16, sc.signRo || 'TSUBAKI', 32, '#ffe9a8');
   R(g, -400, 1320, 1900, 900, '#22252e', { stroke: 'none' });
@@ -430,7 +432,7 @@ defSet('hotel_ext', (g, sc) => { // vieil hôtel de montagne la nuit sous l'orag
     [-150, 200].forEach(x => el('circle', W({ cx: x, cy: 1515, r: 48, fill: '#2b1e16' }), bus));
     bus.haz = [el('circle', W({ cx: 285, cy: 1460, r: 16, fill: '#ffb020', 'stroke-width': 4 }), bus), el('circle', W({ cx: -245, cy: 1460, r: 16, fill: '#ffb020', 'stroke-width': 4 }), bus)]; }
   return (t) => { wins.forEach((w, i) => w.setAttribute('fill', sc.flicker && rnd(Math.floor(t * 8) + i) > 0.8 ? '#7a6a4a' : '#ffd98a'));
-    sj.setAttribute('opacity', rnd(Math.floor(t * 6)) > 0.85 ? 0.3 : 1);
+    sj.setAttribute('opacity', sc.off ? 0.15 : (rnd(Math.floor(t * 6)) > 0.85 ? 0.3 : 1));
     if (bus.haz) bus.haz.forEach(h => h.setAttribute('fill', Math.floor(t * 2.5) % 2 ? '#ffb020' : '#6a4a10')); };
 });
 
@@ -521,6 +523,31 @@ defSet('stairs', (g, sc) => { // escalier de service d'hôtel : palier en béton
   T_(g, 900, 1000, '↓', 120, '#f4ecd8', { 'font-weight': 900 });
   if (sc.dark) R(g, -400, -200, 1900, 2400, '#000', { stroke: 'none', opacity: 0.45 });
   return (t) => { neon.setAttribute('opacity', sc.flicker ? (rnd(Math.floor(t * 9)) > 0.75 ? 0.2 : 1) : 1); };
+});
+
+defSet('elevator', (g, sc) => { // intérieur d'ascenseur ancien vu de l'intérieur, face aux portes : cadran d'étage au-dessus (sc.floors : chiffres qui défilent sur la scène, ex. ['4','3','2','1','H'] ; sinon sc.floor), portes (sc.doors : open | closing | closed | opening), panneau de boutons à droite (sc.press : le bouton s'allume), sc.flicker, sc.dark
+  R(g, -400, -200, 1900, 2400, '#6b4a2e', { stroke: 'none' });
+  for (let x = -380; x < 1500; x += 160) R(g, x, -200, 10, 1520, '#5a3d25', { stroke: 'none' });
+  R(g, 130, 300, 820, 1030, '#3b2418', { 'stroke-width': 9 });
+  const outside = R(g, 150, 320, 780, 1000, '#5e4c32', { stroke: 'none' }); R(g, 150, 1150, 780, 170, '#7a1d24', { stroke: 'none' });
+  const dl = el('g', {}, g), dr = el('g', {}, g);
+  R(dl, 150, 320, 390, 1000, '#b8bcc4', { 'stroke-width': 7 }); R(dl, 190, 380, 310, 880, '#a3a8b1', { rx: 6, 'stroke-width': 4 });
+  R(dr, 540, 320, 390, 1000, '#b8bcc4', { 'stroke-width': 7 }); R(dr, 580, 380, 310, 880, '#a3a8b1', { rx: 6, 'stroke-width': 4 });
+  // cadran d'étage
+  const dial = el('g', { transform: 'translate(540,210)' }, g); el('path', W({ d: 'M-220 60 A220 220 0 0 1 220 60 Z', fill: '#d4a017', 'stroke-width': 8 }), dial);
+  R(dial, -70, -20, 140, 70, '#111', { rx: 8, 'stroke-width': 5 }); const fl = T_(dial, 0, 34, sc.floor || '4', 54, '#ff5b4b', { 'font-weight': 900 });
+  // panneau de boutons
+  const pn = el('g', { transform: 'translate(1010,820)' }, g); R(pn, -55, -260, 110, 520, '#8a8f98', { rx: 12, 'stroke-width': 7 });
+  const btns = ['4', '3', '2', '1', 'H'].map((n, i) => { const b = el('circle', W({ cx: 0, cy: -200 + i * 95, r: 34, fill: '#f4ecd8', 'stroke-width': 5 }), pn); T_(pn, 0, -186 + i * 95, n, 38, '#2b1e16', { 'font-weight': 900 }); return b; });
+  R(g, -400, 1320, 1900, 900, '#4a2e1c', { stroke: 'none' });
+  const lamp = el('g', {}, g); el('ellipse', { cx: 540, cy: 60, rx: 420, ry: 220, fill: 'url(#lampglow)' }, lamp);
+  const dk = R(g, -400, -200, 1900, 2400, '#000', { stroke: 'none', opacity: sc.dark ? 0.45 : 0 });
+  return (t, D) => { const p = t / D;
+    const o = { open: 1, closed: 0, closing: 1 - clamp((p - 0.1) / 0.5), opening: clamp((p - 0.1) / 0.5) }[sc.doors || 'closed'];
+    dl.setAttribute('transform', `translate(${-380 * o},0)`); dr.setAttribute('transform', `translate(${380 * o},0)`);
+    if (sc.floors) fl.textContent = sc.floors[Math.min(sc.floors.length - 1, Math.floor(p * sc.floors.length))];
+    btns[4].setAttribute('fill', sc.press && p > 0.15 ? '#ffd23f' : '#f4ecd8');
+    lamp.setAttribute('opacity', sc.flicker ? (rnd(Math.floor(t * 9)) > 0.75 ? 0.15 : 1) : 1); };
 });
 
 defSet('note', (g, sc) => { // gros plan sur une feuille posée sur un bureau (sc.noteTitle ; sc.noteItems : lignes qui apparaissent une à une ; sc.redLast : dernière ligne en rouge)
