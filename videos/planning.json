@@ -282,17 +282,18 @@
   "arc": {
    "titre": "L'hôtel hanté",
    "slug": "hotel",
-   "episode": 3,
+   "episode": 4,
    "totalPrevu": 4,
    "resume": [
     "Ép. 1 (vote fin Kisaragi : « 1 L'hôtel hanté », 3 votes YouTube) : classe de neige, le car tombe en panne dans la montagne sous l'orage ; Yuki et Mika montent à l'hôtel Tsubaki (fictif) ; hall trop propre, aucun client ; le réceptionniste (voix mechant) connaît leurs prénoms, son badge date de 1994 ; chambre 444 ; règles : 1 ne pas sortir après minuit, 2 si on frappe trois fois n'ouvrez pas, 3 n'allez jamais au 4e étage — or la chambre est au 4e ; fait réel : beaucoup d'hôtels japonais évitent le 4 (« shi » = mort) ; quelqu'un fredonne derrière la 443 ; article : hôtel fermé depuis 1994 ; Mika sort au distributeur juste avant minuit ; à minuit trois coups ; « Yuki, ouvre, c'est moi Mika ! » ; en même temps SMS de Mika sans réseau : « coincée dans l'ascenseur au 4e, n'ouvre à personne » ; la poignée tourne.",
     "Ép. 2 (vote : 2 Je bloque la porte, 3 votes YouTube) : Yuki barricade la 444 (table de nuit, valise) ; la poignée s'arrête ; la fausse Mika (voix creepy) : « pourquoi tu ne m'ouvres pas ? » ; Yuki : « tu n'es pas Mika ! » ; les pas s'éloignent vers l'ascenseur ; le téléphone de la chambre sonne : le réceptionniste félicite Yuki d'avoir respecté la règle 2, mais Mika est sortie après minuit et « ceux qui sortent après minuit ne quittent plus jamais l'hôtel » ; « où est-elle ? » « au 4e, comme vous » ; une 4e règle apparaît en rouge : « ne suivez jamais votre double » ; SMS de Mika : quelqu'un l'appelle dans le couloir avec la voix de Yuki ; Yuki enfreint la règle 1 et sort ; au fond du couloir, devant l'ascenseur ouvert, Mika… et une autre Yuki (même manteau, même visage, voix creepy) : « Mika, viens, c'est moi » ; Mika : « laquelle est la vraie ? » ; l'autre Yuki se retourne et sourit.",
-    "Ép. 3 (vote : 1 Je crie : cours, Mika !, 1 vote YouTube) : l'autre Yuki crie exactement la même chose en écho ; Mika pose une question secrète (« qu'est-ce qu'on a enterré sous le toboggan en CM2 ? ») ; le double ne sait pas répondre (indice : il ne connaît pas les souvenirs secrets) ; la vraie Yuki : « notre boîte à secrets avec le porte-clés chat » ; elles fuient par l'escalier de service mais il ramène toujours au 4e ; refuge dans la chambre 443, Mika claque la porte trois fois : le double ne peut plus entrer ; lettre d'un client de 1994 : 1 le double ne connaît pas nos souvenirs, 2 il ne passe pas une porte claquée 3 fois, 3 rendez la clé 444 au comptoir, 4 sortez avant l'aube, sans… (déchiré) ; Yuki a toujours la clé 444 ; 5 h 12, lever du soleil à 6 h ; le réceptionniste appelle : l'auteur de la lettre n'est jamais sorti, « je monte » ; il ouvre la 443 avec un passe-partout et tend la main : « la clé 444, et votre amie pourra partir »."
+    "Ép. 3 (vote : 1 Je crie : cours, Mika !, 1 vote YouTube) : l'autre Yuki crie exactement la même chose en écho ; Mika pose une question secrète (« qu'est-ce qu'on a enterré sous le toboggan en CM2 ? ») ; le double ne sait pas répondre (indice : il ne connaît pas les souvenirs secrets) ; la vraie Yuki : « notre boîte à secrets avec le porte-clés chat » ; elles fuient par l'escalier de service mais il ramène toujours au 4e ; refuge dans la chambre 443, Mika claque la porte trois fois : le double ne peut plus entrer ; lettre d'un client de 1994 : 1 le double ne connaît pas nos souvenirs, 2 il ne passe pas une porte claquée 3 fois, 3 rendez la clé 444 au comptoir, 4 sortez avant l'aube, sans… (déchiré) ; Yuki a toujours la clé 444 ; 5 h 12, lever du soleil à 6 h ; le réceptionniste appelle : l'auteur de la lettre n'est jamais sorti, « je monte » ; il ouvre la 443 avec un passe-partout et tend la main : « la clé 444, et votre amie pourra partir ».",
+    "Ép. 4 – FINAL (vote : 1 Je fonce au comptoir, 1 vote YouTube) : Yuki refuse de donner la clé ; le réceptionniste : « l'escalier vous ramènera toujours ici » ; seul son ascenseur descend au hall, mais le double de Yuki attend devant ; Mika : l'ascenseur a des portes, il faut les claquer trois fois ; Mika pousse le double, portes claquées trois fois ; descente 4-3-2 ; au haut-parleur le réceptionniste avoue sa promesse de 1994 ; vérité : l'hôtel garde ceux qui brisent ses règles et leur double rentre à leur place ; au hall (5 h 58) Yuki pose elle-même la clé 444 sur le comptoir, son sourire se fissure ; dernière règle : sortir sans se retourner ; une fausse voix de Mika les appelle derrière (voix creepy), la vraie Mika tient la main de Yuki, elles ne se retournent pas ; lever du soleil, l'hôtel s'éteint pour toujours ; le réceptionniste disparaît avec l'hôtel, les doubles fondent au soleil, le client de 1994 est libéré ; épilogue : le car est réparé, « l'an prochain un hôtel sans 4e étage, promis ! » ; depuis ce jour, quand on frappe trois fois chez Yuki, elle demande ce qu'on a enterré sous le toboggan ; FIN + fait réel (hôtels japonais qui évitent le 4) ; vote du prochain genre."
    ],
    "choix": [
-    "1 Je fonce au comptoir",
-    "2 Je lui donne la clé (piège)",
-    "3 Je jette la clé (piège, fin amère)"
+    "1 Évasion d'une île",
+    "2 L'école la nuit",
+    "3 Perdue en montagne"
    ],
    "vote": {
     "finKisaragi": {
@@ -318,14 +319,22 @@
       "2": 0,
       "3": 0
      }
+    },
+    "ep3": {
+     "gagnant": "1 Je fonce au comptoir",
+     "votes": {
+      "1": 1,
+      "2": 0,
+      "3": 0
+     }
     }
    },
    "personnages": {
     "yuki": "yuki_coat, voix narr",
-    "mika": "style mika (amie de Yuki), voix high (whisper pour chuchoter) ; ép. 1 : sortie au distributeur, « coincée dans l'ascenseur au 4e » ; ép. 3 : reconnaît la vraie Yuki par un souvenir (boîte à secrets sous le toboggan, CM2), claque la porte trois fois",
-    "recep": "réceptionniste, style man, voix mechant (souriant, badge de 1994) ; ép. 2 : appelle la chambre au téléphone ; ép. 3 : monte par l'ascenseur, ouvre la 443 au passe-partout, réclame la clé 444",
+    "mika": "style mika (amie de Yuki), voix high (whisper pour chuchoter) ; ép. 1 : sortie au distributeur, « coincée dans l'ascenseur au 4e » ; ép. 3 : reconnaît la vraie Yuki par un souvenir (boîte à secrets sous le toboggan, CM2), claque la porte trois fois ; ép. 4 : a l'idée de claquer les portes de l'ascenseur trois fois, pousse le double, sort libre avec Yuki ; sa fausse voix (creepy) les appelle derrière elles",
+    "recep": "réceptionniste, style man, voix mechant (souriant, badge de 1994) ; ép. 2 : appelle la chambre au téléphone ; ép. 3 : monte par l'ascenseur, ouvre la 443 au passe-partout, réclame la clé 444 ; ép. 4 : avoue au haut-parleur de l'ascenseur sa promesse de 1994, attend au comptoir, sourire fissuré quand Yuki rend la clé, disparaît avec l'hôtel",
     "fausseMika": "voix high derrière la porte en ép. 1, devient creepy en ép. 2 (on ne la voit pas)",
-    "fakeyuki": "« l'autre Yuki », double de Yuki : style yuki_coat (id fakeyuki), voix creepy ; apparaît en ép. 2 ; ép. 3 : répète les mots de Yuki en écho, ne connaît pas le souvenir du toboggan, bloqué par la porte de la 443 claquée trois fois"
+    "fakeyuki": "« l'autre Yuki », double de Yuki : style yuki_coat (id fakeyuki), voix creepy ; apparaît en ép. 2 ; ép. 3 : répète les mots de Yuki en écho, ne connaît pas le souvenir du toboggan, bloqué par la porte de la 443 claquée trois fois ; ép. 4 : bloque l'ascenseur, poussé par Mika, fond au soleil"
    },
    "decors": [
     "hotel_ext (bus, lit, eyes4)",
@@ -335,7 +344,9 @@
     "note (noteTitle, noteItems, redLast)",
     "phone",
     "stairs (escalier de service ; floor, flicker, dark) — ajouté en ép. 3",
-    "hotel_room roomNo 443"
+    "hotel_room roomNo 443",
+    "elevator (intérieur d'ascenseur : floors, doors, press, flicker, dark) — ajouté en ép. 4",
+    "hotel_ext dawn/off (lever du soleil, hôtel éteint) — ajouté en ép. 4"
    ],
    "choixPrecedents": {
     "1": [
@@ -347,17 +358,23 @@
      "1 Je crie : cours, Mika !",
      "2 Je prouve que c'est moi",
      "3 Je retourne m'enfermer (piège)"
+    ],
+    "3": [
+     "1 Je fonce au comptoir",
+     "2 Je lui donne la clé (piège)",
+     "3 Je jette la clé (piège, fin amère)"
     ]
    },
-   "termine": false,
+   "termine": true,
    "regles": [
     "1 ne pas sortir après minuit (Yuki l'enfreint en ép. 2)",
     "2 si on frappe trois fois n'ouvrez pas",
     "3 n'allez jamais au 4e étage",
     "4 (apparue en ép. 2, rouge) ne suivez jamais votre double"
    ],
-   "finPrevue": "épisode 4 (final, prévu le 2026-12-17) ; annoncé dans l'ép. 3 comme dernier épisode",
-   "verite": "Le réceptionniste est le gardien de l'hôtel Tsubaki : en 1994, la nuit de la fermeture, il a promis de ne plus jamais laisser partir un client. L'hôtel « garde » ceux qui enfreignent ses règles : il fabrique leur double (même visage, voix en écho), qui sort à leur place au lever du jour pendant que le vrai reste prisonnier au 4e étage. Le double ne connaît pas les souvenirs secrets de la personne qu'il copie, et il ne peut pas franchir une porte qu'on lui ferme au nez trois fois. Pour s'en sortir : reconnaître la vraie personne par un souvenir partagé, rendre la clé 444 au comptoir (ce qui annule la réservation) et franchir la porte principale avant l'aube sans se retourner. Bonne fin : Yuki et Mika sortent, l'hôtel s'éteint pour de bon. Fin tragique : l'une des deux reste et son double rentre à sa place. Précisions (ép. 3) : l'escalier ramène toujours au 4e, seul l'ascenseur du réceptionniste descend au hall ; la clé ne compte que posée sur le comptoir par la cliente elle-même (si on la donne au réceptionniste, il la garde et la réservation devient éternelle) ; la fin déchirée de la lettre est « sans vous retourner ». Ép. 4 (final) selon le vote : 1 fonce au comptoir = fin heureuse si elles prennent l'ascenseur et franchissent la porte sans se retourner ; 2 donner la clé = fin tragique (Mika sort mais Yuki reste, son double rentre à sa place) ; 3 jeter la clé = fin amère (elles s'échappent par la fenêtre du 1er à l'aube mais l'hôtel garde la clé et rappellera un jour)."
+   "finPrevue": "épisode 4 (final) — atteinte le 2026-12-17 : fin heureuse",
+   "verite": "Le réceptionniste est le gardien de l'hôtel Tsubaki : en 1994, la nuit de la fermeture, il a promis de ne plus jamais laisser partir un client. L'hôtel « garde » ceux qui enfreignent ses règles : il fabrique leur double (même visage, voix en écho), qui sort à leur place au lever du jour pendant que le vrai reste prisonnier au 4e étage. Le double ne connaît pas les souvenirs secrets de la personne qu'il copie, et il ne peut pas franchir une porte qu'on lui ferme au nez trois fois. Pour s'en sortir : reconnaître la vraie personne par un souvenir partagé, rendre la clé 444 au comptoir (ce qui annule la réservation) et franchir la porte principale avant l'aube sans se retourner. Bonne fin : Yuki et Mika sortent, l'hôtel s'éteint pour de bon. Fin tragique : l'une des deux reste et son double rentre à sa place. Précisions (ép. 3) : l'escalier ramène toujours au 4e, seul l'ascenseur du réceptionniste descend au hall ; la clé ne compte que posée sur le comptoir par la cliente elle-même (si on la donne au réceptionniste, il la garde et la réservation devient éternelle) ; la fin déchirée de la lettre est « sans vous retourner ». Ép. 4 (final) selon le vote : 1 fonce au comptoir = fin heureuse si elles prennent l'ascenseur et franchissent la porte sans se retourner ; 2 donner la clé = fin tragique (Mika sort mais Yuki reste, son double rentre à sa place) ; 3 jeter la clé = fin amère (elles s'échappent par la fenêtre du 1er à l'aube mais l'hôtel garde la clé et rappellera un jour).",
+   "choixType": "vote du genre de la prochaine histoire (arc terminé)"
   },
   "episodes": {
    "2026-12-09": {
@@ -495,6 +512,23 @@
     "voice": "omni",
     "duree": 113.5,
     "note": "Voix OmniVoice (retranscription complète ; « des pas lents » entendu « des palans », homophone). YouTube envoyé le 15/12 (privé jusqu'au 16/12 12h) : 3e et dernier envoi YouTube vidIQ du jour, réouverture 2026-12-16 08:00 UTC."
+   },
+   "2026-12-17": {
+    "video": "hotel4",
+    "file": "videos/hotel4.mp4",
+    "episode": 4,
+    "time": "12:00",
+    "postId": "2a7ccb88-eca7-4300-b97d-8b0175e1f637",
+    "publicationIds": {
+     "tiktok": "b59ffdee-7798-48dd-9b6b-feb1460aa8ed",
+     "youtube": "c90ffc80-5ef4-4d09-9a6b-72fa492b1704"
+    },
+    "tiktok": "scheduled",
+    "youtube": "scheduled",
+    "youtubeUrl": "https://www.youtube.com/watch?v=itDKFyD3_js",
+    "voice": "omni",
+    "duree": 118.3,
+    "note": "ÉPISODE FINAL (fin heureuse). Voix OmniVoice ; à la retranscription, « Quatre. Trois. Deux… » perdait « deux » et un souffle précédait « Tout s'éclaire » : ces 2 répliques refaites seules et recollées (la 2e accélérée x1,05). Homophones restants : « s'éclaire » / « s'est clair », « sans quatrième » / « 104e ». YouTube envoyé le 16/12 (privé jusqu'au 17/12 12h) : 3e et dernier envoi YouTube vidIQ du jour, réouverture 2026-12-17 08:00 UTC."
    }
   },
   "commentaires": {
@@ -666,6 +700,31 @@
     "note": "Aucune idée ou théorie proposée en dehors du vote.",
     "creditsDepenses": 0,
     "soldeApres": 13
+   },
+   "2026-12-16": {
+    "episodeLu": "hotel 3",
+    "luLe": "2026-12-16 21:12",
+    "tiktok": {
+     "commentaires": 0,
+     "credits": 0,
+     "note": "0 commentaire, 5 crédits remboursés"
+    },
+    "youtube": {
+     "commentaires": 1,
+     "credits": 0,
+     "video": "ewe365Gkbmk",
+     "source": "API YouTube Data v3 (gratuit)"
+    },
+    "votes": {
+     "1": 1,
+     "2": 0,
+     "3": 0
+    },
+    "gagnant": "1 Je fonce au comptoir (1 vote : « Je fonce au comptoir », 1 like)",
+    "ideesRetenues": [],
+    "note": "Aucune idée ou théorie proposée en dehors du vote.",
+    "creditsDepenses": 0,
+    "soldeApres": 13
    }
   },
   "reglages": {
@@ -763,8 +822,102 @@
       "3 J'emmène le vieil homme"
      ]
     }
+   },
+   {
+    "titre": "L'hôtel hanté",
+    "slug": "hotel",
+    "episodes": 4,
+    "du": "2026-12-14",
+    "au": "2026-12-17",
+    "fin": "heureuse — vote « Je fonce au comptoir » : Yuki rend elle-même la clé 444 au comptoir, Yuki et Mika prennent l'ascenseur (portes claquées 3 fois au nez du double) et franchissent la porte à l'aube sans se retourner malgré la fausse voix de Mika ; vérité révélée (le réceptionniste-gardien a juré en 1994 de ne laisser partir aucun client ; l'hôtel garde ceux qui brisent ses règles et envoie leur double à leur place) ; le réceptionniste disparaît avec l'hôtel, les doubles fondent au soleil, le client de 1994 est libéré ; épilogue : car réparé, promesse d'un hôtel sans 4e étage.",
+    "verite": "Le réceptionniste est le gardien de l'hôtel Tsubaki : en 1994, la nuit de la fermeture, il a promis de ne plus jamais laisser partir un client. L'hôtel « garde » ceux qui enfreignent ses règles : il fabrique leur double (même visage, voix en écho), qui sort à leur place au lever du jour pendant que le vrai reste prisonnier au 4e étage. Le double ne connaît pas les souvenirs secrets de la personne qu'il copie, et il ne peut pas franchir une porte qu'on lui ferme au nez trois fois. Pour s'en sortir : reconnaître la vraie personne par un souvenir partagé, rendre la clé 444 au comptoir (ce qui annule la réservation) et franchir la porte principale avant l'aube sans se retourner. Bonne fin : Yuki et Mika sortent, l'hôtel s'éteint pour de bon. Fin tragique : l'une des deux reste et son double rentre à sa place. Précisions (ép. 3) : l'escalier ramène toujours au 4e, seul l'ascenseur du réceptionniste descend au hall ; la clé ne compte que posée sur le comptoir par la cliente elle-même (si on la donne au réceptionniste, il la garde et la réservation devient éternelle) ; la fin déchirée de la lettre est « sans vous retourner ». Ép. 4 (final) selon le vote : 1 fonce au comptoir = fin heureuse si elles prennent l'ascenseur et franchissent la porte sans se retourner ; 2 donner la clé = fin tragique (Mika sort mais Yuki reste, son double rentre à sa place) ; 3 jeter la clé = fin amère (elles s'échappent par la fenêtre du 1er à l'aube mais l'hôtel garde la clé et rappellera un jour).",
+    "resume": [
+     "Ép. 1 (vote fin Kisaragi : « 1 L'hôtel hanté », 3 votes YouTube) : classe de neige, le car tombe en panne dans la montagne sous l'orage ; Yuki et Mika montent à l'hôtel Tsubaki (fictif) ; hall trop propre, aucun client ; le réceptionniste (voix mechant) connaît leurs prénoms, son badge date de 1994 ; chambre 444 ; règles : 1 ne pas sortir après minuit, 2 si on frappe trois fois n'ouvrez pas, 3 n'allez jamais au 4e étage — or la chambre est au 4e ; fait réel : beaucoup d'hôtels japonais évitent le 4 (« shi » = mort) ; quelqu'un fredonne derrière la 443 ; article : hôtel fermé depuis 1994 ; Mika sort au distributeur juste avant minuit ; à minuit trois coups ; « Yuki, ouvre, c'est moi Mika ! » ; en même temps SMS de Mika sans réseau : « coincée dans l'ascenseur au 4e, n'ouvre à personne » ; la poignée tourne.",
+     "Ép. 2 (vote : 2 Je bloque la porte, 3 votes YouTube) : Yuki barricade la 444 (table de nuit, valise) ; la poignée s'arrête ; la fausse Mika (voix creepy) : « pourquoi tu ne m'ouvres pas ? » ; Yuki : « tu n'es pas Mika ! » ; les pas s'éloignent vers l'ascenseur ; le téléphone de la chambre sonne : le réceptionniste félicite Yuki d'avoir respecté la règle 2, mais Mika est sortie après minuit et « ceux qui sortent après minuit ne quittent plus jamais l'hôtel » ; « où est-elle ? » « au 4e, comme vous » ; une 4e règle apparaît en rouge : « ne suivez jamais votre double » ; SMS de Mika : quelqu'un l'appelle dans le couloir avec la voix de Yuki ; Yuki enfreint la règle 1 et sort ; au fond du couloir, devant l'ascenseur ouvert, Mika… et une autre Yuki (même manteau, même visage, voix creepy) : « Mika, viens, c'est moi » ; Mika : « laquelle est la vraie ? » ; l'autre Yuki se retourne et sourit.",
+     "Ép. 3 (vote : 1 Je crie : cours, Mika !, 1 vote YouTube) : l'autre Yuki crie exactement la même chose en écho ; Mika pose une question secrète (« qu'est-ce qu'on a enterré sous le toboggan en CM2 ? ») ; le double ne sait pas répondre (indice : il ne connaît pas les souvenirs secrets) ; la vraie Yuki : « notre boîte à secrets avec le porte-clés chat » ; elles fuient par l'escalier de service mais il ramène toujours au 4e ; refuge dans la chambre 443, Mika claque la porte trois fois : le double ne peut plus entrer ; lettre d'un client de 1994 : 1 le double ne connaît pas nos souvenirs, 2 il ne passe pas une porte claquée 3 fois, 3 rendez la clé 444 au comptoir, 4 sortez avant l'aube, sans… (déchiré) ; Yuki a toujours la clé 444 ; 5 h 12, lever du soleil à 6 h ; le réceptionniste appelle : l'auteur de la lettre n'est jamais sorti, « je monte » ; il ouvre la 443 avec un passe-partout et tend la main : « la clé 444, et votre amie pourra partir ».",
+     "Ép. 4 – FINAL (vote : 1 Je fonce au comptoir, 1 vote YouTube) : Yuki refuse de donner la clé ; le réceptionniste : « l'escalier vous ramènera toujours ici » ; seul son ascenseur descend au hall, mais le double de Yuki attend devant ; Mika : l'ascenseur a des portes, il faut les claquer trois fois ; Mika pousse le double, portes claquées trois fois ; descente 4-3-2 ; au haut-parleur le réceptionniste avoue sa promesse de 1994 ; vérité : l'hôtel garde ceux qui brisent ses règles et leur double rentre à leur place ; au hall (5 h 58) Yuki pose elle-même la clé 444 sur le comptoir, son sourire se fissure ; dernière règle : sortir sans se retourner ; une fausse voix de Mika les appelle derrière (voix creepy), la vraie Mika tient la main de Yuki, elles ne se retournent pas ; lever du soleil, l'hôtel s'éteint pour toujours ; le réceptionniste disparaît avec l'hôtel, les doubles fondent au soleil, le client de 1994 est libéré ; épilogue : le car est réparé, « l'an prochain un hôtel sans 4e étage, promis ! » ; depuis ce jour, quand on frappe trois fois chez Yuki, elle demande ce qu'on a enterré sous le toboggan ; FIN + fait réel (hôtels japonais qui évitent le 4) ; vote du prochain genre."
+    ],
+    "vote": {
+     "finKisaragi": {
+      "gagnant": "1 L'hôtel hanté",
+      "votes": {
+       "1": 3,
+       "2": 0,
+       "3": 0
+      }
+     },
+     "ep1": {
+      "gagnant": "2 Je bloque la porte",
+      "votes": {
+       "1": 0,
+       "2": 3,
+       "3": 0
+      }
+     },
+     "ep2": {
+      "gagnant": "1 Je crie : cours, Mika !",
+      "votes": {
+       "1": 1,
+       "2": 0,
+       "3": 0
+      }
+     },
+     "ep3": {
+      "gagnant": "1 Je fonce au comptoir",
+      "votes": {
+       "1": 1,
+       "2": 0,
+       "3": 0
+      }
+     }
+    },
+    "personnages": {
+     "yuki": "yuki_coat, voix narr",
+     "mika": "style mika (amie de Yuki), voix high (whisper pour chuchoter) ; ép. 1 : sortie au distributeur, « coincée dans l'ascenseur au 4e » ; ép. 3 : reconnaît la vraie Yuki par un souvenir (boîte à secrets sous le toboggan, CM2), claque la porte trois fois ; ép. 4 : a l'idée de claquer les portes de l'ascenseur trois fois, pousse le double, sort libre avec Yuki ; sa fausse voix (creepy) les appelle derrière elles",
+     "recep": "réceptionniste, style man, voix mechant (souriant, badge de 1994) ; ép. 2 : appelle la chambre au téléphone ; ép. 3 : monte par l'ascenseur, ouvre la 443 au passe-partout, réclame la clé 444 ; ép. 4 : avoue au haut-parleur de l'ascenseur sa promesse de 1994, attend au comptoir, sourire fissuré quand Yuki rend la clé, disparaît avec l'hôtel",
+     "fausseMika": "voix high derrière la porte en ép. 1, devient creepy en ép. 2 (on ne la voit pas)",
+     "fakeyuki": "« l'autre Yuki », double de Yuki : style yuki_coat (id fakeyuki), voix creepy ; apparaît en ép. 2 ; ép. 3 : répète les mots de Yuki en écho, ne connaît pas le souvenir du toboggan, bloqué par la porte de la 443 claquée trois fois ; ép. 4 : bloque l'ascenseur, poussé par Mika, fond au soleil"
+    },
+    "decors": [
+     "hotel_ext (bus, lit, eyes4)",
+     "lobby (clock, desk)",
+     "corridor (floor, nums, flicker)",
+     "hotel_room (roomNo, clock, knock, handle, under)",
+     "note (noteTitle, noteItems, redLast)",
+     "phone",
+     "stairs (escalier de service ; floor, flicker, dark) — ajouté en ép. 3",
+     "hotel_room roomNo 443",
+     "elevator (intérieur d'ascenseur : floors, doors, press, flicker, dark) — ajouté en ép. 4",
+     "hotel_ext dawn/off (lever du soleil, hôtel éteint) — ajouté en ép. 4"
+    ],
+    "choixPrecedents": {
+     "1": [
+      "1 J'ouvre la porte",
+      "2 Je bloque la porte",
+      "3 Je fuis par la fenêtre"
+     ],
+     "2": [
+      "1 Je crie : cours, Mika !",
+      "2 Je prouve que c'est moi",
+      "3 Je retourne m'enfermer (piège)"
+     ],
+     "3": [
+      "1 Je fonce au comptoir",
+      "2 Je lui donne la clé (piège)",
+      "3 Je jette la clé (piège, fin amère)"
+     ]
+    }
    }
-  ]
+  ],
+  "prochainArc": {
+   "voteSur": "2026-12-17 (hotel4)",
+   "choix": [
+    "1 Évasion d'une île",
+    "2 L'école la nuit",
+    "3 Perdue en montagne"
+   ],
+   "note": "La tâche du 17/12 au soir lit les commentaires de hotel4 et lance le nouvel arc selon le genre gagnant (ou une idée d'histoire proposée en commentaire)."
+  }
  },
  "tuto16": {
   "2026-12-12": {
