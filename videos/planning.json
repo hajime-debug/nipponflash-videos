@@ -251,6 +251,27 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=5RLsQBYDLNI",
    "note": "voix vidIQ ElevenLabs reportée (W51) : solde 13 crédits < 60"
+  },
+  "2026-12-17": {
+   "video": "noeljapon",
+   "file": "videos/noeljapon.mp4",
+   "format": "vraifaux",
+   "engine": "toon",
+   "voice": "omnivoice (narr) ; voix vidIQ de la semaine W51 reportée (solde 13 crédits < 60)",
+   "duree": 82.6,
+   "themes": [
+    "Noël (25 déc.) pas férié au Japon, soirée du 24 en amoureux",
+    "KFC à Noël (campagne « Kentucky pour Noël », 1974)",
+    "joya no kane : cloche sonnée 108 fois au Nouvel An"
+   ],
+   "postId": "ec7b179d-6c19-427e-bdc2-070c7f087e4d",
+   "publicationIds": {
+    "youtube": "a084c8d4-b6ca-48e3-b84e-c3435bde62ae",
+    "tiktok": "18522ee3-53be-4b65-a582-63038762fca9"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=wcQYOcy_jgA"
   }
  },
  "vidiqVoiceWeeks": {
