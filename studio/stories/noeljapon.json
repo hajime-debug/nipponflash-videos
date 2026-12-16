@@ -1,0 +1,106 @@
+{
+ "name": "noeljapon",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Au Japon, pour Noël, on fait la queue… devant un fast-food.",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ou faux ? Trois affirmations. Une seule est fausse.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, Yuki, je me suis trompée. Et toi ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro un. Au Japon, le 25 décembre est un jour férié.",
+   "say": "Numéro un. Au Japon, le vingt-cinq décembre est un jour férié.",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ou faux ? Trois… deux… un…",
+   "voice": "narr"
+  },
+  {
+   "text": "Faux ! Le 25 décembre, tout le monde va travailler.",
+   "say": "Faux ! Le vingt-cinq décembre, tout le monde va travailler.",
+   "voice": "narr"
+  },
+  {
+   "text": "Très peu de Japonais sont chrétiens.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le soir du 24, c'est surtout une soirée en amoureux.",
+   "say": "Le soir du vingt-quatre, c'est surtout une soirée en amoureux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Restaurants complets, illuminations… une deuxième Saint-Valentin !",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro deux. À Noël, des millions de familles mangent du poulet frit.",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ou faux ? Trois… deux… un…",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ! Tout vient d'une publicité de 1974.",
+   "say": "Vrai ! Tout vient d'une publicité de mille neuf cent soixante-quatorze.",
+   "voice": "narr"
+  },
+  {
+   "text": "Son slogan : « Kentucky pour Noël ! »",
+   "voice": "narr"
+  },
+  {
+   "text": "Aujourd'hui, on réserve son seau de poulet des semaines à l'avance.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro trois. Au Nouvel An, les temples sonnent la cloche 108 fois.",
+   "say": "Numéro trois. Au Nouvel An, les temples sonnent la cloche cent huit fois.",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ou faux ? Trois… deux… un…",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ! Ça s'appelle le joya no kane.",
+   "say": "Vrai ! Ça s'appelle le djoya no kané.",
+   "voice": "narr"
+  },
+  {
+   "text": "Un coup pour chaque désir humain. Il y en aurait 108.",
+   "say": "Un coup pour chaque désir humain. Il y en aurait cent huit.",
+   "voice": "narr"
+  },
+  {
+   "text": "Souvent, le dernier coup sonne juste après minuit.",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, la vraie grande fête en famille, c'est le Nouvel An.",
+   "voice": "narr"
+  },
+  {
+   "text": "Noël, lui, c'est poulet frit et rendez-vous galant.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu avais trouvé la fausse ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}
