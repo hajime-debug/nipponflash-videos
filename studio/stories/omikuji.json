@@ -1,0 +1,113 @@
+{
+ "name": "omikuji",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si tu tires « malchance » au sanctuaire…",
+   "say": "Si tu tires malchance au sanctuaire…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens froissent le papier.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et ils le jettent à la poubelle, vite.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ta malchance te suit alors jusqu'à la maison.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, ce papier s'appelle un omikuji.",
+   "say": "Au Japon, ce papier s'appelle un omikoudji.",
+   "voice": "narr"
+  },
+  {
+   "text": "Si la prédiction est mauvaise, on ne l'emporte pas.",
+   "voice": "narr"
+  },
+  {
+   "text": "On l'attache sur une corde, au sanctuaire.",
+   "voice": "narr"
+  },
+  {
+   "text": "Comme ça, la malchance reste là-bas.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, plie ton papier et noue-le sur la corde.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bien serré. Double nœud. Triple nœud.",
+   "voice": "narr"
+  },
+  {
+   "text": "La malchance tire, mais elle ne peut plus te suivre.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, attache aussi tout ce qui porte malheur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ton réveil cassé. Ton parapluie retourné.",
+   "voice": "narr"
+  },
+  {
+   "text": "La lettre de ton patron. Ton bulletin de notes.",
+   "voice": "narr"
+  },
+  {
+   "text": "La corde du sanctuaire commence à plier.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, tends une corde à travers toute la ville.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les passants y nouent leurs papiers. Le facteur aussi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le bus passe dessous. Puis la corde fait le tour du Japon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bientôt, tout le pays est emballé comme un cadeau.",
+   "voice": "narr"
+  },
+  {
+   "text": "Plus aucune malchance ne peut entrer.",
+   "voice": "narr"
+  },
+  {
+   "text": "Seulement, personne ne peut plus sortir non plus.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu t'arrêtes à quelle étape ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}

@@ -48,3 +48,4 @@
 - ~~File d'attente (gyōretsu) : une longue file = gage de qualité, tout le Japon fait la queue~~ (fileattente, 15/12)
 - ~~Appeler le serveur (sumimasen + bouton d'appel) : tout le Japon accourt~~ (sumimasen, 16/12)
 - ~~Verser à boire (oshaku) : ne jamais se servir soi-même, tout le Japon tient une bouteille~~ (oshaku, 17/12)
+- ~~Omikuji : le mauvais présage (凶) s'attache au sanctuaire, tout le Japon emballé comme un cadeau~~ (omikuji, 18/12)
