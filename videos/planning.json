@@ -1039,6 +1039,26 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=YAPs4hQUmG0",
    "heure": "16:00 Europe/Brussels"
+  },
+  "2026-12-18": {
+   "video": "omikuji",
+   "file": "videos/omikuji.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 78.8,
+   "themes": [
+    "omikuji : un mauvais présage (凶) ne s'emporte pas, on le noue sur une corde au sanctuaire"
+   ],
+   "postId": "b8f18fa2-5d36-41d5-ac31-c08ac8e87d12",
+   "publicationIds": {
+    "tiktok": "bf3736b1-06b9-4695-ac1e-f8e7fa3c3bf9",
+    "youtube": "a95f328b-f31c-442d-ac61-25657d3d878a"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=jxDUV3EfaHs",
+   "publishAt": "2026-12-18T16:00:00+01:00"
   }
  }
 }
