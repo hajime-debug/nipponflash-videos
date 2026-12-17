@@ -1,0 +1,100 @@
+{
+ "name": "superstitions",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Au Japon, j'ai porté malheur trois fois en une journée.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et pourtant, je voulais juste être gentille.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro un. J'écris une carte pour mon amie Aiko.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je prends mon plus beau stylo. Rouge, évidemment.",
+   "voice": "narr"
+  },
+  {
+   "text": "J'écris son nom en grand, avec un cœur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Aiko lit la carte… et devient toute blanche.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, on écrit les noms des morts en rouge sur les tombes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors un nom écrit en rouge, ça porte malheur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro deux. Pour me faire pardonner, j'offre des gâteaux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Une jolie boîte de quatre gâteaux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Aiko recule d'un pas.",
+   "voice": "narr"
+  },
+  {
+   "text": "En japonais, quatre se dit « shi ». Comme le mot « mort ».",
+   "say": "En japonais, quatre se dit « chi ». Comme le mot « mort ».",
+   "voice": "narr"
+  },
+  {
+   "text": "Certains hôpitaux n'ont même pas de chambre numéro quatre !",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro trois. Le soir, je dors chez elle.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je pose mon oreiller du côté de la fenêtre. Vers le nord.",
+   "voice": "narr"
+  },
+  {
+   "text": "Sa grand-mère entre… et pousse un cri.",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, au Japon, on couche les défunts la tête au nord.",
+   "voice": "narr"
+  },
+  {
+   "text": "Comme le Bouddha, à la fin de sa vie.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors dormir comme ça, c'est faire le mort.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bilan : un nom rouge, quatre gâteaux, un oreiller au nord.",
+   "voice": "narr"
+  },
+  {
+   "text": "Aiko m'aime toujours. Mais elle a acheté un porte-bonheur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, laquelle tu aurais faite ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}
