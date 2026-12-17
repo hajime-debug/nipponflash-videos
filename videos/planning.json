@@ -272,6 +272,28 @@
    "tiktok": "scheduled",
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=wcQYOcy_jgA"
+  },
+  "2026-12-18": {
+   "video": "superstitions",
+   "file": "videos/superstitions.mp4",
+   "format": "jamais",
+   "engine": "toon",
+   "voice": "omnivoice (narr)",
+   "duree": 72.4,
+   "themes": [
+    "nom écrit à l'encre rouge (noms des défunts en rouge sur les tombes)",
+    "chiffre 4 (shi = mort), hôpitaux sans chambre 4, cadeaux par 4",
+    "kitamakura : dormir la tête au nord (position des défunts, Bouddha)"
+   ],
+   "postId": "79a08cb6-ca65-4221-af24-a4a03597ed02",
+   "publicationIds": {
+    "tiktok": "7e386a0f-365b-4b2e-b8c5-17f7fbc247a9",
+    "youtube": "07402754-0732-4a52-80c3-23a566ab301f"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=ewH1cWwHpx0",
+   "note": "voix vidIQ de la semaine 2026-W51 reportée : solde vidIQ 13 crédits (< 60), renouvellement le 2026-12-29"
   }
  },
  "vidiqVoiceWeeks": {
