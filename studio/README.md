@@ -57,6 +57,10 @@ VOIX OMNIVOICE (DÉFAUT depuis le 2026-12-08, NF_TTS=omni ; NF_TTS=pocket pour r
 DÉCOR street, nouveaux toggles (2026-12-10, vidéo vraioufaux) : "escalator": true (escalator de gare au milieu de la rue, monte de z=2 à z=-14, marche à y=(2-z)/2,
   voies x=-1.3 gauche / x=+1.3 droite ; pour un passager : "y" et "yTo" avec "pos"/"to"), "escCity": "tokyo" | "osaka" (panneau 東京駅 / 大阪駅),
   "koban": true (poste de police 交番 à gauche, façade x=-6.15, z=-8). Nouveau style "police", nouvel accessoire "wallet".
+DÉCORS 2D « L'école la nuit » (ecolenuit1, 2026-12-18) : school_ext (collège la nuit, clocher avec horloge sc.clock, sc.lit, sc.eyes [étage, col], sc.gateOpen, sc.dawn),
+  getabako (casiers à chaussures ; sc.open [col 0-8, rang 0-6], sc.label), school_corridor (sc.plates [près, loin], sc.redPlate, sc.glowDoor, sc.far, sc.flicker, sc.lampsOff, sc.dark),
+  classroom (tableau sc.board / sc.boardRed / sc.writing, sc.clock, sc.shadows 0-6 élèves-ombres, sc.phoneDesk, sc.dark). Styles : gardien, surveillant (ombre à casquette).
+  Accessoires : slippers (chaussons), whistle. Sons : chime (sonnerie d'école type Big Ben), whistle, squeak (baskets), piano.
 FORMAT TUTO ABSURDE (16h, depuis le 2026-12-11) : modèle studio/stories/reverence.py + toon/src/shorts/reverence.tsx ; s'incliner = front.tilt (degrés, signe = facing).
 FORMAT VRAI OU FAUX : scène question avec "choices": ["VRAI", "FAUX"], "countdown": 3, "hold": 3.2, puis scène réponse ("overlay": "VRAI !" + overlay_green, ou "FAUX !" + overlay_red).
 

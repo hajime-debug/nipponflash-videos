@@ -107,7 +107,15 @@ for i, sc in enumerate(story["scenes"]):
     if sc.get("delay"):
         seg.append(np.zeros(int(sc["delay"] * SR), np.float32)); cur += sc["delay"]
     for j, ln in enumerate(lines):
-        y = synth(ln.get("say", ln["text"]), ln.get("voice", "narr"), None if ln.get("nocheck") else ln["text"])
+        # cache par réplique (reprise après un arrêt, ex. manque de mémoire) : build/lines/<scène>_<réplique>.wav + .txt (texte|voix)
+        cdir = os.path.join(out, "lines"); os.makedirs(cdir, exist_ok=True)
+        cw, ck = os.path.join(cdir, f"{i:02d}_{j}.wav"), os.path.join(cdir, f"{i:02d}_{j}.txt")
+        key = ln.get("say", ln["text"]) + "|" + ln.get("voice", "narr")
+        if os.path.exists(cw) and os.path.exists(ck) and open(ck, encoding="utf-8").read() == key:
+            y, _ = sf.read(cw, dtype="float32")
+        else:
+            y = synth(ln.get("say", ln["text"]), ln.get("voice", "narr"), None if ln.get("nocheck") else ln["text"])
+            sf.write(cw, y, SR); open(ck, "w", encoding="utf-8").write(key)
         lt.append({"t": t + cur, "d": len(y) / SR, "text": ln["text"], "voice": ln.get("voice", "narr"), "who": ln.get("who")})
         seg.append(y); cur += len(y) / SR
         if j < len(lines) - 1:

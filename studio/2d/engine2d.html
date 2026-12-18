@@ -45,6 +45,8 @@ const STYLES = {
   police:    { hair: '#1b1b1b', hairStyle: 'short', shirt: '#2a4a8a', pants: '#1f2a5a', shoes: '#111', cap: '#1f2a5a', capBand: '#d4a017' },
   papa:      { hair: '#2b1e16', hairStyle: 'short', shirt: '#b5651d', pants: '#4a4f5a', shoes: '#2b1e16' },
   maman:     { hair: '#3a2418', hairStyle: 'bob', shirt: '#e76f51', skirt: '#3d405b', legs: SKIN, shoes: '#2b1e16' },
+  gardien:   { hair: '#d9d9d9', hairStyle: 'short', shirt: '#e8eef7', jacket: '#3d4f63', pants: '#3d4f63', shoes: '#111', cap: '#2a3a4a', capBand: '#d4a017', skin: '#f2c9a5', beard: '#d9d9d9' },
+  surveillant: { hair: '#0b0b10', hairStyle: 'short', shirt: '#0b0b10', jacket: '#0b0b10', pants: '#0b0b10', shoes: '#0b0b10', skin: '#0b0b10', glowEyes: true, outline: '#0b0b10', cap: '#0b0b10', capBand: '#5a0a0a' },
   shadow:    { hair: '#0b0b10', hairStyle: 'long', shirt: '#0b0b10', pants: '#0b0b10', shoes: '#0b0b10', skin: '#0b0b10', glowEyes: true, outline: '#0b0b10' },
 };
 
@@ -150,6 +152,8 @@ function setProp(ch, name) {
   if (name === 'key') { el('circle', W({ cx: 0, cy: 10, r: 22, fill: '#d4a017' }), g); el('rect', W({ x: -6, y: 30, width: 12, height: 60, fill: '#d4a017' }), g); }
   if (name === 'ticket') el('rect', W({ x: -40, y: -5, width: 80, height: 50, rx: 6, fill: '#ffe08a' }), g);
   if (name === 'umbrella') { el('path', W({ d: 'M0 0 L0 -420', fill: 'none', 'stroke-width': 10 }), g); el('path', W({ d: 'M-230 -400 Q0 -620 230 -400 Q115 -440 0 -400 Q-115 -440 -230 -400 Z', fill: 'rgba(230,240,255,0.7)' }), g); }
+  if (name === 'slippers') { [-34, 34].forEach(dx => el('path', W({ d: `M${dx - 28} 90 q0 -60 28 -60 q28 0 28 60 z`, fill: '#ffffff', 'stroke-width': 5 }), g)); [-34, 34].forEach(dx => R(g, dx - 26, 70, 52, 16, '#1d6fd6', { 'stroke-width': 3 })); }
+  if (name === 'whistle') { el('rect', W({ x: -30, y: -6, width: 60, height: 34, rx: 14, fill: '#c9ccd2' }), g); }
   if (name === 'bag') el('rect', W({ x: -60, y: 0, width: 120, height: 110, rx: 14, fill: '#8a5a3c' }), g);
 }
 
@@ -560,6 +564,103 @@ defSet('note', (g, sc) => { // gros plan sur une feuille posée sur un bureau (s
   const items = (sc.noteItems || []).map((s, i) => { const gg = el('g', { opacity: 0 }, pg); const lines = s.split('\\n');
     lines.forEach((ln, j) => T_(gg, -330, -270 + i * 250 + j * 60, ln, 46, (sc.redLast && i === sc.noteItems.length - 1) ? '#c1121f' : '#2b1e16', { 'text-anchor': 'start' })); return gg; });
   return (t, D) => { items.forEach((it, i) => it.setAttribute('opacity', clamp((t / D - 0.05 - i * (0.8 / Math.max(1, items.length))) * 6))); };
+});
+
+
+// ---- Arc « L'école la nuit » (ecolenuit1, 2026-12-18) : school_ext, getabako, school_corridor, classroom
+const clockHands = (p, cx, cy, r, hhmm, w = 1) => { const [hh, mm] = (hhmm || '23:59').split(':').map(Number);
+  el('line', W({ x1: cx, y1: cy, x2: cx + r * 0.55 * Math.sin((hh % 12 + mm / 60) * Math.PI / 6), y2: cy - r * 0.55 * Math.cos((hh % 12 + mm / 60) * Math.PI / 6), 'stroke-width': 9 * w }), p);
+  el('line', W({ x1: cx, y1: cy, x2: cx + r * 0.8 * Math.sin(mm * Math.PI / 30), y2: cy - r * 0.8 * Math.cos(mm * Math.PI / 30), 'stroke-width': 6 * w }), p); };
+defSet('school_ext', (g, sc) => { // collège japonais la nuit vu depuis le portail : bâtiment de 3 étages, clocher central avec horloge (sc.clock, défaut 23:59), fenêtres (sc.lit : [[étage 0-2, col 0-5]]), sc.eyes : silhouette aux yeux rouges à une fenêtre [étage, col], sc.signJp / sc.signFr : plaque du portail, sc.dawn : aube
+  R(g, -400, -200, 1900, 1700, sc.dawn ? '#f2a65a' : '#0b1030', { stroke: 'none' });
+  if (sc.dawn) R(g, -400, -200, 1900, 600, '#8fb3d9', { stroke: 'none', opacity: 0.8 });
+  else { el('circle', { cx: 880, cy: 170, r: 150, fill: 'url(#lampglow)', opacity: 0.5 }, g); el('circle', W({ cx: 880, cy: 170, r: 62, fill: '#f4ecd8', 'stroke-width': 6 }), g);
+    for (let i = 0; i < 26; i++) el('circle', { cx: rnd(i + 3) * 1500 - 200, cy: rnd(i + 40) * 500 - 150, r: 3 + rnd(i) * 3, fill: '#fff6c9', opacity: 0.7 }, g); }
+  const B = el('g', {}, g);
+  // clocher
+  R(B, 400, 250, 280, 400, '#d9d2c2', { 'stroke-width': 9 }); el('path', W({ d: 'M380 260 L540 140 L700 260 Z', fill: '#5a6b7e', 'stroke-width': 9 }), B);
+  el('circle', W({ cx: 540, cy: 420, r: 100, fill: '#f4ecd8', 'stroke-width': 8 }), B);
+  for (let k = 0; k < 12; k++) el('line', { x1: 540 + 82 * Math.sin(k * Math.PI / 6), y1: 420 - 82 * Math.cos(k * Math.PI / 6), x2: 540 + 94 * Math.sin(k * Math.PI / 6), y2: 420 - 94 * Math.cos(k * Math.PI / 6), stroke: '#2b1e16', 'stroke-width': 6 }, B);
+  clockHands(B, 540, 420, 100, sc.clock || '23:59'); el('circle', W({ cx: 540, cy: 420, r: 10, fill: '#2b1e16' }), B);
+  // bâtiment
+  R(B, -300, 640, 1680, 680, '#cfc8b8', { 'stroke-width': 9 }); R(B, -300, 620, 1680, 30, '#8a8f98', { 'stroke-width': 7 });
+  const lit = sc.lit || []; const wins = [];
+  for (let f = 0; f < 3; f++) for (let c = 0; c < 8; c++) { const x = -250 + c * 205, y = 690 + f * 205; if (c >= 3 && c <= 4 && f === 2) continue;
+    const on = lit.some(([a, b]) => a === f && b === c); const w = R(B, x, y, 160, 130, on ? '#ffd98a' : (sc.dawn ? '#9fb8d0' : '#1d2240'), { 'stroke-width': 6 });
+    el('line', { x1: x + 80, y1: y, x2: x + 80, y2: y + 130, stroke: '#2b1e16', 'stroke-width': 5 }, B); if (on) wins.push(w);
+    if (sc.eyes && sc.eyes[0] === f && sc.eyes[1] === c) { el('path', { d: `M${x + 50} ${y + 130} Q${x + 40} ${y + 50} ${x + 80} ${y + 40} Q${x + 120} ${y + 50} ${x + 110} ${y + 130} Z`, fill: '#05060c' }, B); [x + 70, x + 92].forEach(ex => el('circle', { cx: ex, cy: y + 72, r: 5, fill: '#ff3b3b' }, B)); } }
+  // entrée vitrée au centre
+  R(B, 440, 1110, 200, 210, sc.dawn ? '#9fb8d0' : '#1d2240', { 'stroke-width': 8 }); el('line', { x1: 540, y1: 1110, x2: 540, y2: 1320, stroke: '#2b1e16', 'stroke-width': 6 }, B);
+  // cour + portail
+  R(g, -400, 1320, 1900, 900, sc.dawn ? '#b59a78' : '#3a3530', { stroke: 'none' });
+  const gate = el('g', {}, g); R(gate, -400, 1420, 380, 380, '#8a8f98', { 'stroke-width': 9 }); R(gate, 1100, 1420, 380, 380, '#8a8f98', { 'stroke-width': 9 });
+  const pl = el('g', { transform: 'translate(-120,1560)' }, gate); R(pl, -110, -80, 220, 260, '#f4ecd8', { 'stroke-width': 6 });
+  T_(pl, 0, 0, sc.signJp || '星空中学校', 40, '#2b1e16', { class: 'jp', 'writing-mode': 'tb', 'font-size': 34 });
+  for (let x = -20; x < 1100; x += 70) el('line', W({ x1: x, y1: 1500, x2: x, y2: 1820, 'stroke-width': 8, stroke: '#5a5f68' }), gate);
+  el('line', W({ x1: -20, y1: 1500, x2: 1100, y2: 1500, 'stroke-width': 12, stroke: '#5a5f68' }), gate);
+  if (sc.gateOpen) gate.style.display = 'none';
+  return (t) => { wins.forEach((w, i) => w.setAttribute('fill', sc.flicker && rnd(Math.floor(t * 8) + i) > 0.8 ? '#6a5a3a' : '#ffd98a')); };
+});
+
+defSet('getabako', (g, sc) => { // entrée de l'école : casiers à chaussures (getabako) en bois, marche d'entrée ; sc.open : un casier ouvert (col, rang) ; sc.dark ; sc.label : étiquette rouge sur le casier ouvert
+  R(g, -400, -200, 1900, 1600, '#cfc8b8', { stroke: 'none' });
+  for (let s = 0; s < 3; s++) { const ox = -250 + s * 560; R(g, ox, 240, 500, 1080, '#a8714c', { 'stroke-width': 9 });
+    for (let r = 0; r < 7; r++) for (let c = 0; c < 3; c++) { const x = ox + 25 + c * 155, y = 270 + r * 148;
+      const open = sc.open && sc.open[0] === s * 3 + c && sc.open[1] === r;
+      R(g, x, y, 140, 130, open ? '#3b2418' : '#c48a5c', { rx: 6, 'stroke-width': 5 });
+      if (open) { el('path', W({ d: `M${x + 20} ${y + 120} q0 -40 50 -40 q50 0 50 40 z`, fill: '#ffffff', 'stroke-width': 4 }), g); if (sc.label) T_(g, x + 70, y + 50, sc.label, 48, '#c1121f', { 'font-weight': 900 }); }
+      else R(g, x + 30, y + 14, 80, 22, '#f4ecd8', { rx: 3, 'stroke-width': 3 }); } }
+  R(g, -400, 1320, 1900, 900, '#8a8c86', { stroke: 'none' }); R(g, -400, 1320, 1900, 60, '#6d6f6a', { 'stroke-width': 6 });
+  for (let x = -400; x < 1500; x += 140) el('line', { x1: x, y1: 1380, x2: x - 120, y2: 2200, stroke: '#7a7c76', 'stroke-width': 5 }, g);
+  const lamp = el('g', {}, g); el('ellipse', { cx: 540, cy: 120, rx: 520, ry: 240, fill: 'url(#lampglow)', opacity: 0.6 }, lamp);
+  if (sc.dark) R(g, -400, -200, 1900, 2400, '#000', { stroke: 'none', opacity: 0.5 });
+  return (t) => { lamp.setAttribute('opacity', sc.flicker ? (rnd(Math.floor(t * 9)) > 0.75 ? 0.15 : 1) : 1); };
+});
+
+defSet('school_corridor', (g, sc) => { // couloir d'école la nuit en perspective : fenêtres à gauche (lune), portes coulissantes de classe à droite avec plaques (sc.plates : [près, loin], ex. ['2-B','3-B'] ; sc.redPlate : index de la plaque en rouge), néons (sc.flicker), sc.dark, sc.far : silhouette aux yeux rouges au fond
+  const vx = 540, vy = 860; R(g, -400, -200, 1900, 2400, '#1a1e2e', { stroke: 'none' });
+  el('path', { d: `M-400 -200 L${vx - 120} ${vy - 170} L${vx - 120} ${vy + 170} L-400 2200 Z`, fill: '#c9c4b4' }, g);
+  el('path', { d: `M1480 -200 L${vx + 120} ${vy - 170} L${vx + 120} ${vy + 170} L1480 2200 Z`, fill: '#bdb8a8' }, g);
+  el('path', { d: `M-400 -200 L1480 -200 L${vx + 120} ${vy - 170} L${vx - 120} ${vy - 170} Z`, fill: '#e2ddd0' }, g);
+  el('path', { d: `M-400 2200 L${vx - 120} ${vy + 170} L${vx + 120} ${vy + 170} L1480 2200 Z`, fill: '#6e7f74' }, g);
+  for (let i = 1; i < 6; i++) { const k = i / 6; el('line', { x1: lerp(vx - 120, -400, k), y1: lerp(vy + 170, 2200, k), x2: lerp(vx + 120, 1480, k), y2: lerp(vy + 170, 2200, k), stroke: '#5e6d63', 'stroke-width': 4 }, g); }
+  R(g, vx - 120, vy - 170, 240, 340, '#0d1024', { 'stroke-width': 6 });
+  const P = (side, k, f) => [vx + side * lerp(120, 1060, 1 - k), vy + f * lerp(170, 1250, 1 - k)];
+  // fenêtres à gauche (nuit bleue)
+  [[0.12, 0.3], [0.38, 0.52], [0.62, 0.72]].forEach(([a, b]) => { const [x1, ya] = P(-1, a, -0.55), [x2, yb] = P(-1, b, -0.55), [, yc] = P(-1, b, 0.15), [, yd] = P(-1, a, 0.15);
+    el('path', W({ d: `M${x1} ${ya} L${x2} ${yb} L${x2} ${yc} L${x1} ${yd} Z`, fill: '#25305e', 'stroke-width': 6 }), g); });
+  // portes coulissantes à droite
+  const plates = sc.plates || ['2-B', '3-B'];
+  [[0.22, 0], [0.6, 1]].forEach(([k, i]) => { const [x1, ya] = P(1, k, -0.6), [x2, yb] = P(1, k + 0.17, -0.6), [, yc] = P(1, k + 0.17, 1), [, yd] = P(1, k, 1);
+    el('path', W({ d: `M${x1} ${ya} L${x2} ${yb} L${x2} ${yc} L${x1} ${yd} Z`, fill: '#8a6a48', 'stroke-width': 6 }), g);
+    const [wx1, wa] = P(1, k + 0.03, -0.45), [wx2, wb] = P(1, k + 0.14, -0.45), [, wc] = P(1, k + 0.14, -0.1), [, wd] = P(1, k + 0.03, -0.1);
+    el('path', W({ d: `M${wx1} ${wa} L${wx2} ${wb} L${wx2} ${wc} L${wx1} ${wd} Z`, fill: sc.glowDoor === i ? '#ff6b5b' : '#0d1024', 'stroke-width': 4 }), g);
+    const [px, py] = P(1, k + 0.085, -0.75); const s = 1 - k * 0.6; const red = sc.redPlate === i;
+    R(g, px - 80 * s, py - 34 * s, 160 * s, 64 * s, red ? '#c1121f' : '#f4ecd8', { 'stroke-width': 5 }); T_(g, px, py + 16 * s, plates[i], 46 * s, red ? '#fff' : '#2b1e16', { 'font-weight': 900 }); });
+  const lamps = el('g', {}, g); [0.1, 0.45, 0.7].forEach(k => { const [, y] = P(1, k, -0.92); const s = 1 - k * 0.7; el('ellipse', { cx: vx, cy: y + 80 * s, rx: 300 * s, ry: 170 * s, fill: 'url(#lampglow)' }, lamps); R(lamps, vx - 140 * s, y, 280 * s, 24 * s, '#f4fbff', { rx: 6, 'stroke-width': 4 }); });
+  if (sc.far) { const f = el('g', {}, g); el('path', { d: `M${vx - 40} ${vy + 170} Q${vx - 55} ${vy + 30} ${vx} ${vy + 10} Q${vx + 55} ${vy + 30} ${vx + 40} ${vy + 170} Z`, fill: '#05060c' }, f); R(f, vx - 34, vy - 4, 68, 14, '#05060c', { stroke: 'none' }); [vx - 12, vx + 12].forEach(x => el('circle', { cx: x, cy: vy + 40, r: 5, fill: '#ff3b3b' }, f)); }
+  if (sc.dark) R(g, -400, -200, 1900, 2400, '#000', { stroke: 'none', opacity: 0.45 });
+  return (t) => { lamps.setAttribute('opacity', sc.flicker ? (rnd(Math.floor(t * 9)) > 0.75 ? 0.12 : 1) : (sc.lampsOff ? 0 : 1)); };
+});
+
+defSet('classroom', (g, sc, fg) => { // salle de classe la nuit : tableau noir au fond (sc.board : texte à la craie, '\\n' pour aller à la ligne ; sc.boardRed : en rouge ; sc.writing : le texte s'écrit pendant la scène), horloge (sc.clock), fenêtres à droite, pupitres ; sc.shadows : élèves-ombres assis aux yeux rouges (nombre 0-6) ; sc.dark ; sc.phoneDesk : téléphone allumé sur un pupitre
+  R(g, -400, -200, 1900, 1600, '#d8d0bc', { stroke: 'none' });
+  R(g, 40, 300, 760, 520, '#24493a', { 'stroke-width': 10 }); R(g, 40, 820, 760, 26, '#8a6a48', { 'stroke-width': 6 });
+  const lines = (sc.board || '').split('\\n'); const bt = lines.map((ln, i) => T_(g, 420, 420 + i * 90, ln, 64, sc.boardRed ? '#ff6b5b' : '#f4ecd8', { 'font-family': 'Comic Sans MS, cursive', opacity: 1 }));
+  const ck = el('g', { transform: 'translate(420,180)' }, g); el('circle', W({ cx: 0, cy: 0, r: 70, fill: '#f4ecd8', 'stroke-width': 7 }), ck); clockHands(ck, 0, 0, 70, sc.clock || '23:59', 0.8);
+  [[880, 300], [880, 700]].forEach(([x, y]) => { R(g, x, y, 360, 340, '#1d2240', { 'stroke-width': 8 }); el('line', W({ x1: x + 180, y1: y, x2: x + 180, y2: y + 340 }), g); });
+  R(g, -400, 1180, 1900, 140, '#b8b2a0', { stroke: 'none' }); R(g, -400, 1320, 1900, 900, '#9a7a58', { stroke: 'none' });
+  for (let x = -400; x < 1500; x += 120) el('line', { x1: x, y1: 1320, x2: x - 60, y2: 2200, stroke: '#8a6a48', 'stroke-width': 4 }, g);
+  // rangée de pupitres (fond)
+  const sh = sc.shadows || 0; const eyes = [];
+  [-180, 120, 420, 720, 1020, 1320].forEach((x, i) => { if (i < sh) { const s = el('g', {}, g); el('path', { d: `M${x - 70} 1260 Q${x - 80} 1090 ${x} 1070 Q${x + 80} 1090 ${x + 70} 1260 Z`, fill: '#05060c' }, s); el('circle', { cx: x, cy: 1050, r: 60, fill: '#05060c' }, s);
+      eyes.push([x - 20, 1050], [x + 20, 1050]); }
+    R(g, x - 110, 1170, 220, 24, '#c48a5c', { 'stroke-width': 6 }); R(g, x - 90, 1194, 180, 80, '#8a8f98', { 'stroke-width': 5 });
+    if (sc.phoneDesk && i === 2) { R(g, x - 30, 1146, 60, 26, '#222', { rx: 6, 'stroke-width': 4 }); el('ellipse', { cx: x, cy: 1140, rx: 80, ry: 30, fill: 'url(#lampglow)' }, g); } });
+  const eg = el('g', {}, g); eyes.forEach(([x, y]) => el('ellipse', { cx: x, cy: y, rx: 9, ry: 6, fill: '#ff3b3b' }, eg));
+  if (sc.dark) R(g, -400, -200, 1900, 2400, '#000', { stroke: 'none', opacity: 0.4 });
+  return (t, D) => { const p = t / D; if (sc.writing) bt.forEach((b, i) => b.setAttribute('opacity', clamp((p - 0.1 - i * 0.25) * 5)));
+    eg.setAttribute('opacity', ((t + 0.4) % 2.8) < 0.12 ? 0.1 : 1); };
 });
 
 // ---------------------------------------------------------------- EFFETS

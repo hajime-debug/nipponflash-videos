@@ -238,6 +238,22 @@ def s_step():
     t = T(0.35); return lp(np.random.default_rng(11).standard_normal(len(t)), 400) * np.exp(-t * 18) * 1.4
 def s_click():
     t = T(0.12); return (hp(np.random.default_rng(13).standard_normal(len(t)), 3000) * np.exp(-t * 80) + np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 60)) * 0.8
+def s_chime():  # sonnerie d'école japonaise (mélodie type Westminster, 4 notes x2) — ecolenuit1
+    out = np.zeros(int(SR * 4.6)); notes = [64, 60, 62, 55, 55, 62, 64, 60]
+    for i, n in enumerate(notes):
+        b = bell(mf(n + 12), 1.2) * 0.45; s0 = int(SR * i * 0.55); out[s0:s0 + len(b)] += b[:len(out) - s0]
+    return out
+def s_whistle():  # coup de sifflet de surveillant — ecolenuit1
+    t = T(0.9); f = 2900 + 120 * np.sin(2 * np.pi * 38 * t)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, t * 30) * np.minimum(1, (0.9 - t) * 8) * 0.35
+def s_squeak():  # crissement de baskets sur le lino — ecolenuit1
+    t = T(0.25); f = 1400 + 900 * t / 0.25
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 10) * 0.4
+def s_piano():  # piano qui joue seul au loin (arpège mineur) — ecolenuit1
+    out = np.zeros(int(SR * 3.2))
+    for i, n in enumerate([57, 60, 64, 69, 64, 60]):
+        b = pluck(mf(n), 1.4) * 0.35; s0 = int(SR * i * 0.38); out[s0:s0 + len(b)] += b[:len(out) - s0]
+    return lp(out, 2500)
 def s_engine():
     t = T(2.5); f = 38 + 14 * np.minimum(1, t / 1.5); return lp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)), 300) * np.minimum(1, t * 4) * np.minimum(1, (2.5 - t) * 2) * 0.5
 
