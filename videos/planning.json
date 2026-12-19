@@ -327,7 +327,7 @@
   "arc": {
    "titre": "L'école la nuit",
    "slug": "ecolenuit",
-   "episode": 1,
+   "episode": 2,
    "totalPrevu": 4,
    "debut": "2026-12-19",
    "finPrevue": "épisode 4 (2026-12-22) — au plus tard épisode 5",
@@ -340,18 +340,28 @@
      "horloge du clocher bloquée sur 23 h 59",
      "« Ne courez jamais » (le gardien)",
      "tableau : CLASSE 3-Z, PRÉSENTS : 6 (5 ombres + Ken)"
+    ],
+    "2": [
+     "courir, même en chaussons, fait du bruit : le Surveillant entend Yuki",
+     "la porte d'entrée ne s'ouvre pas tant que la journée n'est pas finie",
+     "photo de classe « 3e B - 1987 » dans la loge : Tanabe (à droite) et Hiro (à gauche)",
+     "Tanabe révèle la foudre de 1987, l'horloge arrêtée à 23 h 59 et la dernière ronde du surveillant",
+     "Hiro, en vieil uniforme, est assis à côté de Ken dans la 3-Z et croit qu'on est en 1987",
+     "la clé dorée ouvre le clocher ; Tanabe n'a jamais osé y monter",
+     "les mains de Ken deviennent grises (il se transforme peu à peu en élève d'ombre)"
     ]
    },
    "resume": [
-    "Ép. 1 (aucun vote sur le genre : Yuki choisit seule « L'école la nuit », dit dans la vidéo) : fait réel, les sept mystères des écoles japonaises ; 23 h, Yuki a oublié son téléphone, elle et Ken escaladent le portail du collège Hoshizora ; à l'entrée Yuki met ses chaussons (uwabaki, fait réel), Ken garde ses baskets ; un casier ouvert contient des chaussons « classe 3-Z » (classe qui n'existe pas) ; un piano joue seul ; 12 appels manqués de « CLASSE 3-Z » et un message (voix mechant) : « Il manque un élève à l'appel » ; le gardien de nuit (voix oldman) les surprend, ordonne à Ken d'enlever ses chaussures (« quelqu'un écoute les pas »), clé dorée gravée d'une horloge à sa ceinture, « sortez avant minuit et ne courez jamais » ; l'horloge du clocher est bloquée sur 23 h 59 ; à minuit la sonnerie (mélodie Big Ben, fait réel) retentit seule ; le Surveillant (ombre à casquette, sifflet, voix mechant) : « Fin de la récréation, tous les élèves en classe » ; Ken court, ses baskets crissent, le Surveillant se tourne vers lui ; Yuki en chaussons ne fait aucun bruit, il passe sans la voir ; Ken se cache dans une classe dont la plaque devient 3-Z ; par la vitre : élèves d'ombre immobiles et Ken assis parmi eux ; Ken au téléphone : « je n'arrive plus à me lever de ma chaise » ; le Surveillant : « Il manque encore une élève », le sifflet se rapproche."
+    "Ép. 1 (aucun vote sur le genre : Yuki choisit seule « L'école la nuit », dit dans la vidéo) : fait réel, les sept mystères des écoles japonaises ; 23 h, Yuki a oublié son téléphone, elle et Ken escaladent le portail du collège Hoshizora ; à l'entrée Yuki met ses chaussons (uwabaki, fait réel), Ken garde ses baskets ; un casier ouvert contient des chaussons « classe 3-Z » (classe qui n'existe pas) ; un piano joue seul ; 12 appels manqués de « CLASSE 3-Z » et un message (voix mechant) : « Il manque un élève à l'appel » ; le gardien de nuit (voix oldman) les surprend, ordonne à Ken d'enlever ses chaussures (« quelqu'un écoute les pas »), clé dorée gravée d'une horloge à sa ceinture, « sortez avant minuit et ne courez jamais » ; l'horloge du clocher est bloquée sur 23 h 59 ; à minuit la sonnerie (mélodie Big Ben, fait réel) retentit seule ; le Surveillant (ombre à casquette, sifflet, voix mechant) : « Fin de la récréation, tous les élèves en classe » ; Ken court, ses baskets crissent, le Surveillant se tourne vers lui ; Yuki en chaussons ne fait aucun bruit, il passe sans la voir ; Ken se cache dans une classe dont la plaque devient 3-Z ; par la vitre : élèves d'ombre immobiles et Ken assis parmi eux ; Ken au téléphone : « je n'arrive plus à me lever de ma chaise » ; le Surveillant : « Il manque encore une élève », le sifflet se rapproche.",
+    "Ép. 2 (vote : 3 « Je cours vers la sortie », 1 vote TikTok) : Yuki court, ses chaussons claquent, le Surveillant (« Interdit de courir dans les couloirs ») l'entend ; la porte d'entrée est fermée ; elle glisse, se tord la cheville et perd un chausson sous les casiers ; le gardien la tire dans sa loge ; silhouette du Surveillant derrière la vitre ; « il est aveugle, il chasse au bruit » ; photo de classe 1987 : il s'appelle M. Tanabe, Hiro était son meilleur ami ; la foudre a arrêté l'horloge à 23 h 59 pendant la dernière ronde du surveillant ; Hiro a couru, a été pris, Tanabe s'est enfui en l'abandonnant ; les chaussons du casier 3-Z étaient ceux de Hiro ; Ken au téléphone : un garçon en vieil uniforme, Hiro, croit qu'on est en 87 ; Tanabe : la clé dorée ouvre le clocher, il n'a jamais osé y monter ; Ken : ses mains deviennent grises ; le sifflet s'arrête derrière la porte, la poignée tourne : « L'élève Yuki… est absente. »"
    ],
    "choix": [
-    "1 J'entre dans la 3-Z",
-    "2 Je cherche le gardien",
-    "3 Je cours vers la sortie"
+    "1 On ne bouge plus",
+    "2 Je lance mon chausson",
+    "3 Je saute par la fenêtre"
    ],
-   "choixType": "choix de l'épisode 1",
-   "choixNotes": "1 = bon choix risqué (entrer sans bruit en chaussons, découvrir qu'on peut libérer Ken) ; 2 = révèle l'histoire de Tanabe et de Hiro mais Ken s'enfonce (blessure de temps) ; 3 = piège (courir = bruit) : le Surveillant entend Yuki.",
+   "choixType": "choix de l'épisode 2",
+   "choixNotes": "1 = prudent mais lent : le Surveillant finit par s'éloigner, mais Ken devient plus gris (perte de temps, fin heureuse encore possible) ; 2 = bon choix : le chausson lancé au loin fait du bruit, le Surveillant le suit, Yuki et Tanabe rejoignent la 3-Z (Yuki en chaussettes, sans bruit) ; 3 = piège : la fenêtre grince, le Surveillant entend Yuki dehors (risque de fin anticipée tragique ou capture de Yuki).",
    "vote": {
     "finHotel": {
      "gagnant": "aucun vote — Yuki choisit « 2 L'école la nuit »",
@@ -363,18 +373,19 @@
     }
    },
    "personnages": {
-    "yuki": "yuki_coat, voix narr ; porte ses chaussons d'école (uwabaki)",
-    "ken": "style ken, voix mid ; ami de Yuki, garde ses baskets, prisonnier de la 3-Z à la fin de l'ép. 1",
-    "gardien": "M. Tanabe (nom pas encore dit), gardien de nuit, style gardien, voix oldman ; clé dorée gravée d'une horloge ; ancien élève de 1987",
+    "yuki": "yuki_coat, voix narr ; cheville tordue et un seul chausson depuis l'ép. 2 (l'autre est sous les casiers de l'entrée)",
+    "ken": "style ken, voix mid ; prisonnier de la 3-Z, ses mains deviennent grises (ép. 2)",
+    "gardien": "M. Tanabe (nom dit dans l'ép. 2), gardien de nuit, style gardien, voix oldman ; clé dorée du clocher ; élève de 3e B en 1987, a abandonné Hiro",
     "surveillant": "le Surveillant du soir, style surveillant (ombre à casquette, yeux rouges, sifflet), voix mechant ; aveugle, chasse au son",
-    "hiro": "Hiro, ami de Tanabe resté en 3-Z depuis 1987 (pas encore montré) ; voix prévue kid ou mid"
+    "hiro": "Hiro, ami de Tanabe, assis en 3-Z depuis 1987, croit qu'on est en 87 (cité au téléphone par Ken, ép. 2, pas encore montré) ; voix prévue kid ou mid"
    },
    "decors": [
     "school_ext (clocher 23:59, eyes, lit, gateOpen, dawn)",
     "getabako (open, label)",
     "school_corridor (plates, redPlate, glowDoor, far, flicker, lampsOff, dark)",
     "classroom (board, boardRed, writing, clock, shadows, phoneDesk, dark)",
-    "phone"
+    "phone",
+    "loge (loge du gardien : doorShadow, handle, under, photo, photoMark, clock, dark, flicker, knock) — ajouté pour ecolenuit2"
    ],
    "regles": [
     "chaussons = aucun bruit ; baskets = il t'entend",
@@ -382,7 +393,16 @@
     "sortez avant minuit",
     "il siffle avant d'approcher"
    ],
-   "choixPrecedents": {}
+   "choixPrecedents": {
+    "1": {
+     "choix": [
+      "1 J'entre dans la 3-Z",
+      "2 Je cherche le gardien",
+      "3 Je cours vers la sortie"
+     ],
+     "gagnant": "3 Je cours vers la sortie (1 vote TikTok)"
+    }
+   }
   },
   "episodes": {
    "2026-12-09": {
@@ -556,6 +576,24 @@
     "voice": "omni",
     "duree": 116.5,
     "note": "Nouvel arc L'école la nuit. Voix OmniVoice (un 1er passage a été tué faute de mémoire : ajout d'un cache par réplique dans tts5.py pour reprendre). Répliques refaites après retranscription : Ken (mot parasite « Nuit » au début), gardien (« écoute les pas » entendu « écouterait pas » → « écoute le bruit des pas »), « pend » → « il y a ». Homophones restants : « l'horloge du clocher » / « leur loge du clochet », « panique et court » / « panic écourt ». YouTube envoyé le 18/12 (privé jusqu'au 19/12 12h) : 1er envoi YouTube vidIQ du jour, 2 restants, réouverture 2026-12-19 08:00 UTC."
+   },
+   "2026-12-20": {
+    "video": "ecolenuit2",
+    "file": "videos/ecolenuit2.mp4",
+    "episode": 2,
+    "arc": "L'école la nuit",
+    "time": "12:00",
+    "postId": "91489bce-8fbb-4174-9bb6-d9d956ac2157",
+    "publicationIds": {
+     "tiktok": "bc98bd85-16d1-40da-a73b-8b710ab9abe5",
+     "youtube": "d2860c98-0bbb-47cf-a532-2e318919300f"
+    },
+    "tiktok": "scheduled",
+    "youtube": "scheduled",
+    "youtubeUrl": "https://www.youtube.com/watch?v=iTSZprA_gNo",
+    "voice": "omni",
+    "duree": 113.8,
+    "note": "Voix OmniVoice : 1er passage tué faute de mémoire (repli Estelle jeté), relancé seul avec le cache par réplique. Répliques refaites après retranscription : Tanabe (« Hiro… » avalé → « Mon ami Hiro a toujours… »), Surveillant (« Élève Yuki… Absente » entendu « et la vue qui est absente » → « L'élève Yuki… est absente »). « Chut ! » du gardien peu audible. YouTube envoyé le 19/12 (privé jusqu'au 20/12 12h) : 3e et dernier envoi YouTube vidIQ du jour, réouverture 2026-12-20 08:00 UTC."
    }
   },
   "commentaires": {
@@ -776,6 +814,31 @@
     "ideesRetenues": [],
     "creditsDepenses": 0,
     "soldeApres": 13
+   },
+   "2026-12-19": {
+    "episodeLu": "ecolenuit 1",
+    "luLe": "2026-12-19 21:12",
+    "tiktok": {
+     "commentaires": 2,
+     "credits": 5,
+     "post": "7720969160284572961"
+    },
+    "youtube": {
+     "commentaires": 0,
+     "credits": 0,
+     "video": "DkUWcKBhmaI",
+     "source": "API YouTube Data v3 (gratuit)"
+    },
+    "votes": {
+     "1": 0,
+     "2": 0,
+     "3": 1
+    },
+    "gagnant": "3 Je cours vers la sortie (1 vote : « 3 » sur TikTok)",
+    "ideesRetenues": [],
+    "note": "Autre commentaire TikTok : « 🔥🔥🔥🔥🔥🔥 » (aucune idée ni théorie).",
+    "creditsDepenses": 5,
+    "soldeApres": 8
    }
   },
   "reglages": {
