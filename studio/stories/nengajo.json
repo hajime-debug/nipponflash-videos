@@ -1,0 +1,111 @@
+{
+ "name": "nengajo",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si tu veux souhaiter la bonne année au Japon…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens envoient un message le 1er janvier.",
+   "say": "la plupart des gens envoient un message le premier janvier.",
+   "voice": "narr"
+  },
+  {
+   "text": "Un petit emoji, et c'est fini.",
+   "say": "Un petit émoji, et c'est fini.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ton message se perd au milieu de mille autres.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, on envoie des cartes : les nengajō.",
+   "say": "Au Japon, on envoie des cartes : les nenga-djo.",
+   "voice": "narr"
+  },
+  {
+   "text": "On les poste avant le 25 décembre.",
+   "say": "On les poste avant le vingt-cinq décembre.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et la poste les livre toutes le matin du 1er janvier.",
+   "say": "Et la poste les livre toutes le matin du premier janvier.",
+   "voice": "narr"
+  },
+  {
+   "text": "Même jour, même heure, dans tout le pays.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, écris une carte à chaque personne que tu connais.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ta famille. Tes amis. Ton professeur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, écris aussi à tous ceux que tu as croisés.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le vendeur du konbini. Le chauffeur de bus.",
+   "say": "Le vendeur du konbini. Le chauffeur de bus.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le chat du voisin. Le pigeon de la gare.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ta table de cuisine disparaît sous les cartes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, écris à tout le Japon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Une carte par habitant. 120 millions de cartes.",
+   "say": "Une carte par habitant. Cent vingt millions de cartes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le facteur arrive à vélo. Puis en camion.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le 1er janvier, les cartes tombent du ciel sur tout le pays.",
+   "say": "Le premier janvier, les cartes tombent du ciel sur tout le pays.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et tout le Japon te répond. Ta boîte aux lettres explose.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu t'arrêtes à quelle étape ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}
