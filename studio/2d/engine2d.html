@@ -663,6 +663,35 @@ defSet('classroom', (g, sc, fg) => { // salle de classe la nuit : tableau noir a
     eg.setAttribute('opacity', ((t + 0.4) % 2.8) < 0.12 ? 0.1 : 1); };
 });
 
+defSet('loge', (g, sc) => { // loge du gardien de l'école la nuit (ecolenuit2) : porte vitrée à gauche (sc.doorShadow : silhouette à casquette aux yeux rouges derrière la vitre ; sc.handle : la poignée tourne ; sc.under : ombre de pieds sous la porte), bureau + lampe, tableau de clés, photo de classe encadrée (sc.photo : texte sous la photo, ex. '3e B - 1987' ; sc.photoMark : un élève entouré en rouge), horloge (sc.clock), sc.dark
+  R(g, -400, -200, 1900, 1600, '#5b6b5e', { stroke: 'none' }); R(g, -400, 900, 1900, 420, '#4a574c', { stroke: 'none' });
+  const dr = el('g', {}, g); R(dr, 20, 520, 320, 810, '#7a5a3a', { 'stroke-width': 9 });
+  const gl = R(dr, 70, 580, 220, 330, '#c9d6e0', { rx: 6, 'stroke-width': 6, opacity: 0.85 });
+  if (sc.doorShadow) { const s = el('g', {}, dr); el('path', { d: 'M110 910 Q100 720 180 700 Q260 720 250 910 Z', fill: '#1a1d2a', opacity: 0.85 }, s); el('circle', { cx: 180, cy: 680, r: 52, fill: '#1a1d2a', opacity: 0.85 }, s);
+    R(s, 118, 628, 124, 26, '#1a1d2a', { stroke: 'none', opacity: 0.9 }); [162, 198].forEach(x => el('circle', { cx: x, cy: 688, r: 6, fill: '#ff3b3b' }, s)); }
+  const hd = el('g', {}, dr); el('circle', W({ cx: 300, cy: 980, r: 16, fill: '#d4a017', 'stroke-width': 4 }), hd); R(hd, 260, 972, 44, 16, '#d4a017', { rx: 6, 'stroke-width': 4 });
+  const under = el('g', {}, g); R(under, 24, 1318, 312, 10, '#ffe9a8', { stroke: 'none', opacity: 0.7 }); if (sc.under) [120, 230].forEach(x => R(under, x, 1316, 50, 14, '#05060c', { stroke: 'none' }));
+  // tableau de clés
+  R(g, 420, 360, 260, 300, '#a8714c', { 'stroke-width': 7 }); for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) { const x = 455 + c * 60, y = 400 + r * 85; el('circle', { cx: x, cy: y, r: 6, fill: '#2b1e16' }, g); if ((r * 4 + c) % 5 !== 2) R(g, x - 6, y + 8, 12, 36, '#d4a017', { rx: 4, 'stroke-width': 3 }); }
+  // photo de classe
+  const ph = el('g', {}, g); R(ph, 760, 320, 380, 300, '#6b4a2e', { 'stroke-width': 8 }); R(ph, 785, 345, 330, 210, '#d9c9a3', { 'stroke-width': 4 });
+  for (let r = 0; r < 2; r++) for (let c = 0; c < 6; c++) { const x = 815 + c * 54, y = 400 + r * 80; el('circle', { cx: x, cy: y, r: 18, fill: '#6b5a48' }, ph); R(ph, x - 20, y + 16, 40, 34, '#3b3b4a', { stroke: 'none', rx: 8 }); }
+  if (sc.photoMark) { el('circle', { cx: 923, cy: 480, r: 34, fill: 'none', stroke: '#c1121f', 'stroke-width': 6 }, ph); el('circle', { cx: 977, cy: 480, r: 34, fill: 'none', stroke: '#1d6fd6', 'stroke-width': 6 }, ph); }
+  T_(ph, 950, 600, sc.photo || '1987', 34, '#f4ecd8', { 'font-weight': 900 });
+  const ck = el('g', { transform: 'translate(560,230)' }, g); el('circle', W({ cx: 0, cy: 0, r: 70, fill: '#f4ecd8', 'stroke-width': 7 }), ck); clockHands(ck, 0, 0, 70, sc.clock || '00:05', 0.8);
+  // bureau + lampe
+  R(g, -400, 1320, 1900, 900, '#6e5a48', { stroke: 'none' });
+  R(g, 560, 1000, 620, 40, '#8a5a3c', { 'stroke-width': 8 }); R(g, 600, 1040, 540, 280, '#7a4f33', { 'stroke-width': 8 });
+  const lamp = el('g', {}, g); el('ellipse', { cx: 760, cy: 990, rx: 260, ry: 90, fill: 'url(#lampglow)' }, lamp);
+  el('path', W({ d: 'M700 900 L820 900 L790 840 L730 840 Z', fill: '#2a9d8f', 'stroke-width': 6 }), g); el('line', W({ x1: 760, y1: 900, x2: 760, y2: 1000, 'stroke-width': 8 }), g);
+  R(g, 880, 930, 200, 70, '#f4ecd8', { 'stroke-width': 5 }); 
+  if (sc.dark) R(g, -400, -200, 1900, 2400, '#000', { stroke: 'none', opacity: 0.45 });
+  return (t, D) => { const p = t / D;
+    hd.setAttribute('transform', sc.handle ? `rotate(${-clamp((p - 0.25) / 0.5) * 45},300,980)` : '');
+    lamp.setAttribute('opacity', sc.flicker ? (rnd(Math.floor(t * 9)) > 0.75 ? 0.15 : 1) : 1);
+    dr.setAttribute('transform', sc.knock && (t % 1.2) < 0.5 && Math.floor(t * 18) % 2 ? 'translate(5,0)' : ''); };
+});
+
 // ---------------------------------------------------------------- EFFETS
 function fxLayer(sc, t, D, used) {
   const L = $('fxL'), SL = $('screenL'); while (L.firstChild) L.removeChild(L.firstChild); while (SL.firstChild) SL.removeChild(SL.firstChild);
