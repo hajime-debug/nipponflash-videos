@@ -294,6 +294,29 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=ewH1cWwHpx0",
    "note": "voix vidIQ de la semaine 2026-W51 reportée : solde vidIQ 13 crédits (< 60), renouvellement le 2026-12-29"
+  },
+  "2026-12-19": {
+   "video": "masques",
+   "file": "videos/masques.mp4",
+   "format": "histoire",
+   "engine": "toon",
+   "voice": "omnivoice (narr)",
+   "duree": 80.0,
+   "themes": [
+    "masque au Japon : politesse quand on est enrhumé (protéger les autres)",
+    "habitude née avec la grippe de 1918",
+    "masque contre le froid, le pollen de cèdre, ou pour cacher un visage sans maquillage",
+    "port du masque laissé au choix de chacun depuis le 13 mars 2023"
+   ],
+   "postId": "4858cd53-b4a9-4e3f-80e5-a12999d4f5fc",
+   "publicationIds": {
+    "tiktok": "5d634b6d-c7a8-483a-847c-7db2a075eeda",
+    "youtube": "1012fade-978c-40f2-8806-189573b2cc64"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=yERRCI7Vi7w",
+   "note": "voix vidIQ de la semaine 2026-W51 non faite : solde vidIQ 13 crédits (< 60), renouvellement le 2026-12-29"
   }
  },
  "vidiqVoiceWeeks": {
