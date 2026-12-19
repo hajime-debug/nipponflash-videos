@@ -1082,6 +1082,26 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=jxDUV3EfaHs",
    "publishAt": "2026-12-18T16:00:00+01:00"
+  },
+  "2026-12-19": {
+   "video": "nengajo",
+   "file": "videos/nengajo.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 73.3,
+   "themes": [
+    "nengajō : cartes du Nouvel An postées avant le 25 décembre, livrées toutes le matin du 1er janvier"
+   ],
+   "postId": "31776476-86b2-43d7-8314-1d1b694190fd",
+   "publicationIds": {
+    "tiktok": "c8043106-1aa7-4652-8db5-745294ba1071",
+    "youtube": "bd613f21-e98b-4967-9ac8-174b37be6948"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=VUf1bIbSV-s",
+   "publishAt": "2026-12-19T16:00:00+01:00"
   }
  }
 }
