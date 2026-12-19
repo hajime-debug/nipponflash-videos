@@ -1,0 +1,105 @@
+{
+ "name": "masques",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Pourquoi, en plein hiver, tout un train japonais porte un masque ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Ce matin, à Tokyo, je monte dans le train.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je regarde autour de moi. Masque. Masque. Masque.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tout le monde en porte un… sauf moi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et là, mon nez commence à me chatouiller.",
+   "voice": "narr"
+  },
+  {
+   "text": "Atchoum ! J'éternue dans ma main.",
+   "voice": "narr"
+  },
+  {
+   "text": "Silence. Le monsieur à côté recule d'un grand pas.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxième essai : je cache mon nez dans mon écharpe.",
+   "voice": "narr"
+  },
+  {
+   "text": "Atchoum ! L'écharpe tombe. Encore raté.",
+   "voice": "narr"
+  },
+  {
+   "text": "Une dame me fixe, puis fixe mon visage tout nu.",
+   "voice": "narr"
+  },
+  {
+   "text": "À la station suivante, je file au konbini.",
+   "voice": "narr"
+  },
+  {
+   "text": "Un paquet de masques, s'il vous plaît !",
+   "voice": "narr"
+  },
+  {
+   "text": "Je l'enfile. Et d'un coup, plus personne ne me regarde.",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, au Japon, le masque, c'est de la politesse.",
+   "voice": "narr"
+  },
+  {
+   "text": "Quand on est enrhumé, on le porte pour protéger les autres.",
+   "voice": "narr"
+  },
+  {
+   "text": "Cette habitude date de la grande grippe de 1918.",
+   "say": "Cette habitude date de la grande grippe de dix-neuf cent dix-huit.",
+   "voice": "narr"
+  },
+  {
+   "text": "En hiver, il garde aussi le visage bien au chaud.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au printemps, il protège du pollen des cèdres.",
+   "voice": "narr"
+  },
+  {
+   "text": "Certains le portent même pour cacher un visage sans maquillage.",
+   "voice": "narr"
+  },
+  {
+   "text": "Depuis mars 2023, l'État ne le demande plus.",
+   "say": "Depuis mars deux mille vingt-trois, l'État ne le demande plus.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pourtant, beaucoup de Japonais le gardent chaque hiver.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et moi ? J'en ai maintenant toujours un dans mon sac.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu porterais un masque quand tu es enrhumé ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}

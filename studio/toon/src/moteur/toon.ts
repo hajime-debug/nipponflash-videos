@@ -19,6 +19,7 @@ export type Outfit = {
   sash?: string; sword?: boolean; moustache?: string; skin?: string; head?: number; cap?: string; hair?: string; dress?: string;
   build?: Build; glasses?: boolean; tie?: string; shirt?: string; sleeve?: string; sideHair?: string; stripes?: string; bushy?: string;
   /** NipponFlash : cheveux longs (couleur) dessinés derrière la tête, jusqu'aux épaules */ longHair?: string;
+  /** NipponFlash : masque sanitaire (couleur) sur le bas du visage */ mask?: string;
 };
 type P2 = [number, number];
 
@@ -364,6 +365,7 @@ const faceSide = (p: Pen, hx: number, hy: number, W: number, expr: Expr, lid: nu
   if (expr === "nervous") p.ell(hx - 30 * u, hy - 24 * u, 3 * u, 5 * u, "#9fd4ff", 2 * u);
 };
 
+const hy0 = (hc: number, u: number, d: number) => hc + d * u;
 // ---------------- hats ----------------
 const BONNET = "#e9cf8f", BONNET_BRIM = "#d6b46a";
 /** parts of a hat that sit behind the head (bonnet) */
@@ -673,6 +675,10 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
   hatOn(p, o, hp, H, 300, hc, light, seed, facing, false);
   const brim = !!o.hat && o.hat !== "hair" && o.hat !== "bonnet" && o.hat !== "cap";
   faceFront(p, 300, hc, W, expr, facing, look, lid, brim, skin, o.moustache, o.build === "stout");
+  if (o.mask) { const u = W / 100, mx = 300 + 7 * u * facing, my = hc + 19 * u;
+    p.poly([[mx - 30 * u, my - 10 * u], [mx + 30 * u, my - 10 * u], [mx + 27 * u, my + 9 * u], [mx, my + 15 * u], [mx - 27 * u, my + 9 * u]], o.mask, 3 * u);
+    for (const k of [-3, 3]) p.stroke([[mx - 24 * u, my + k * u], [mx + 24 * u, my + k * u]], 1.6 * u, "#c9ccd6");
+    for (const sd of [-1, 1]) p.stroke([[mx + sd * 30 * u, my - 9 * u], [mx + sd * 44 * u, my - 14 * u]], 2 * u); }
   p.rot = null;
 };
 
@@ -802,6 +808,8 @@ export const bodySide = (p: Pen, o: Outfit, opts: SideOpts) => {
   hatOn(p, o, hp, H, hx, hc, light, seed, 1, true);
   const brim = !!o.hat && o.hat !== "hair" && o.hat !== "bonnet" && o.hat !== "cap";
   faceSide(p, hx, hc, W, expr, lid, brim, skin, o.moustache, o.build === "stout");
+  if (o.mask) { const u = W / 100; p.poly([[hx + 14 * u, hy0(hc, u, -5)], [hx + 49 * u, hy0(hc, u, 2)], [hx + 46 * u, hy0(hc, u, 24)], [hx + 24 * u, hy0(hc, u, 30)], [hx + 12 * u, hy0(hc, u, 22)]], o.mask, 3 * u);
+    p.stroke([[hx + 14 * u, hc - 4 * u], [hx - 18 * u, hc - 10 * u]], 2 * u); }
   p.rot = null;
 };
 

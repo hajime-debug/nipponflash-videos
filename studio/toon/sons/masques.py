@@ -1,0 +1,31 @@
+# Son de « masques » : voix OmniVoice + musique procédurale + bruitages synthétisés (toon/scripts/sons.py), calés sur les mots.
+import sys, os, json
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+from sons import *
+N = "masques"; H = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+W = json.load(open(f"{H}/src/shorts/{N}-words.json")); duree = W[-1]["b"] + 1.4
+s = Short(N, f"{H}/src/shorts/{N}-words.json", duree)
+s.musique(f"{H}/../build_{N}/music.wav")
+say = s.say
+s.bruit(say("Pourquoi") - 0.05, pop(900, .4))
+s.bruit(say("Ce matin") - 0.1, souffle(.3, 600, 2600, .35))
+for k in range(3): s.bruit(say("Masque", 2 + k), pop(1000 + 200 * k, .4))
+s.bruit(say("sauf moi") + 0.1, wah(((311, .2), (294, .2), (262, .6)), .3))
+s.bruit(say("chatouiller") + 0.1, bop(500, .12, 1.6, .35))
+s.bruit(say("Atchoum") + 0.05, choc(.8, .4)); s.bruit(say("Atchoum") + 0.05, scie(.45, .35))
+s.coupe_musique(say("Silence") - 0.05, say("Deuxième") - 0.1)
+s.bruit(say("recule") + 0.1, pas(.3)); s.bruit(say("recule") + 0.35, pas(.3))
+s.bruit(say("Deuxième") - 0.1, souffle(.3, 600, 2600, .35))
+s.bruit(say("Atchoum", 2) + 0.05, choc(.7, .35))
+s.bruit(say("Encore raté") + 0.1, wah(((311, .2), (294, .2), (262, .6)), .3))
+s.coupe_musique(say("Une dame") - 0.05, say("À la station") - 0.1)
+s.bruit(say("dame") + 0.4, gong(.35))
+s.bruit(say("konbini") - 0.05, cloche(1318, .25, .3)); s.bruit(say("konbini") + 0.25, cloche(1568, .25, .3))
+s.bruit(say("Un paquet") + 0.1, etincelles(.5, .18))
+s.bruit(say("Je l'enfile") + 0.1, pousse(.5))
+s.bruit(say("En fait") - 0.05, tampon())
+for m in ("Quand on", "Cette habitude", "En hiver", "printemps", "Certains", "Depuis mars"): s.bruit(say(m) - 0.05, pop(1100, .35))
+s.bruit(say("sac") + 0.1, tampon())
+s.bruit(say("Et toi") - 0.05, pop(1000, .5)); s.bruit(say("Et toi") + 0.15, pop(1200, .5)); s.bruit(say("Et toi") + 0.3, pop(1400, .5))
+s.bruit(say("Abonne-toi") + 0.1, etincelles(.8, .22))
+s.mixe(mus_db=-12)

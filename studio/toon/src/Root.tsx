@@ -6,6 +6,7 @@ import { Short } from "./moteur/engine";
 import { EXEMPLE } from "./shorts/exemple";
 import { TESTYUKI } from "./shorts/testyuki";
 import { TROISERREURS } from "./shorts/troiserreurs";
+import { MASQUES } from "./shorts/masques";
 import { COMBIEN } from "./shorts/combien";
 import { REVERENCE } from "./shorts/reverence";
 import { SUMIMASEN } from "./shorts/sumimasen";
@@ -21,4 +22,4 @@ import { NOELJAPON } from "./shorts/noeljapon";
 import { SUPERSTITIONS } from "./shorts/superstitions";
 
 const C = (d: any) => <Composition key={d.id} id={d.id} component={() => <Short d={d} />} durationInFrames={d.frames} fps={30} width={1080} height={1920} />;
-export const RemotionRoot: React.FC = () => <>{[EXEMPLE, TESTYUKI, TROISERREURS, REVERENCE, OMIYAGE, OSHIYA_SHORT, COMBIEN, FILEATTENTE, KOTATSU, SUMIMASEN, GARES, OSHAKU, NOELJAPON, OMIKUJI, SUPERSTITIONS, NENGAJO].map(C)}</>;
+export const RemotionRoot: React.FC = () => <>{[EXEMPLE, TESTYUKI, TROISERREURS, REVERENCE, OMIYAGE, OSHIYA_SHORT, COMBIEN, FILEATTENTE, KOTATSU, SUMIMASEN, GARES, OSHAKU, NOELJAPON, OMIKUJI, SUPERSTITIONS, NENGAJO, MASQUES].map(C)}</>;
