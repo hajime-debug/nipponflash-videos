@@ -1188,6 +1188,26 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=VUf1bIbSV-s",
    "publishAt": "2026-12-19T16:00:00+01:00"
+  },
+  "2026-12-20": {
+   "video": "osoji",
+   "file": "videos/osoji.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 80.6,
+   "themes": [
+    "ōsōji : le grand ménage de l'année se fait fin décembre (pas au printemps), pour accueillir le dieu de la nouvelle année"
+   ],
+   "postId": "9f7c0b7e-60a0-4d76-be0c-e10f1507cbdb",
+   "publicationIds": {
+    "tiktok": "4810aa06-472f-4c1b-96f6-fe11d4ca8ed1",
+    "youtube": "93a77041-5757-48c5-9767-dcff2911e16a"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=Bz_UBvkma9g",
+   "publishAt": "2026-12-20T16:00:00+01:00"
   }
  }
 }
