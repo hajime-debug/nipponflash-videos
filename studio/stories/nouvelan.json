@@ -1,0 +1,124 @@
+{
+ "name": "nouvelan",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Au Japon, un seul poisson a coûté plus cher qu'une maison.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais d'abord, devine trois prix du Nouvel An avec moi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Prix numéro un. Le premier janvier, tout le monde va au sanctuaire.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ça s'appelle hatsumode. Et on y jette une pièce.",
+   "say": "Ça s'appelle hatsoumodé. Et on y jette une pièce.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors, combien on donne ? Réponds dans ta tête.",
+   "voice": "narr"
+  },
+  {
+   "text": "Souvent… cinq yens. Même pas trois centimes !",
+   "say": "Souvent… cinq yènes. Même pas trois centimes !",
+   "voice": "narr"
+  },
+  {
+   "text": "Pourquoi si peu ? Cinq yens, ça se dit go-en.",
+   "say": "Pourquoi si peu ? Cinq yènes, ça se dit go-enne.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et go-en veut aussi dire « lien ». Un jeu de mots porte-bonheur !",
+   "say": "Et go-enne veut aussi dire lien. Un jeu de mots porte-bonheur !",
+   "voice": "narr"
+  },
+  {
+   "text": "Prix numéro deux. Le repas du Nouvel An.",
+   "voice": "narr"
+  },
+  {
+   "text": "Des boîtes empilées, pleines de petits plats.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ça s'appelle l'osechi. Chaque plat porte un vœu.",
+   "say": "Ça s'appelle l'ossétchi. Chaque plat porte un vœu.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les crevettes, pour vivre très vieux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les œufs de hareng, pour avoir beaucoup d'enfants.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tu dirais combien, pour une boîte ?",
+   "voice": "narr"
+  },
+  {
+   "text": "En moyenne, presque 30 000 yens.",
+   "say": "En moyenne, presque trente mille yènes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Environ cent soixante euros. Et le prix grimpe encore !",
+   "voice": "narr"
+  },
+  {
+   "text": "Prix numéro trois. Un seul poisson. Un thon rouge.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le tout premier vendu de l'année, au marché de Toyosu.",
+   "say": "Le tout premier vendu de l'année, au marché de Toyossou.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors ? Mille euros ? Dix mille euros ?",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait… le 5 janvier 2026, le marteau tombe.",
+   "say": "En fait… le cinq janvier deux mille vingt-six, le marteau tombe.",
+   "voice": "narr"
+  },
+  {
+   "text": "510 millions de yens. Pour un seul thon !",
+   "say": "Cinq cent dix millions de yènes. Pour un seul thon !",
+   "voice": "narr"
+  },
+  {
+   "text": "Près de trois millions d'euros. Un record absolu !",
+   "voice": "narr"
+  },
+  {
+   "text": "Pourquoi ? C'est le premier thon de l'année. Il porte bonheur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et la chaîne de sushis qui l'achète gagne une pub géante.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, je garde mes cinq yens. Pour le lien !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu avais deviné lequel ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}

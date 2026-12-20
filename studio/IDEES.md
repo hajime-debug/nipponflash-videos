@@ -40,7 +40,7 @@
 - ~~Hôtels capsules~~ fait (combien, prix, 2026-12-14) ; fait aussi : ~~melons de Yubari à 5,8 M de yens (enchères 2026)~~
 - ~~Ekiben : bentos des gares~~ fait (gares, liste, 2026-12-16) ; faits aussi : ~~certificat de retard~~, ~~tampons de gare (eki stamp)~~ ; reste : mélodies de départ (beaucoup supprimées par JR East en 2025, vérifier)
 - Hôtels avec robots, cafés à chats ou à hiboux
-- Saisons : ~~kotatsu en hiver~~ fait (kotatsu, histoire, 2026-12-15) ; ~~Noël au Japon (KFC depuis 1974, 25 déc. non férié, soirée du 24 en amoureux)~~ et ~~cloche du Nouvel An (joya no kane, 108 coups)~~ faits (noeljapon, vrai/faux, 2026-12-17) ; reste : osechi, hatsumode, otoshidama (nengajō fait en tuto 16h, 19/12) (enveloppes d'argent), gâteau de Noël aux fraises, Setsubun (lancer de haricots)
+- Saisons : ~~kotatsu en hiver~~ fait (kotatsu, histoire, 2026-12-15) ; ~~Noël au Japon (KFC depuis 1974, 25 déc. non férié, soirée du 24 en amoureux)~~ et ~~cloche du Nouvel An (joya no kane, 108 coups)~~ faits (noeljapon, vrai/faux, 2026-12-17) ; ~~osechi (≈ 29 300 yens), hatsumode (offrande de 5 yens, go-en), 1er thon de l'année (510 M de yens, 2026)~~ faits (nouvelan, prix, 2026-12-20) ; reste : otoshidama (enveloppes d'argent ; nengajō fait en tuto 16h, 19/12), gâteau de Noël aux fraises, Setsubun (lancer de haricots), fukubukuro (sacs surprises)
 
 ## Tuto absurde 16h (format « si tu… la plupart des gens… mais c'est une erreur, 3 étapes », fin qui boucle)
 - ~~Révérences (ojigi) : guerre des révérences~~ (reverence, 12/12)
