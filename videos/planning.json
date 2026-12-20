@@ -317,6 +317,28 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=yERRCI7Vi7w",
    "note": "voix vidIQ de la semaine 2026-W51 non faite : solde vidIQ 13 crédits (< 60), renouvellement le 2026-12-29"
+  },
+  "2026-12-20": {
+   "video": "nouvelan",
+   "file": "videos/nouvelan.mp4",
+   "format": "prix",
+   "engine": "toon",
+   "voice": "omnivoice (narr), pauses 0.22 s + accélérée x1.09 (atempo) pour tenir 80 s ; voix vidIQ de la semaine 2026-W51 non faite : solde vidIQ 8 crédits (< 60)",
+   "duree": 80.0,
+   "themes": [
+    "Nouvel An",
+    "hatsumode : offrande de 5 yens (go-en = lien)",
+    "osechi ≈ 29 300 yens (Teikoku Databank)",
+    "1er thon de l'année à Toyosu : 510 M de yens (5 janv. 2026)"
+   ],
+   "postId": "fb6f43df-e918-49e9-bde1-a87c4b3858a6",
+   "publicationIds": {
+    "tiktok": "e8ef8915-8df8-4aa3-b4a5-991eee944656",
+    "youtube": "21243073-2939-4ac9-aaa8-8aeefcc74bd5"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=Wp1IInG7O8c"
   }
  },
  "vidiqVoiceWeeks": {
