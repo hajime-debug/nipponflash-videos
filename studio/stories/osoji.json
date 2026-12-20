@@ -1,0 +1,117 @@
+{
+ "name": "osoji",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si tu veux faire le grand ménage au Japon…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens attendent le printemps.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les fenêtres ouvertes, les oiseaux qui chantent.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au printemps, au Japon, c'est déjà trop tard.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ici, le grand ménage se fait fin décembre : l'ōsōji.",
+   "say": "Ici, le grand ménage se fait fin décembre : l'ôsôdji.",
+   "voice": "narr"
+  },
+  {
+   "text": "Maisons, bureaux, écoles : tout le monde frotte.",
+   "voice": "narr"
+  },
+  {
+   "text": "Même les enfants nettoient leur classe.",
+   "voice": "narr"
+  },
+  {
+   "text": "On accueille le dieu de la nouvelle année dans une maison propre.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, nettoie toute ta maison.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les vitres. Le frigo. Derrière le canapé.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tu retrouves une chaussette perdue depuis trois ans.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ta maison brille. Ta mère pleure de joie.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, nettoie aussi chez les voisins.",
+   "voice": "narr"
+  },
+  {
+   "text": "Leur salon. Leur balcon. Leur chat.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le chat n'est pas d'accord.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il ressort quand même tout propre.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, nettoie tout le Japon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les rues. Les trains. Les temples.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tu astiques le mont Fuji avec une éponge.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il te faut un escabeau. Un très, très grand escabeau.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le 31 décembre, le dieu de la nouvelle année arrive.",
+   "say": "Le trente et un décembre, le dieu de la nouvelle année arrive.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tout brille tellement qu'il met des lunettes de soleil.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu t'arrêtes à quelle étape ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}

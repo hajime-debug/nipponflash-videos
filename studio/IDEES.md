@@ -51,3 +51,4 @@
 - ~~Verser à boire (oshaku) : ne jamais se servir soi-même, tout le Japon tient une bouteille~~ (oshaku, 17/12)
 - ~~Omikuji : le mauvais présage (凶) s'attache au sanctuaire, tout le Japon emballé comme un cadeau~~ (omikuji, 18/12)
 - ~~Nengajō : cartes du Nouvel An postées avant le 25/12, livrées toutes le 1er janvier ; une carte par habitant, la boîte aux lettres explose~~ (nengajo, 19/12)
+- ~~Ōsōji : le grand ménage se fait fin décembre (pas au printemps) pour accueillir le dieu de l'année ; chez les voisins, le chat, le mont Fuji astiqué~~ (osoji, 20/12)
