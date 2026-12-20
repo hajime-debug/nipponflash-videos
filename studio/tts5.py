@@ -24,6 +24,7 @@ VOICES = {   # voix du studio -> (extrait de référence | "pocket:<voix>", pitc
     "old": ("narr", 0.92, ""),
     "deep": ("deep", 1.0, ""),
     "mid": ("deep", 1.06, ""),
+    "boy": ("deep", 1.14, ""),   # garçon de 14 ans (Hiro, ecolenuit3)
     "robot": ("deep", 1.0, ",aecho=0.8:0.6:12:0.5"),
     "mechant": ("mechant", 1.0, ""),
     "creepy": ("mechant", 0.95, ",aecho=0.8:0.7:60:0.4"),
