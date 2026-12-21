@@ -1,0 +1,119 @@
+{
+ "name": "gateaunoel",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si tu veux un gâteau de Noël au Japon…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens pensent à la bûche au chocolat.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, le gâteau de Noël, c'est le shortcake.",
+   "say": "Au Japon, le gâteau de Noël, c'est le chorte-kéïk.",
+   "voice": "narr"
+  },
+  {
+   "text": "Une génoise, de la crème fouettée, des fraises.",
+   "voice": "narr"
+  },
+  {
+   "text": "Blanc et rouge, comme le Père Noël.",
+   "voice": "narr"
+  },
+  {
+   "text": "On le mange le soir du 24 décembre.",
+   "say": "On le mange le soir du vingt-quatre décembre.",
+   "voice": "narr"
+  },
+  {
+   "text": "En famille, ou en amoureux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et il faut le réserver des semaines à l'avance.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le 24 au soir, les vitrines sont vides.",
+   "say": "Le vingt-quatre au soir, les vitrines sont vides.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, réserve ton gâteau.",
+   "voice": "narr"
+  },
+  {
+   "text": "En octobre. Non. En juillet.",
+   "voice": "narr"
+  },
+  {
+   "text": "La pâtissière te donne le ticket numéro un.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tu dors avec, sous ton oreiller.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, ajoute des fraises.",
+   "voice": "narr"
+  },
+  {
+   "text": "Une fraise. Dix fraises. Mille fraises.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ton gâteau est plus grand que ta cuisine.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tes voisins viennent goûter par la fenêtre.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, fais un gâteau pour tout le Japon.",
+   "voice": "narr"
+  },
+  {
+   "text": "La crème recouvre Tokyo comme de la neige.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le mont Fuji porte une fraise géante au sommet.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le 24 décembre, tout le Japon prend une cuillère.",
+   "say": "Le vingt-quatre décembre, tout le Japon prend une cuillère.",
+   "voice": "narr"
+  },
+  {
+   "text": "Trois secondes plus tard, il ne reste plus une miette.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu en manges combien de parts ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}
