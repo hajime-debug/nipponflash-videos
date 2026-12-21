@@ -1,0 +1,107 @@
+{
+ "name": "petitdej",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Au Japon, le petit-déjeuner ne ressemble pas du tout au nôtre.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, j'ai testé trois plats du matin. Un vrai choc.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro un. Le chef me sert du riz… et un œuf cru.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pas cuit. Cru. Directement sur le riz chaud.",
+   "voice": "narr"
+  },
+  {
+   "text": "On mélange avec un peu de sauce soja.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ça s'appelle tamago kake gohan.",
+   "say": "Ça s'appelle tamago kaké gohane.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais un œuf cru, ce n'est pas dangereux ?",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, au Japon, les œufs sont lavés et contrôlés.",
+   "voice": "narr"
+  },
+  {
+   "text": "Leur date dit jusqu'à quand on peut les manger crus !",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro deux. Du poisson grillé… à 7 heures du matin.",
+   "say": "Numéro deux. Du poisson grillé… à sept heures du matin.",
+   "voice": "narr"
+  },
+  {
+   "text": "Avec du riz, une soupe miso et des légumes marinés.",
+   "voice": "narr"
+  },
+  {
+   "text": "C'est le petit-déjeuner classique des auberges japonaises.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, je cherchais encore mon croissant.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro trois, le boss final : le natto.",
+   "say": "Numéro trois, le boss final : le nattô.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ce sont des graines de soja fermentées.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je lève mes baguettes… et des fils gluants me suivent !",
+   "voice": "narr"
+  },
+  {
+   "text": "Ça sent fort. Ça colle partout.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le monsieur à côté de moi remue, remue, remue.",
+   "voice": "narr"
+  },
+  {
+   "text": "Un grand gourmet conseillait de le remuer 424 fois !",
+   "say": "Un grand gourmet conseillait de le remuer quatre cent vingt-quatre fois !",
+   "voice": "narr"
+  },
+  {
+   "text": "Plus on remue, plus il devient onctueux, paraît-il.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, j'ai tenu dix tours. Puis j'ai abandonné.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bilan : un œuf cru, un poisson, et des fils partout.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu goûterais lequel ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}

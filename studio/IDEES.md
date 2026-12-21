@@ -30,7 +30,7 @@
 - ~~Le sommet du mont Fuji appartient à un sanctuaire~~ fait (vraioufaux, 2026-12-12)
 - ~~Masques en hiver (politesse quand on est malade, grippe de 1918, pollen, fin de la consigne en mars 2023)~~ fait (masques, histoire, 2026-12-19)
 - ~~Superstitions : nom écrit en rouge, chiffre 4 (shi = mort), dormir la tête au nord (kitamakura)~~ fait (superstitions, jamais, 2026-12-18) ; reste : planter les baguettes dans le riz (déjà évoqué dans baguettes), ne pas couper ses ongles la nuit, 9 (ku = souffrance)
-- Natto au petit-déjeuner
+- ~~Natto au petit-déjeuner~~ fait (petitdej, liste, 2026-12-21 : tamago kake gohan + date des œufs pour manger cru, poisson grillé du ryokan, natto remué 424 fois par Rosanjin)
 - Hanami (cerisiers) et réservation des places
 - ~~Omiyage : rapporter des souvenirs au bureau~~ fait (omiyage, tuto 16h, 2026-12-13)
 - Inemuri déjà fait (train) ; ojigi déjà fait (salut)
