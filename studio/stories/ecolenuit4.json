@@ -1,0 +1,1104 @@
+{
+ "name": "ecolenuit4",
+ "engine": "2d",
+ "music": "suspense",
+ "scenes": [
+  {
+   "set": "classroom",
+   "clock": "23:59",
+   "shadows": 5,
+   "board": "APPEL : 3-Z\\nABSENTS : 1",
+   "dark": true,
+   "text": "Le sifflet approche. J'ai la clé dorée. Ce soir, l'horloge doit sonner… ou on reste ici pour toujours.",
+   "badge": "ÉPISODE 4 – FINAL",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 540,
+     "y": 1950,
+     "scale": 1.2,
+     "act": "hold",
+     "prop": "key",
+     "face": "determined"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.05,
+     1.2
+    ],
+    "y": [
+     1150,
+     1200
+    ]
+   },
+   "fx": [
+    "vignette",
+    "red"
+   ],
+   "sfx": [
+    [
+     "whistle",
+     0.1
+    ],
+    [
+     "heartbeat",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "classroom",
+   "clock": "23:59",
+   "shadows": 5,
+   "board": "APPEL : 3-Z\\nABSENTS : 1",
+   "dark": true,
+   "text": "Précédemment : j'ai libéré Ken. Mais Hiro refuse de partir sans les autres : seule l'horloge du clocher peut finir la journée.",
+   "actors": [
+    {
+     "id": "ken",
+     "style": "ken",
+     "x": 760,
+     "y": 1850,
+     "scale": 0.95,
+     "act": "idle",
+     "face": "scared",
+     "flip": true
+    },
+    {
+     "id": "hiro",
+     "style": "hiro",
+     "x": 330,
+     "y": 1900,
+     "scale": 0.9,
+     "act": "sit",
+     "face": "sad"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": []
+  },
+  {
+   "set": "classroom",
+   "clock": "23:59",
+   "shadows": 5,
+   "board": "APPEL : 3-Z\\nABSENTS : 1",
+   "dark": true,
+   "text": "Personne n'a voté… alors je choisis seule : je monte au clocher !",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 540,
+     "y": 1850,
+     "scale": 1.05,
+     "act": "point",
+     "face": "determined"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.05,
+     1.15
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette",
+    {
+     "type": "exclaim",
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "classroom",
+   "clock": "23:59",
+   "shadows": 5,
+   "board": "APPEL : 3-Z\\nABSENTS : 1",
+   "dark": true,
+   "lines": [
+    {
+     "text": "L'escalier du clocher est au bout du couloir. Marche au bord des marches : le bois ne grince pas.",
+     "voice": "oldman",
+     "who": "M. Tanabe",
+     "by": "gardien"
+    }
+   ],
+   "actors": [
+    {
+     "id": "gardien",
+     "style": "gardien",
+     "x": 720,
+     "y": 1800,
+     "scale": 1.0,
+     "act": "talk",
+     "face": "determined",
+     "flip": true
+    },
+    {
+     "id": "ken",
+     "style": "ken",
+     "x": 330,
+     "y": 1850,
+     "scale": 0.95,
+     "act": "idle",
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": []
+  },
+  {
+   "set": "school_corridor",
+   "plates": [
+    "3-Z",
+    "3-B"
+   ],
+   "redPlate": 0,
+   "lampsOff": true,
+   "dark": true,
+   "text": "Je marche lentement. Cette fois, je ne cours pas.",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 420,
+     "y": 1860,
+     "scale": 0.95,
+     "act": "walk",
+     "to": [
+      640,
+      1770
+     ],
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "y": [
+     1100,
+     1100
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "school_corridor",
+   "plates": [
+    "3-Z",
+    "3-B"
+   ],
+   "redPlate": 0,
+   "lampsOff": true,
+   "dark": true,
+   "text": "Il passe juste à côté de moi. Je ne respire plus. Il continue sa ronde.",
+   "actors": [
+    {
+     "id": "surv",
+     "style": "surveillant",
+     "x": 700,
+     "y": 1760,
+     "scale": 0.9,
+     "act": "walk",
+     "to": [
+      880,
+      1700
+     ],
+     "prop": "whistle",
+     "face": "angry"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 300,
+     "y": 1880,
+     "scale": 0.95,
+     "act": "cower",
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "y": [
+     1100,
+     1100
+    ]
+   },
+   "fx": [
+    "vignette",
+    "red"
+   ],
+   "sfx": [
+    [
+     "whistle",
+     0.2
+    ],
+    [
+     "heartbeat",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "belfry",
+   "clock": "23:59",
+   "dark": true,
+   "text": "La porte du clocher. La clé dorée entre parfaitement. Clic.",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 540,
+     "y": 1900,
+     "scale": 1.1,
+     "act": "hold",
+     "prop": "key",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "click",
+     0.6
+    ],
+    [
+     "creak",
+     0.8
+    ]
+   ]
+  },
+  {
+   "set": "belfry",
+   "clock": "23:59",
+   "dark": true,
+   "text": "Je monte au bord des marches. Pas un seul grincement.",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 140,
+     "y": 1700,
+     "scale": 0.95,
+     "act": "walk",
+     "to": [
+      300,
+      1780
+     ],
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "step",
+     0.3
+    ],
+    [
+     "step",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "belfry",
+   "clock": "23:59",
+   "text": "En haut, derrière la grande horloge, une serrure gravée d'une horloge. Comme ma clé !",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 560,
+     "y": 1880,
+     "scale": 1.0,
+     "act": "point",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.15
+    ],
+    "x": [
+     540,
+     560
+    ],
+    "y": [
+     900,
+     1050
+    ]
+   },
+   "fx": [
+    "vignette",
+    {
+     "type": "exclaim",
+     "at": 0.6
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "belfry",
+   "clock": "23:59",
+   "text": "Je tourne la clé. Les engrenages grincent. Crrr… Beaucoup trop fort !",
+   "turning": true,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 560,
+     "y": 1880,
+     "scale": 1.0,
+     "act": "hold",
+     "prop": "key",
+     "face": "shock"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.05,
+     1.2
+    ],
+    "y": [
+     1100,
+     1100
+    ]
+   },
+   "fx": [
+    "vignette",
+    "shake"
+   ],
+   "sfx": [
+    [
+     "creak",
+     0.3
+    ],
+    [
+     "creak",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "school_corridor",
+   "plates": [
+    "3-Z",
+    "3-B"
+   ],
+   "redPlate": 0,
+   "lampsOff": true,
+   "dark": true,
+   "far": true,
+   "lines": [
+    {
+     "text": "Quelqu'un… touche à mon horloge.",
+     "voice": "mechant",
+     "who": "Le Surveillant"
+    }
+   ],
+   "actors": [],
+   "cam": {
+    "z": [
+     1.0,
+     1.4
+    ],
+    "y": [
+     1000,
+     900
+    ]
+   },
+   "fx": [
+    "vignette",
+    "red"
+   ],
+   "sfx": [
+    [
+     "whistle",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "belfry",
+   "clock": "23:59",
+   "dark": true,
+   "turning": true,
+   "text": "Le sifflet monte l'escalier. Il me reste huit tours !",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 560,
+     "y": 2150,
+     "scale": 1.5,
+     "act": "cower",
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "y": [
+     1250,
+     1300
+    ]
+   },
+   "fx": [
+    "vignette",
+    "red",
+    "shake"
+   ],
+   "sfx": [
+    [
+     "whistle",
+     0.15
+    ],
+    [
+     "step",
+     0.4
+    ],
+    [
+     "step",
+     0.6
+    ],
+    [
+     "heartbeat",
+     0.8
+    ]
+   ]
+  },
+  {
+   "set": "school_corridor",
+   "plates": [
+    "3-Z",
+    "3-B"
+   ],
+   "redPlate": 0,
+   "lampsOff": true,
+   "dark": true,
+   "lines": [
+    {
+     "text": "Surveillant ! C'est moi, Tanabe ! En quatre-vingt-sept, je me suis sauvé. C'est moi que vous cherchez !",
+     "voice": "oldman",
+     "who": "M. Tanabe",
+     "by": "gardien"
+    }
+   ],
+   "actors": [
+    {
+     "id": "gardien",
+     "style": "gardien",
+     "x": 540,
+     "y": 1830,
+     "scale": 1.05,
+     "act": "shock",
+     "face": "determined"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "y": [
+     1100,
+     1100
+    ]
+   },
+   "fx": [
+    "vignette",
+    "red"
+   ],
+   "sfx": [
+    [
+     "step",
+     0.2
+    ],
+    [
+     "step",
+     0.35
+    ],
+    [
+     "step",
+     0.5
+    ],
+    [
+     "squeak",
+     0.7
+    ]
+   ]
+  },
+  {
+   "set": "belfry",
+   "clock": "23:59",
+   "turning": true,
+   "text": "Le sifflet redescend. Cette fois, Tanabe ne s'enfuit pas. Je tourne. Dix. Onze. Douze !",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 560,
+     "y": 1880,
+     "scale": 1.0,
+     "act": "hold",
+     "prop": "key",
+     "face": "determined"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.15
+    ],
+    "y": [
+     1100,
+     1100
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "click",
+     0.5
+    ],
+    [
+     "click",
+     0.7
+    ],
+    [
+     "click",
+     0.9
+    ]
+   ]
+  },
+  {
+   "set": "belfry",
+   "clock": "23:59",
+   "clockTo": "00:00",
+   "turning": true,
+   "ring": true,
+   "glow": true,
+   "text": "Les aiguilles avancent. Minuit ! La vraie sonnerie de fin de journée résonne dans tout le collège.",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 560,
+     "y": 1880,
+     "scale": 1.0,
+     "act": "cheer",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "y": [
+     900,
+     1000
+    ]
+   },
+   "fx": [
+    "vignette",
+    {
+     "type": "flash",
+     "at": 0.3
+    }
+   ],
+   "sfx": [
+    [
+     "chime",
+     0.25
+    ],
+    [
+     "bell_far",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "school_corridor",
+   "plates": [
+    "3-Z",
+    "3-B"
+   ],
+   "redPlate": 0,
+   "lampsOff": true,
+   "dark": true,
+   "lines": [
+    {
+     "text": "La journée est finie. Rentrez chez vous.",
+     "voice": "mechant",
+     "who": "Le Surveillant",
+     "by": "surv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "surv",
+     "style": "surveillant",
+     "x": 760,
+     "y": 1780,
+     "scale": 0.95,
+     "act": "talk",
+     "prop": "whistle",
+     "face": "neutral",
+     "flip": true
+    },
+    {
+     "id": "gardien",
+     "style": "gardien",
+     "x": 330,
+     "y": 1850,
+     "scale": 1.0,
+     "act": "cower",
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "y": [
+     1250,
+     1250
+    ]
+   },
+   "fx": [
+    "vignette",
+    {
+     "type": "flash",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    [
+     "whistle",
+     0.05
+    ]
+   ]
+  },
+  {
+   "set": "school_corridor",
+   "plates": [
+    "3-Z",
+    "3-B"
+   ],
+   "redPlate": 0,
+   "lampsOff": true,
+   "dark": true,
+   "text": "Ce n'était pas un monstre : juste un surveillant bloqué dans la nuit de l'orage, qui refaisait sa ronde depuis trente-neuf ans.",
+   "actors": [
+    {
+     "id": "surv",
+     "style": "surveillant",
+     "x": 540,
+     "y": 1800,
+     "scale": 1.0,
+     "act": "nod",
+     "face": "sad"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "y": [
+     1100,
+     1100
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "bell_far",
+     0.4
+    ]
+   ]
+  },
+  {
+   "set": "school_corridor",
+   "plates": [
+    "3-Z",
+    "3-B"
+   ],
+   "redPlate": 0,
+   "lampsOff": true,
+   "dark": true,
+   "text": "Il salue Tanabe… et disparaît. Sa ronde est finie.",
+   "actors": [
+    {
+     "id": "gardien",
+     "style": "gardien",
+     "x": 540,
+     "y": 1850,
+     "scale": 1.0,
+     "act": "idle",
+     "face": "surprised"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "y": [
+     1100,
+     1100
+    ]
+   },
+   "fx": [
+    {
+     "type": "flash",
+     "at": 0.2
+    },
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.25
+    ]
+   ]
+  },
+  {
+   "set": "classroom",
+   "clock": "00:01",
+   "shadows": 0,
+   "board": "FIN DE LA\\nJOURNÉE",
+   "text": "Dans la trois-Z, les ombres redeviennent des élèves, perdus pendant ses rondes. Ils rentrent enfin chez eux.",
+   "actors": [
+    {
+     "id": "hiro",
+     "style": "hiro",
+     "x": 330,
+     "y": 1880,
+     "scale": 0.9,
+     "act": "idle",
+     "face": "happy"
+    },
+    {
+     "id": "ken",
+     "style": "ken",
+     "x": 760,
+     "y": 1850,
+     "scale": 0.95,
+     "act": "cheer",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette",
+    {
+     "type": "confetti",
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "classroom",
+   "clock": "00:01",
+   "shadows": 0,
+   "board": "FIN DE LA\\nJOURNÉE",
+   "lines": [
+    {
+     "text": "Tu es revenu, Tanabe. Cette fois, on rentre ensemble.",
+     "voice": "boy",
+     "who": "Hiro",
+     "by": "hiro"
+    },
+    {
+     "text": "Ensemble, Hiro. Promis.",
+     "voice": "oldman",
+     "who": "M. Tanabe",
+     "by": "gardien"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hiro",
+     "style": "hiro",
+     "x": 330,
+     "y": 1880,
+     "scale": 0.9,
+     "act": "talk",
+     "face": "happy"
+    },
+    {
+     "id": "gardien",
+     "style": "gardien",
+     "x": 740,
+     "y": 1800,
+     "scale": 1.0,
+     "act": "cry",
+     "face": "cry",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": []
+  },
+  {
+   "set": "school_ext",
+   "dawn": true,
+   "gateOpen": true,
+   "clock": "07:30",
+   "text": "Le lendemain, l'horloge marchait. Hiro a repris la troisième, trente-neuf ans en retard. Chaque soir, Tanabe l'attend au portail.",
+   "actors": [
+    {
+     "id": "hiro",
+     "style": "hiro",
+     "x": 380,
+     "y": 1880,
+     "scale": 0.85,
+     "act": "wave",
+     "face": "happy"
+    },
+    {
+     "id": "gardien",
+     "style": "gardien",
+     "x": 700,
+     "y": 1860,
+     "scale": 0.95,
+     "act": "wave",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.05
+    ],
+    "y": [
+     1100,
+     1150
+    ]
+   },
+   "fx": [],
+   "sfx": [
+    [
+     "chime",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "school_ext",
+   "dawn": true,
+   "gateOpen": true,
+   "clock": "07:31",
+   "lines": [
+    {
+     "text": "Ken ne quitte plus ses chaussons.",
+     "voice": "narr",
+     "who": "Yuki"
+    },
+    {
+     "text": "Et mon téléphone ? Sur mon pupitre, depuis le début.",
+     "voice": "narr",
+     "who": "Yuki",
+     "by": "yuki"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ken",
+     "style": "ken",
+     "x": 330,
+     "y": 1880,
+     "scale": 0.9,
+     "act": "idle",
+     "prop": "slippers",
+     "face": "happy"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 720,
+     "y": 1880,
+     "scale": 0.95,
+     "act": "phone",
+     "prop": "phone",
+     "face": "laugh",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.06
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [],
+   "sfx": [
+    [
+     "ding",
+     0.8
+    ]
+   ]
+  },
+  {
+   "set": "school_ext",
+   "dawn": true,
+   "gateOpen": true,
+   "clock": "07:32",
+   "text": "Fin de l'histoire ! Demain : une nouvelle histoire. Laquelle ? Réponds un, deux ou trois en commentaire, ou propose ta propre idée. Abonne-toi !",
+   "choices": [
+    "L'île du typhon",
+    "Le village oublié",
+    "Perdus dans la neige"
+   ],
+   "choices_at": 0.04,
+   "choices_cta": "RÉPONDS 1, 2 OU 3 !",
+   "countdown": 3,
+   "hold": 3.2,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 540,
+     "y": 2620,
+     "scale": 1.4,
+     "act": "wave",
+     "face": "happy"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.04
+    ]
+   },
+   "fx": [],
+   "sfx": [
+    [
+     "tick",
+     0.75
+    ]
+   ]
+  }
+ ]
+}

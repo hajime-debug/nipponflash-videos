@@ -604,6 +604,46 @@ defSet('school_ext', (g, sc) => { // collège japonais la nuit vu depuis le port
   return (t) => { wins.forEach((w, i) => w.setAttribute('fill', sc.flicker && rnd(Math.floor(t * 8) + i) > 0.8 ? '#6a5a3a' : '#ffd98a')); };
 });
 
+defSet('belfry', (g, sc) => { // intérieur du clocher (ecolenuit4) : dos du grand cadran vitré (sc.clock 'HH:MM' ; sc.clockTo : les aiguilles avancent jusqu'à cette heure pendant la scène), mécanisme à engrenages avec serrure (sc.keyhole ; sc.turning : les roues tournent), cloche en haut à droite (sc.ring : elle se balance), escalier en bois à gauche, sc.glow : lumière dorée, sc.dark
+  R(g, -400, -200, 1900, 1700, '#3b2a20', { stroke: 'none' });
+  for (let x = -380; x < 1500; x += 120) R(g, x, -200, 6, 1520, '#2e2018', { stroke: 'none' });
+  // grand cadran vu de dos (verre éclairé par la lune)
+  el('circle', { cx: 540, cy: 470, r: 420, fill: 'url(#lampglow)', opacity: 0.45 }, g);
+  el('circle', W({ cx: 540, cy: 470, r: 320, fill: '#c9d6e8', 'stroke-width': 14 }), g); el('circle', { cx: 540, cy: 470, r: 290, fill: 'none', stroke: '#8a98ad', 'stroke-width': 4 }, g);
+  for (let k = 0; k < 12; k++) el('line', { x1: 540 + 255 * Math.sin(k * Math.PI / 6), y1: 470 - 255 * Math.cos(k * Math.PI / 6), x2: 540 + 290 * Math.sin(k * Math.PI / 6), y2: 470 - 290 * Math.cos(k * Math.PI / 6), stroke: '#2b1e16', 'stroke-width': 10 }, g);
+  const hands = el('g', {}, g); el('circle', W({ cx: 540, cy: 470, r: 22, fill: '#2b1e16' }), g);
+  const hm = s => { const [h, m] = (s || '23:59').split(':').map(Number); return (h % 24) * 60 + m; };
+  const m0 = hm(sc.clock); let m1 = sc.clockTo ? hm(sc.clockTo) : m0; if (m1 < m0) m1 += 1440;
+  const drawHands = mins => { hands.innerHTML = ''; clockHands(hands, 540, 470, 320, `${Math.floor(mins / 60) % 24}:${Math.round(mins % 60)}`, 2.2); };
+  drawHands(m0);
+  // poutre + cloche
+  R(g, 760, -40, 700, 50, '#5a3a24', { 'stroke-width': 8 });
+  const bell = el('g', { transform: 'translate(1000,10)' }, g);
+  el('path', W({ d: 'M-20 0 L-20 30 Q-110 60 -120 220 L120 220 Q110 60 20 30 L20 0 Z', fill: '#c8952e', 'stroke-width': 8 }), bell); el('circle', W({ cx: 0, cy: 235, r: 22, fill: '#8a6420', 'stroke-width': 6 }), bell);
+  // mécanisme : deux roues dentées et un boîtier avec serrure
+  const gear = (cx, cy, r, n) => { const gg = el('g', { transform: `translate(${cx},${cy})` }, g); const inner = el('g', {}, gg);
+    for (let i = 0; i < n; i++) R(inner, -14, -r - 22, 28, 34, '#9b7a3c', { 'stroke-width': 5, transform: `rotate(${i * 360 / n})` });
+    el('circle', W({ cx: 0, cy: 0, r, fill: '#b48f45', 'stroke-width': 8 }), inner); el('circle', W({ cx: 0, cy: 0, r: r * 0.25, fill: '#5a3a24', 'stroke-width': 6 }), inner);
+    for (let i = 0; i < 4; i++) el('line', { x1: 0, y1: 0, x2: r * 0.85 * Math.cos(i * Math.PI / 2), y2: r * 0.85 * Math.sin(i * Math.PI / 2), stroke: '#2b1e16', 'stroke-width': 7 }, inner); return inner; };
+  const g1 = gear(290, 1060, 120, 12), g2 = gear(500, 1180, 80, 9);
+  R(g, 640, 980, 300, 340, '#6b4a2e', { 'stroke-width': 9 }); R(g, 665, 1005, 250, 290, '#7d5836', { 'stroke-width': 5 });
+  if (sc.keyhole !== false) { const kh = el('g', { transform: 'translate(790,1130)' }, g); el('circle', W({ cx: 0, cy: 0, r: 52, fill: '#d4a017', 'stroke-width': 6 }), kh);
+    el('circle', { cx: 0, cy: -10, r: 14, fill: '#1a120c' }, kh); el('path', { d: 'M-8 -2 L8 -2 L12 26 L-12 26 Z', fill: '#1a120c' }, kh); }
+  // escalier en bois à gauche
+  for (let i = 0; i < 6; i++) R(g, -400 + i * 40, 1320 - i * 70, 300, 70, i % 2 ? '#6b4a2e' : '#7d5836', { 'stroke-width': 5 });
+  // plancher
+  R(g, -400, 1320, 1900, 900, '#5a3a24', { stroke: 'none' }); for (let y = 1380; y < 2200; y += 90) R(g, -400, y, 1900, 5, '#47301e', { stroke: 'none' });
+  const glow = el('g', { opacity: 0 }, g); el('circle', { cx: 540, cy: 470, r: 700, fill: 'url(#lampglow)' }, glow); R(glow, -400, -200, 1900, 2400, '#ffd98a', { stroke: 'none', opacity: 0.18 });
+  const dust = el('g', {}, g); for (let i = 0; i < 18; i++) el('circle', { cx: rnd(i + 7) * 1080, cy: rnd(i + 70) * 1300, r: 3 + rnd(i + 3) * 4, fill: '#fff6c9', opacity: 0.5 }, dust);
+  if (sc.dark) R(g, -400, -200, 1900, 2400, '#000', { stroke: 'none', opacity: 0.4 });
+  return (t, D) => { const p = clamp(t / Math.max(0.1, D * 0.8));
+    if (sc.clockTo) drawHands(m0 + (m1 - m0) * p);
+    if (sc.turning) { g1.setAttribute('transform', `rotate(${t * 40})`); g2.setAttribute('transform', `rotate(${-t * 60})`); }
+    bell.setAttribute('transform', `translate(1000,10) rotate(${sc.ring ? Math.sin(t * 5) * 18 : 0},0,0)`);
+    glow.setAttribute('opacity', sc.glow ? 0.6 + Math.sin(t * 3) * 0.2 : 0);
+    dust.setAttribute('transform', `translate(0,${(t * 12) % 60})`); };
+});
+
 defSet('getabako', (g, sc) => { // entrée de l'école : casiers à chaussures (getabako) en bois, marche d'entrée ; sc.open : un casier ouvert (col, rang) ; sc.dark ; sc.label : étiquette rouge sur le casier ouvert
   R(g, -400, -200, 1900, 1600, '#cfc8b8', { stroke: 'none' });
   for (let s = 0; s < 3; s++) { const ox = -250 + s * 560; R(g, ox, 240, 500, 1080, '#a8714c', { 'stroke-width': 9 });
