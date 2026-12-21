@@ -1291,6 +1291,26 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=Bz_UBvkma9g",
    "publishAt": "2026-12-20T16:00:00+01:00"
+  },
+  "2026-12-21": {
+   "video": "gateaunoel",
+   "file": "videos/gateaunoel.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 76.4,
+   "themes": [
+    "gâteau de Noël au Japon : un shortcake fraises-crème (pas une bûche), mangé le 24 au soir et réservé longtemps à l'avance"
+   ],
+   "postId": "52ceadb5-550f-4d4c-9672-d52d33cb216c",
+   "publicationIds": {
+    "tiktok": "a191b0ab-cac0-49e8-9f1f-6d7d7324c037",
+    "youtube": "3b76a4a4-ea5a-4ff5-88a6-bc012a6b1e0b"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=R6fbXQRQTj4",
+   "publishAt": "2026-12-21T16:00:00+01:00"
   }
  }
 }
