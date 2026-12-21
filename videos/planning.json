@@ -339,6 +339,28 @@
    "tiktok": "scheduled",
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=Wp1IInG7O8c"
+  },
+  "2026-12-21": {
+   "video": "petitdej",
+   "file": "videos/petitdej.mp4",
+   "format": "liste",
+   "engine": "toon",
+   "voice": "omnivoice (narr), pauses 0.32 s ; voix vidIQ de la semaine 2026-W52 reportée : solde vidIQ 8 crédits (< 60)",
+   "duree": 77.2,
+   "themes": [
+    "petit-déjeuner japonais",
+    "tamago kake gohan : œufs lavés/contrôlés, date = consommation crue",
+    "poisson grillé + soupe miso (ryokan)",
+    "natto : remué 424 fois selon Rosanjin"
+   ],
+   "postId": "9ba871a4-5b53-49f3-bbbe-fa0d6f0e8c20",
+   "publicationIds": {
+    "tiktok": "36b86a8f-003f-4c3c-b7f0-872aee6427f9",
+    "youtube": "9e8e0f90-1140-46ba-a266-dbde4556fbf2"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=vnDulviHTSE"
   }
  },
  "vidiqVoiceWeeks": {
