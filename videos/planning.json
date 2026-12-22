@@ -361,6 +361,29 @@
    "tiktok": "scheduled",
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=vnDulviHTSE"
+  },
+  "2026-12-22": {
+   "video": "argent",
+   "file": "videos/argent.mp4",
+   "format": "jamais",
+   "engine": "toon",
+   "voice": "omnivoice (narr), pauses 0.32 s ; voix vidIQ de la semaine 2026-W52 toujours reportée : solde vidIQ 8 crédits (< 60)",
+   "duree": 77.0,
+   "themes": [
+    "plateau à monnaie en caisse (ne pas tendre l'argent de la main à la main)",
+    "mariage : billets neufs (shūgi) dans une enveloppe shūgi-bukuro",
+    "montant impair (30 000 yens) : un nombre pair se coupe en deux",
+    "funérailles (kōden) : pas de billets neufs, on plie un billet neuf"
+   ],
+   "postId": "87a38c64-27b5-49dd-ae7f-d9d5ab9cb8b1",
+   "publicationIds": {
+    "tiktok": "bc6840f7-a8b3-4fdd-a769-1a5f0d3be008",
+    "youtube": "8ba09fd3-4393-45b2-8245-899bd5cb0709"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=amuyQmbjxzI",
+   "note": "vidéo faite le jour même (manquait le matin du 22/12)"
   }
  },
  "vidiqVoiceWeeks": {
