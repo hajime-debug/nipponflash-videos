@@ -1,0 +1,102 @@
+{
+ "name": "argent",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Au Japon, même un billet de banque a ses règles secrètes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et moi, je les ai toutes ratées. En une semaine.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro un. Au restaurant de ramen, je paie l'addition.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je tends mon billet au chef, bien droit, la main tendue.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il ne le prend pas. Il regarde un petit plateau.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, on pose l'argent sur ce plateau.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et le chef compte la monnaie devant toi, pièce par pièce.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro deux. Mon amie Aiko se marie.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, on offre de l'argent dans une belle enveloppe.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, j'y glisse mes billets tout froissés.",
+   "voice": "narr"
+  },
+  {
+   "text": "La mariée sourit… mais son sourire tremble.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pour un mariage, il faut des billets neufs, pris exprès à la banque.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro trois. J'ai mis vingt mille yens. Un beau chiffre rond.",
+   "say": "Numéro trois. J'ai mis vingt mille yènes. Un beau chiffre rond.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toute la table se tait.",
+   "voice": "narr"
+  },
+  {
+   "text": "Vingt mille, ça se coupe en deux. Comme un couple qui se sépare !",
+   "say": "Vingt mille, ça se coupe en deux. Comme un couple qui se sépare !",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors on donne un montant impair. Souvent trente mille yens.",
+   "say": "Alors on donne un montant impair. Souvent trente mille yènes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, des billets neufs, partout, tout le temps ? Non !",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, aux funérailles, c'est l'inverse.",
+   "voice": "narr"
+  },
+  {
+   "text": "Des billets neufs, ça voudrait dire que tu avais préparé l'argent… en attendant le décès.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors, si tu n'as que du neuf, tu le plies d'abord.",
+   "voice": "narr"
+  },
+  {
+   "text": "Bilan : un billet, trois pièges.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu aurais fait laquelle ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}
