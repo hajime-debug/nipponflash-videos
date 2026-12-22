@@ -392,117 +392,52 @@
  },
  "serie12": {
   "arc": {
-   "titre": "L'école la nuit",
-   "slug": "ecolenuit",
-   "episode": 4,
+   "titre": "Perdus dans la neige",
+   "slug": "neige",
+   "episode": 1,
    "totalPrevu": 4,
-   "debut": "2026-12-19",
-   "finPrevue": "épisode 4 (2026-12-22) — au plus tard épisode 5",
-   "verite": "Le « Surveillant du soir » est l'esprit de l'ancien surveillant du collège Hoshizora (fictif), lié à l'horloge du clocher. En 1987, la foudre a arrêté l'horloge à 23 h 59 pendant sa dernière ronde : pour lui, la journée d'école ne s'est jamais terminée. Chaque nuit, à la sonnerie fantôme de minuit (mélodie Big Ben), il fait l'appel : tout élève qu'il ENTEND marcher en chaussures d'extérieur ou courir est enfermé dans la classe 3-Z (qui n'existe pas le jour) et devient un « élève d'ombre », assis, incapable de se lever. Règles : 1) il est aveugle (yeux rouges) et chasse au son ; les chaussons d'école (uwabaki) ne font aucun bruit ; 2) il ne court jamais et siffle avant d'approcher ; 3) un élève de la 3-Z peut être libéré si quelqu'un entre sans bruit, l'appelle par son prénom et lui met des chaussons (il redevient « un élève en règle ») ; 4) pour en finir pour de bon, il faut remonter l'horloge du clocher avec la clé dorée gravée d'une horloge : elle sonne alors la vraie fin de la journée, le Surveillant termine sa ronde (« La journée est finie. Rentrez chez vous. ») et tous les élèves d'ombre sont libérés. Le vieux gardien de nuit, M. Tanabe, était élève en 1987 : il s'est enfui cette nuit-là en abandonnant son meilleur ami Hiro, toujours assis en 3-Z sans avoir vieilli ; c'est lui qui a la clé, mais il n'a jamais osé monter au clocher. Les chaussons « 3-Z » du casier ouvert sont ceux de Hiro. Fins selon les votes : bonne fin = Ken libéré avec des chaussons, Tanabe donne la clé, l'horloge est remontée à temps, tous libérés dont Hiro, qui retrouve Tanabe ; fin tragique = Yuki court ou fait du bruit au mauvais moment et reste en 3-Z, Ken s'échappe seul ; fin amère = ils sortent avant l'aube mais l'horloge reste arrêtée : les élèves d'ombre (et Hiro) restent prisonniers.",
+   "debut": "2026-12-23",
+   "finPrevue": "épisode 4 (2026-12-26) — au plus tard épisode 5",
+   "verite": "La femme des neiges (Yuki-onna, vraie légende japonaise) du mont Shirakami (fictif) est l'esprit de Fuyu, une mère prise dans le blizzard de l'hiver 1946 alors qu'elle cherchait sa fille de 7 ans, Yuki, partie seule chercher du bois. Fuyu est morte de froid en serrant une moufle rouge de sa fille ; depuis, à chaque grand blizzard, elle revient chercher « Yuki ». Règles : 1) quiconque s'endort dans la neige devient une statue de givre (vivant mais figé) ; les gelés se réveillent si le blizzard s'arrête avant l'aube, sinon ils restent figés jusqu'à la fin de l'hiver ; 2) elle ne peut pas entrer là où un feu brûle ; 3) elle imite la voix des gens qu'on aime pour attirer dehors ; 4) elle ne fait aucun mal à une fille qui s'appelle Yuki : elle croit que c'est sa fille et veut l'emmener sur le col (si notre Yuki la suit, elle disparaît dans la tempête) ; 5) le blizzard ne s'arrête pour de bon que si elle retrouve sa vraie fille. Vérité cachée : la petite Yuki de 1946 a survécu. Recueillie par le gardien du refuge, elle a grandi ici : c'est Mamie Hana (« Hana » est le surnom que le gardien lui a donné ; son vrai prénom est Yuki). La moufle rouge accrochée au-dessus de la cheminée est la sienne, l'autre est dans la main de la femme des neiges ; la photo « Hiver 1946 » montre Fuyu et sa fille. Mamie Hana a toujours eu trop peur d'affronter le blizzard. Comment s'en sortir : garder le feu allumé, ne pas s'endormir, ne pas suivre la voix, puis réunir la mère et la fille avant l'aube : Mamie Hana sort avec la moufle rouge et dit « Maman, c'est moi, Yuki. J'ai vécu. » ; la mère la reconnaît, comprend que sa fille a eu une longue vie, lui rend l'autre moufle, s'apaise et disparaît ; le blizzard s'arrête et M. Mori se réveille. Fins selon les votes : heureuse = réunion avant l'aube, tous sauvés ; tragique = notre Yuki suit la voix ou s'endort dans la neige et disparaît dans la tempête (Ken et Hana survivent) ; amère = ils tiennent jusqu'à l'aube près du feu, mais M. Mori reste figé jusqu'au printemps et la femme des neiges reviendra au prochain blizzard.",
    "indicesSemes": {
     "1": [
-     "Ken garde ses baskets, Yuki porte ses chaussons : le Surveillant entend Ken mais passe à côté de Yuki sans la voir",
-     "casier ouvert avec des chaussons étiquetés 3-Z",
-     "la clé dorée gravée d'une horloge à la ceinture du gardien",
-     "horloge du clocher bloquée sur 23 h 59",
-     "« Ne courez jamais » (le gardien)",
-     "tableau : CLASSE 3-Z, PRÉSENTS : 6 (5 ombres + Ken)"
-    ],
-    "2": [
-     "courir, même en chaussons, fait du bruit : le Surveillant entend Yuki",
-     "la porte d'entrée ne s'ouvre pas tant que la journée n'est pas finie",
-     "photo de classe « 3e B - 1987 » dans la loge : Tanabe (à droite) et Hiro (à gauche)",
-     "Tanabe révèle la foudre de 1987, l'horloge arrêtée à 23 h 59 et la dernière ronde du surveillant",
-     "Hiro, en vieil uniforme, est assis à côté de Ken dans la 3-Z et croit qu'on est en 1987",
-     "la clé dorée ouvre le clocher ; Tanabe n'a jamais osé y monter",
-     "les mains de Ken deviennent grises (il se transforme peu à peu en élève d'ombre)"
-    ],
-    "3": [
-     "le silence protège : le Surveillant ouvre la loge mais ne voit pas Yuki ni Tanabe immobiles",
-     "règle 3 révélée par Tanabe : entrer sans bruit, appeler par le prénom, mettre des chaussons = élève en règle libéré",
-     "Yuki récupère son chausson et prend les chaussons de Hiro dans le casier 3-Z",
-     "Ken libéré avec les chaussons (il reprend ses couleurs)",
-     "Hiro reconnaît Tanabe vieilli, refuse de partir sans les autres : seule l'horloge du clocher peut finir la journée",
-     "Ken se lève, sa chaise racle : le Surveillant revient ; Tanabe donne la clé dorée à Yuki"
-    ],
-    "4": [
-     "la clé dorée est la clé de remontage de l'horloge",
-     "marcher au bord des marches : le bois ne grince pas",
-     "vérité révélée : surveillant bloqué dans la nuit de l'orage de 1987"
+     "la voix appelle « Yuki… » puis « Yuki… ma fille… »",
+     "M. Mori endormi dans la neige devient une statue de givre (il respire encore)",
+     "traces de pieds nus qui s'arrêtent au milieu de la neige",
+     "« Tant que le feu brûle, elle ne peut pas entrer » (Mamie Hana)",
+     "photo « Hiver 1946 » : une femme et une petite fille à moufles rouges",
+     "une seule moufle rouge accrochée au-dessus de la cheminée",
+     "la voix de Mori derrière la porte : elle imite la voix des gens qu'on aime",
+     "une seule bûche : le bois est dans la remise dehors"
     ]
    },
    "resume": [
-    "Ép. 1 (aucun vote sur le genre : Yuki choisit seule « L'école la nuit », dit dans la vidéo) : fait réel, les sept mystères des écoles japonaises ; 23 h, Yuki a oublié son téléphone, elle et Ken escaladent le portail du collège Hoshizora ; à l'entrée Yuki met ses chaussons (uwabaki, fait réel), Ken garde ses baskets ; un casier ouvert contient des chaussons « classe 3-Z » (classe qui n'existe pas) ; un piano joue seul ; 12 appels manqués de « CLASSE 3-Z » et un message (voix mechant) : « Il manque un élève à l'appel » ; le gardien de nuit (voix oldman) les surprend, ordonne à Ken d'enlever ses chaussures (« quelqu'un écoute les pas »), clé dorée gravée d'une horloge à sa ceinture, « sortez avant minuit et ne courez jamais » ; l'horloge du clocher est bloquée sur 23 h 59 ; à minuit la sonnerie (mélodie Big Ben, fait réel) retentit seule ; le Surveillant (ombre à casquette, sifflet, voix mechant) : « Fin de la récréation, tous les élèves en classe » ; Ken court, ses baskets crissent, le Surveillant se tourne vers lui ; Yuki en chaussons ne fait aucun bruit, il passe sans la voir ; Ken se cache dans une classe dont la plaque devient 3-Z ; par la vitre : élèves d'ombre immobiles et Ken assis parmi eux ; Ken au téléphone : « je n'arrive plus à me lever de ma chaise » ; le Surveillant : « Il manque encore une élève », le sifflet se rapproche.",
-    "Ép. 2 (vote : 3 « Je cours vers la sortie », 1 vote TikTok) : Yuki court, ses chaussons claquent, le Surveillant (« Interdit de courir dans les couloirs ») l'entend ; la porte d'entrée est fermée ; elle glisse, se tord la cheville et perd un chausson sous les casiers ; le gardien la tire dans sa loge ; silhouette du Surveillant derrière la vitre ; « il est aveugle, il chasse au bruit » ; photo de classe 1987 : il s'appelle M. Tanabe, Hiro était son meilleur ami ; la foudre a arrêté l'horloge à 23 h 59 pendant la dernière ronde du surveillant ; Hiro a couru, a été pris, Tanabe s'est enfui en l'abandonnant ; les chaussons du casier 3-Z étaient ceux de Hiro ; Ken au téléphone : un garçon en vieil uniforme, Hiro, croit qu'on est en 87 ; Tanabe : la clé dorée ouvre le clocher, il n'a jamais osé y monter ; Ken : ses mains deviennent grises ; le sifflet s'arrête derrière la porte, la poignée tourne : « L'élève Yuki… est absente. »",
-    "Ép. 3 (vote : 1 « On ne bouge plus », 1 vote YouTube) : la porte de la loge s'ouvre, deux yeux rouges fouillent le noir ; Yuki et Tanabe ne bougent plus ; le Surveillant (« Silence… Tous les élèves sont en classe ») reste deux minutes puis repart ; Tanabe : « le silence, c'est notre seule arme » ; mais l'attente coûte cher : le gris monte jusqu'aux coudes de Ken ; Tanabe révèle comment libérer un élève (entrer sans bruit, l'appeler par son prénom, lui mettre des chaussons) ; Yuki récupère son chausson et prend ceux de Hiro dans le casier 3-Z ; couloir, plaque rouge 3-Z ; dans la classe, 5 ombres et Ken tout gris ; Yuki chuchote « Ken, c'est moi » et lui met les chaussons : il reprend ses couleurs ; Hiro (vieil uniforme, voix boy) : « Tanabe ? Pourquoi tu es devenu si vieux ? » ; Tanabe : « Pardon, Hiro, je suis enfin revenu te chercher » ; Hiro refuse de partir sans les autres : seule l'horloge du clocher peut finir la journée ; Ken se lève, sa chaise racle (« Criiic ») ; le Surveillant : « Un élève… debout… pendant l'appel » ; le sifflet revient, Tanabe met la clé dorée dans la main de Yuki.",
-    "Ép. 4 FINAL (aucun vote : Yuki choisit seule « Je monte au clocher ») : Yuki choisit seule « 1 Je monte au clocher » (dit dans la vidéo). Elle traverse le couloir lentement (cheville), le Surveillant passe sans l'entendre ; la clé dorée ouvre le clocher, elle monte au bord des marches (conseil de Tanabe : le bois n'y grince pas) ; la clé dorée est la clé de remontage (serrure gravée d'une horloge) ; les engrenages grincent, le Surveillant (« Quelqu'un… touche à mon horloge. ») monte l'escalier ; retournement : Tanabe, qui s'était sauvé en 1987, tape des pieds et crie « C'est moi que vous cherchez ! » pour l'attirer ; Yuki finit les 12 tours, les aiguilles passent à minuit, la vraie sonnerie de fin de journée retentit ; le Surveillant : « La journée est finie. Rentrez chez vous. », la vérité est dite (pas un monstre : un surveillant bloqué dans la nuit de l'orage de 1987, qui refaisait sa ronde depuis 39 ans), il salue Tanabe et disparaît ; les ombres de la 3-Z redeviennent des élèves perdus pendant ses rondes et rentrent chez eux ; Hiro : « Cette fois, on rentre ensemble » ; épilogue : l'horloge marche de nouveau, Hiro a repris la troisième avec 39 ans de retard, Tanabe l'attend chaque soir au portail, Ken ne quitte plus ses chaussons, le téléphone de Yuki était sur son pupitre depuis le début."
+    "Ép. 1 (aucun vote sur le genre : Yuki choisit seule « Perdus dans la neige », dit dans la vidéo) : fait réel, record de neige au sol au mont Ibuki (11,82 m, 1927) ; randonnée en raquettes sur le mont Shirakami (fictif) avec Ken et le guide M. Mori (voix deep) ; le blizzard arrive, tout devient blanc, Mori disparaît ; une voix de femme chante et appelle « Yuki… » ; Ken : « Qui connaît ton prénom, ici ? » ; Mori est assis dans la neige, endormi, couvert de givre comme une statue (il respire encore) ; autour, des traces de pieds nus qui s'arrêtent au milieu de la neige ; ils trouvent un refuge ; Mamie Hana (voix old) : « Tant que le feu brûle, elle ne peut pas entrer » ; fait réel : la Yuki-onna, femme des neiges en kimono blanc dont le souffle gèle les voyageurs ; Ken : « yuki » veut dire neige, elle a ton prénom ; photo « Hiver 1946 » (femme + petite fille) et une seule moufle rouge au-dessus de la cheminée ; la voix de Mori derrière la porte (« J'ai si froid ») : Hana : n'ouvrez pas, elle imite la voix des gens qu'on aime ; il ne reste qu'une bûche, le bois est dans la remise dehors ; visage blanc aux yeux bleus à la fenêtre : « Yuki… ma fille… viens avec moi… » ; une rafale arrache la porte, le feu s'éteint presque."
    ],
    "choix": [
-    "1 L'île du typhon",
-    "2 Le village oublié",
-    "3 Perdus dans la neige"
+    "1 Je cours à la remise",
+    "2 On brûle les chaises",
+    "3 Je lui réponds"
    ],
-   "choixType": "vote du genre de l'arc suivant (posé à la fin de l'épisode 4 FINAL)",
-   "choixNotes": "L'arc suivant suit ce vote (et les idées d'histoires en commentaire) ; il commence le 2026-12-23.",
-   "vote": {
-    "finHotel": {
-     "gagnant": "aucun vote — Yuki choisit « 2 L'école la nuit »",
-     "votes": {
-      "1": 0,
-      "2": 0,
-      "3": 0
-     }
-    }
-   },
+   "choixNotes": "1 = piège partiel (Yuki rapporte du bois mais la voix l'attire, Ken la suit et commence à geler) ; 2 = bon choix (le feu repart, la femme des neiges recule, indice : Hana garde la moufle) ; 3 = risqué mais révélateur (elle parle de sa fille perdue en 1946 ; le feu meurt, Hana doit la repousser).",
    "personnages": {
-    "yuki": "yuki_coat, voix narr (whisper pour chuchoter) ; cheville tordue ; a récupéré son chausson (ép. 3) ; tient la clé dorée du clocher ; ép. 4 : remonte l'horloge du clocher (12 tours), retrouve son téléphone sur son pupitre",
-    "ken": "style ken (ken_grey quand il devient ombre), voix mid ; libéré de la 3-Z avec des chaussons (ép. 3) ; ép. 4 : épilogue, ne quitte plus ses chaussons",
-    "gardien": "M. Tanabe, gardien de nuit, style gardien, voix oldman ; élève de 3e B en 1987, a abandonné Hiro ; a donné la clé dorée du clocher à Yuki (ép. 3) ; ép. 4 : attire le Surveillant en criant pour que Yuki finisse de remonter l'horloge ; retrouve Hiro, l'attend chaque soir au portail",
-    "surveillant": "le Surveillant du soir, style surveillant (ombre à casquette, yeux rouges, sifflet), voix mechant ; aveugle, chasse au son ; ép. 4 : « La journée est finie. Rentrez chez vous. », salue Tanabe et disparaît (ronde terminée)",
-    "hiro": "Hiro, style hiro (gakuran sombre, teint pâle), voix boy (deep x1.14, ajoutée dans tts5.py) ; assis en 3-Z depuis 1987, refuse de partir sans les autres élèves d'ombre ; ép. 4 : libéré, a repris la troisième avec 39 ans de retard"
+    "yuki": "yuki_coat, voix narr (whisper pour chuchoter)",
+    "ken": "style ken_snow (bonnet jaune), voix mid",
+    "mori": "M. Mori, guide, style guide (statue de givre : guide_frozen), voix deep ; gelé dans la neige (ép. 1)",
+    "hana": "Mamie Hana, gardienne du refuge, style hana, voix old ; en vérité la petite Yuki de 1946",
+    "onna": "la femme des neiges (Yuki-onna, esprit de Fuyu), style yukionna (kimono blanc, yeux bleus de glace), voix neige (fille 0,9 + écho, ajoutée dans tts5.py)"
    },
    "decors": [
-    "school_ext (clocher 23:59, eyes, lit, gateOpen, dawn)",
-    "getabako (open, label)",
-    "school_corridor (plates, redPlate, glowDoor, far, flicker, lampsOff, dark)",
-    "classroom (board, boardRed, writing, clock, shadows, phoneDesk, dark)",
-    "phone",
-    "loge (loge du gardien : doorShadow, handle, under, photo, photoMark, clock, dark, flicker, knock) — ajouté pour ecolenuit2",
-    "belfry (intérieur du clocher : dos du cadran sc.clock / sc.clockTo, engrenages sc.turning, serrure sc.keyhole, cloche sc.ring, sc.glow, sc.dark) — ajouté pour ecolenuit4"
+    "snow (montagne sous le blizzard : time day/dusk/night, hut, prints, woman [x, y, échelle], white, dawn) — ajouté pour neige1",
+    "hut (intérieur du refuge : fire/fireTo, face, frost, knock, open, photo, mitten, wood, dark) — ajouté pour neige1",
+    "fx snow, blizzard, frost ; sons wind, crackle ; accessoires mitten, wood"
    ],
    "regles": [
-    "chaussons = aucun bruit ; baskets = il t'entend",
-    "ne courez jamais",
-    "sortez avant minuit",
-    "il siffle avant d'approcher"
+    "ne t'endors pas dans la neige",
+    "tant que le feu brûle, elle ne peut pas entrer",
+    "elle imite la voix des gens qu'on aime"
    ],
-   "choixPrecedents": {
-    "1": {
-     "choix": [
-      "1 J'entre dans la 3-Z",
-      "2 Je cherche le gardien",
-      "3 Je cours vers la sortie"
-     ],
-     "gagnant": "3 Je cours vers la sortie (1 vote TikTok)"
-    },
-    "2": {
-     "choix": [
-      "1 On ne bouge plus",
-      "2 Je lance mon chausson",
-      "3 Je saute par la fenêtre"
-     ],
-     "gagnant": "1 On ne bouge plus (1 vote YouTube, « 1 », 2 j'aime)"
-    },
-    "3": {
-     "choix": [
-      "1 Je monte au clocher",
-      "2 On attend l'aube",
-      "3 Ken fait diversion"
-     ],
-     "gagnant": "aucun vote — Yuki choisit seule « 1 Je monte au clocher »"
-    }
-   },
-   "termine": true
+   "choixPrecedents": {}
   },
   "episodes": {
    "2026-12-09": {
@@ -731,6 +666,24 @@
     "voice": "omni",
     "duree": 116.6,
     "note": "ÉPISODE FINAL, fin heureuse. Voix OmniVoice du premier coup (pas de repli). Réplique de Tanabe refaite après retranscription (« j'ai couru » mal prononcé → « je me suis sauvé ») ; « Surveillant » un peu avalé au début de cette réplique. Rendu relancé une fois (fichier d'images abîmé par deux rendus simultanés) puis une fois pour remonter le cadrage de la scène 16 (étiquette « Le Surveillant » sur le visage de Tanabe). Nouveau décor belfry. YouTube envoyé le 21/12 (privé jusqu'au 22/12 12h) : 3e et dernier envoi YouTube vidIQ du jour, réouverture 2026-12-22 08:00 UTC."
+   },
+   "2026-12-23": {
+    "video": "neige1",
+    "file": "videos/neige1.mp4",
+    "episode": 1,
+    "arc": "Perdus dans la neige",
+    "time": "12:00",
+    "postId": "bf038e48-ed16-4fcf-bbbc-ca2accb08a04",
+    "publicationIds": {
+     "tiktok": "e93bcce7-6bfa-45b7-a6a1-d268d69fa0a6",
+     "youtube": "cbac3152-900f-4f6d-a5c9-74a4401a34c5"
+    },
+    "tiktok": "scheduled",
+    "youtube": "pending",
+    "youtubeUrl": null,
+    "voice": "omni",
+    "duree": 119.2,
+    "note": "Nouvel arc Perdus dans la neige. Voix OmniVoice (pas de repli). Répliques refaites après retranscription : « Yuki… Yuki… » (trop faible → « Yuki… Yuki… où es-tu ? »), « Monsieur Mori » mal prononcé → « Notre guide », « La Yuki-onna » avalé → « C'est la Yuki-onna », « s'éteint presque » → « Le feu va mourir ! ». Nouveaux décors snow et hut. YouTube : refusé le 22/12 (quota vidIQ de 3 envois YouTube/jour atteint), brouillon gardé ; réouverture 2026-12-23 08:00 UTC, rappel programmé à 08:10 UTC pour publier (publishAt 12:00 Bruxelles)."
    }
   },
   "commentaires": {
@@ -1027,6 +980,31 @@
     "ideesRetenues": [],
     "creditsDepenses": 0,
     "soldeApres": 8
+   },
+   "2026-12-22": {
+    "episodeLu": "ecolenuit 4 (FINAL, vote du genre suivant)",
+    "luLe": "2026-12-22 21:12",
+    "tiktok": {
+     "commentaires": 0,
+     "credits": 0,
+     "post": "7722081956640476449",
+     "note": "0 commentaire, 5 crédits remboursés"
+    },
+    "youtube": {
+     "commentaires": 0,
+     "credits": 0,
+     "video": "8Wpmox-EaQc",
+     "source": "API YouTube Data v3 (gratuit)"
+    },
+    "votes": {
+     "1": 0,
+     "2": 0,
+     "3": 0
+    },
+    "gagnant": "aucun vote : Yuki choisit seule « 3 Perdus dans la neige » (dit honnêtement dans la vidéo)",
+    "ideesRetenues": [],
+    "creditsDepenses": 0,
+    "soldeApres": 8
    }
   },
   "reglages": {
@@ -1268,17 +1246,12 @@
       ],
       "gagnant": "aucun vote — Yuki choisit seule « 1 Je monte au clocher »"
      }
-    }
+    },
+    "voteGenreSuivant": "aucun vote sous ecolenuit4 (0 commentaire YouTube, 0 TikTok) : Yuki choisit seule « 3 Perdus dans la neige »"
    }
   ],
   "prochainArc": {
-   "debut": "2026-12-23",
-   "vote": "à lire le 2026-12-22 au soir sous ecolenuit4 (YouTube 8Wpmox-EaQc, TikTok après publication)",
-   "choix": [
-    "1 L'île du typhon",
-    "2 Le village oublié",
-    "3 Perdus dans la neige"
-   ]
+   "note": "Arc « Perdus dans la neige » commencé le 2026-12-23 (vote du genre : aucun vote sous ecolenuit4, Yuki a choisi seule)."
   },
   "manques": {
    "2026-12-18": "Aucun épisode de 12h le 18/12 : la tâche du 17/12 au soir n'a rien produit (aucun commit, aucun brouillon vidIQ)."
