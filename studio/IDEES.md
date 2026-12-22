@@ -53,3 +53,4 @@
 - ~~Nengajō : cartes du Nouvel An postées avant le 25/12, livrées toutes le 1er janvier ; une carte par habitant, la boîte aux lettres explose~~ (nengajo, 19/12)
 - ~~Ōsōji : le grand ménage se fait fin décembre (pas au printemps) pour accueillir le dieu de l'année ; chez les voisins, le chat, le mont Fuji astiqué~~ (osoji, 20/12)
 - ~~Gâteau de Noël (Christmas cake) : shortcake fraises-crème, pas de bûche, mangé le 24 au soir, réservé longtemps à l'avance ; réserver en juillet, mille fraises, le Fuji à la fraise, tout le Japon à la cuillère~~ (gateaunoel, 21/12)
+- ~~Yuzuyu : au solstice d'hiver (tōji, 22/12) on met des yuzus dans le bain (contre le rhume, même les capybaras des zoos) ; cent yuzus, voisins et capybaras dans la baignoire, le Japon devient un onsen, le Fuji flotte comme un canard~~ (yuzuyu, 22/12)

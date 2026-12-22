@@ -1,0 +1,129 @@
+{
+ "name": "yuzuyu",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si tu prends un bain au Japon le 22 décembre…",
+   "say": "Si tu prends un bain au Japon le vingt-deux décembre…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens mettent de la mousse.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le 22 décembre, c'est tōji, le solstice d'hiver.",
+   "say": "Le vingt-deux décembre, c'est tôdji, le solstice d'hiver.",
+   "voice": "narr"
+  },
+  {
+   "text": "La nuit la plus longue de l'année.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ce soir-là, on met des yuzus dans le bain.",
+   "say": "Ce soir-là, on met des youzous dans le bain.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le yuzu, c'est un petit agrume jaune.",
+   "say": "Le youzou, c'est un petit agrume jaune.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ça sent le citron, en plus doux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ce bain s'appelle le yuzuyu.",
+   "say": "Ce bain s'appelle le youzou-you.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il paraît qu'il protège du rhume tout l'hiver.",
+   "voice": "narr"
+  },
+  {
+   "text": "Même les capybaras des zoos y ont droit.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, mets un yuzu dans ton bain.",
+   "say": "Premièrement, mets un youzou dans ton bain.",
+   "voice": "narr"
+  },
+  {
+   "text": "Puis dix. Puis cent.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ta baignoire devient jaune fluo.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ton chat sent le citron pendant une semaine.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, invite tes voisins.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et les capybaras du zoo.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tout le monde dans ta baignoire, en silence.",
+   "voice": "narr"
+  },
+  {
+   "text": "L'eau déborde jusque dans la rue.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, transforme tout le Japon en bain de yuzu.",
+   "say": "Troisièmement, transforme tout le Japon en bain de youzou.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tokyo devient un onsen géant.",
+   "say": "Tokyo devient un onnsène géant.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le mont Fuji flotte comme un canard en plastique.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les trains s'arrêtent. Tout le pays sent le yuzu.",
+   "say": "Les trains s'arrêtent. Tout le pays sent le youzou.",
+   "voice": "narr"
+  },
+  {
+   "text": "Cent vingt millions de personnes disent « aaah » en même temps.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu préfères la mousse ou le yuzu ? Dis-le en commentaire !",
+   "say": "Toi, tu préfères la mousse ou le youzou ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}
