@@ -1461,6 +1461,26 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=R6fbXQRQTj4",
    "publishAt": "2026-12-21T16:00:00+01:00"
+  },
+  "2026-12-22": {
+   "video": "yuzuyu",
+   "file": "videos/yuzuyu.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 78.8,
+   "themes": [
+    "yuzuyu : au solstice d'hiver (tōji, 22/12), les Japonais mettent des yuzus dans le bain (contre le rhume ; même les capybaras des zoos)"
+   ],
+   "postId": "1e3cd76d-4ce0-4520-bf80-a4c95b052122",
+   "publicationIds": {
+    "tiktok": "d7959dc1-56c2-41e0-876c-f95ec1a7c7ea",
+    "youtube": "053cf8af-8a1b-4590-b995-0b1d019c463e"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=0I9BBm8MpY8",
+   "publishAt": "2026-12-22T16:00:00+01:00"
   }
  }
 }
