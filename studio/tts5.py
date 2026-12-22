@@ -29,6 +29,7 @@ VOICES = {   # voix du studio -> (extrait de référence | "pocket:<voix>", pitc
     "mechant": ("mechant", 1.0, ""),
     "creepy": ("mechant", 0.95, ",aecho=0.8:0.7:60:0.4"),
     "oldman": ("pocket:charles", 0.9, ""),
+    "neige": ("fille", 0.9, ",aecho=0.8:0.75:80:0.45,highpass=f=180"),   # la femme des neiges (neige1) : voix de femme, écho glacé
 }
 REFS = json.load(open(os.path.join(HERE, "voices", "refs.json"), encoding="utf-8"))
 

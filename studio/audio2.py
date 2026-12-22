@@ -227,6 +227,13 @@ def s_creak():
     t = T(1.2); f = 180 + 60 * np.sin(t * 9); return bp(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)), 300, 2500) * np.minimum(1, t * 8) * np.minimum(1, (1.2 - t) * 4) * 0.3
 def s_door():
     t = T(0.8); n = np.random.default_rng(7).standard_normal(len(t)); return (lp(n, 900) * np.exp(-t * 7) + np.sin(2 * np.pi * 90 * t) * np.exp(-t * 12)) * 0.9
+def s_wind():  # rafale de blizzard qui monte et retombe (neige1)
+    t = T(3.0); n = np.random.default_rng(21).standard_normal(len(t)); env = np.sin(np.pi * t / 3.0) ** 1.5
+    return (lp(n, 500) * 0.8 + hp(lp(n, 2500), 900) * 0.25) * env * (0.8 + 0.2 * np.sin(t * 5)) * 1.3
+def s_crackle():  # feu de bois qui crépite (neige1)
+    t = T(2.0); r = np.random.default_rng(23); out = lp(r.standard_normal(len(t)), 300) * 0.12
+    for t0 in r.uniform(0, 1.9, 22): out += hp(r.standard_normal(len(t)), 2500) * np.exp(-np.maximum(0, t - t0) * 120) * (t >= t0) * r.uniform(0.3, 0.9)
+    return out * 0.9
 def s_static():
     t = T(1.0); return hp(np.random.default_rng(9).standard_normal(len(t)), 2000) * 0.25 * (0.6 + 0.4 * np.sign(np.sin(t * 40)))
 def s_bell_far(): return bell(mf(70), 3.0) * 0.5 + bell(mf(77), 3.0) * 0.25

@@ -61,6 +61,9 @@ DÉCORS 2D « L'école la nuit » (ecolenuit1, 2026-12-18) : school_ext (collèg
   getabako (casiers à chaussures ; sc.open [col 0-8, rang 0-6], sc.label), school_corridor (sc.plates [près, loin], sc.redPlate, sc.glowDoor, sc.far, sc.flicker, sc.lampsOff, sc.dark),
   classroom (tableau sc.board / sc.boardRed / sc.writing, sc.clock, sc.shadows 0-6 élèves-ombres, sc.phoneDesk, sc.dark). Styles : gardien, surveillant (ombre à casquette).
   Accessoires : slippers (chaussons), whistle. Sons : chime (sonnerie d'école type Big Ben), whistle, squeak (baskets), piano.
+DÉCORS 2D « Perdus dans la neige » (neige1, 2026-12-22) : snow (montagne sous le blizzard : time day|dusk|night, sc.hut, sc.prints, sc.woman [x, y, échelle], sc.white 0-1, sc.dawn),
+  hut (refuge : sc.fire / sc.fireTo, sc.face, sc.frost, sc.knock, sc.open, sc.photo, sc.mitten, sc.wood). Styles : guide, guide_frozen, ken_snow, hana, yukionna (yeux de glace).
+  fx : snow, blizzard, frost. Sons : wind, crackle. Accessoires : mitten, wood. Voix : "neige" (femme des neiges, écho).
 FORMAT TUTO ABSURDE (16h, depuis le 2026-12-11) : modèle studio/stories/reverence.py + toon/src/shorts/reverence.tsx ; s'incliner = front.tilt (degrés, signe = facing).
 FORMAT VRAI OU FAUX : scène question avec "choices": ["VRAI", "FAUX"], "countdown": 3, "hold": 3.2, puis scène réponse ("overlay": "VRAI !" + overlay_green, ou "FAUX !" + overlay_red).
 

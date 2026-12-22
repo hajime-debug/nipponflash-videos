@@ -7,6 +7,8 @@
   <radialGradient id="redvig" cx="0.5" cy="0.45" r="0.75"><stop offset="0.4" stop-color="#b00000" stop-opacity="0"/><stop offset="1" stop-color="#b00000" stop-opacity="0.75"/></radialGradient>
   <radialGradient id="lampglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6c9" stop-opacity="0.75"/><stop offset="1" stop-color="#fff6c9" stop-opacity="0"/></radialGradient>
   <radialGradient id="redglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ff4b3a" stop-opacity="0.8"/><stop offset="1" stop-color="#ff4b3a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="iceglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#bfe8ff" stop-opacity="0.9"/><stop offset="1" stop-color="#bfe8ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fireglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffb347" stop-opacity="0.85"/><stop offset="1" stop-color="#ff7b00" stop-opacity="0"/></radialGradient>
   <linearGradient id="fogg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8ff" stop-opacity="0"/><stop offset="1" stop-color="#cfd8ff" stop-opacity="0.35"/></linearGradient>
 </defs>
 <g id="world"><g id="setL"></g><g id="actL"></g><g id="fgL"></g><g id="fxL"></g></g>
@@ -49,6 +51,12 @@ const STYLES = {
   surveillant: { hair: '#0b0b10', hairStyle: 'short', shirt: '#0b0b10', jacket: '#0b0b10', pants: '#0b0b10', shoes: '#0b0b10', skin: '#0b0b10', glowEyes: true, outline: '#0b0b10', cap: '#0b0b10', capBand: '#5a0a0a' },
   hiro:      { hair: '#1b1b1b', hairStyle: 'short', shirt: '#1a1c2a', collar: '#ffffff', jacket: '#1a1c2a', pants: '#1a1c2a', shoes: '#ffffff', skin: '#d9d2cc' }, // élève de 1987 (gakuran), teint pâle
   ken_grey:  { hair: '#2b1e16', hairStyle: 'spiky', shirt: '#7a8a88', jacket: '#4a5258', pants: '#3a3f48', shoes: '#fff', skin: '#a9a9a9' }, // Ken qui devient une ombre
+  // Arc « Perdus dans la neige » (neige1, 2026-12-22)
+  guide:     { hair: '#1b1b1b', hairStyle: 'short', shirt: '#ff8c1a', jacket: '#ff8c1a', pants: '#2c3e66', shoes: '#4a3a2a', cap: '#c1121f', capBand: '#ffffff', beard: '#6b6b6b' },
+  guide_frozen: { hair: '#cfe6f5', hairStyle: 'short', shirt: '#cfe6f5', jacket: '#bcd9ee', pants: '#a9c6de', shoes: '#a9c6de', cap: '#d9ecf8', capBand: '#ffffff', beard: '#ffffff', skin: '#d6e9f7', visor: '#9fbcd6' }, // statue de givre
+  ken_snow:  { hair: '#2b1e16', hairStyle: 'spiky', shirt: '#2a9d8f', jacket: '#1d6fd6', pants: '#1f2a44', shoes: '#4a3a2a', cap: '#ffd23f', capBand: '#e63946' },
+  hana:      { hair: '#e0e0e0', hairStyle: 'bun', shirt: '#5a3e6b', jacket: '#7a4e3a', skirt: '#3a2e3a', legs: '#3a2e3a', shoes: '#2b1e16', hunch: 0.6, skin: '#f2c9a5' }, // vieille gardienne du refuge
+  yukionna:  { hair: '#0b0b14', hairStyle: 'long', shirt: '#f4f9ff', collar: '#bcd9ee', stripe: '#8fb3d9', skirt: '#f4f9ff', legs: '#f4f9ff', shoes: '#f4f9ff', skin: '#e3effa', iceEyes: true }, // la femme des neiges
   shadow:    { hair: '#0b0b10', hairStyle: 'long', shirt: '#0b0b10', pants: '#0b0b10', shoes: '#0b0b10', skin: '#0b0b10', glowEyes: true, outline: '#0b0b10' },
 };
 
@@ -108,10 +116,10 @@ function makeChar(id, styleName) {
   if (st.beard) el('path', W({ d: 'M-150 -40 Q-140 90 0 110 Q140 90 150 -40 Q80 20 0 15 Q-80 20 -150 -40 Z', fill: st.beard }), head);
   const face = el('g', {}, head);
   hairFront(head, st);
-  if (st.cap) { el('path', W({ d: 'M-200 -210 Q-200 -360 0 -360 Q200 -360 200 -210 Z', fill: st.cap }), head); el('rect', W({ x: -205, y: -240, width: 410, height: 36, fill: st.capBand || st.cap }), head); el('path', W({ d: 'M-150 -210 L190 -210 Q230 -170 120 -170 L-150 -175 Z', fill: '#111' }), head); }
+  if (st.cap) { el('path', W({ d: 'M-200 -210 Q-200 -360 0 -360 Q200 -360 200 -210 Z', fill: st.cap }), head); el('rect', W({ x: -205, y: -240, width: 410, height: 36, fill: st.capBand || st.cap }), head); el('path', W({ d: 'M-150 -210 L190 -210 Q230 -170 120 -170 L-150 -175 Z', fill: st.visor || '#111' }), head); }
   const cane = st.cane ? el('g', {}, root) : null;
   if (cane) { el('path', W({ d: 'M0 0 L0 -470 Q0 -520 -45 -520', fill: 'none', stroke: '#6b3e1e', 'stroke-width': 18 }), cane); }
-  const ch = { id, st, root, shadow, body, lower, upper, legs, armB, armF, head, headBack, face, cane, faceKey: '', propKey: '', glow: !!st.glowEyes };
+  const ch = { id, st, root, shadow, body, lower, upper, legs, armB, armF, head, headBack, face, cane, faceKey: '', propKey: '', glow: !!st.glowEyes, ice: !!st.iceEyes };
   actors.set(id, ch); return ch;
 }
 // visages : yeux + sourcils + bouche redessinés seulement quand l'expression change (la bouche bouge pour parler)
@@ -123,6 +131,7 @@ function drawFace(ch, face, mouthOpen, blink) {
   const eye = (x) => {
     if (blink || face === 'sleep') { el('path', W({ d: `M${x - 38} -105 Q${x} -88 ${x + 38} -105`, fill: 'none', stroke: ink }), g); return; }
     if (face === 'happy' || face === 'laugh') { el('path', W({ d: `M${x - 40} -95 Q${x} -150 ${x + 40} -95`, fill: 'none', stroke: ink, 'stroke-width': 10 }), g); return; }
+    if (ch.ice) { el('ellipse', { cx: x, cy: -110, rx: 80, ry: 56, fill: 'url(#iceglow)' }, g); el('ellipse', { cx: x, cy: -110, rx: 30, ry: 20, fill: '#eaf8ff', stroke: '#5fa8d3', 'stroke-width': 5 }, g); return; }
     if (ch.glow) { el('ellipse', { cx: x, cy: -110, rx: 34, ry: 22, fill: '#ff3b3b' }, g); el('ellipse', { cx: x, cy: -110, rx: 70, ry: 50, fill: 'url(#redglow)' }, g); return; }
     const big = (face === 'shock' || face === 'scared' || face === 'surprised');
     el('ellipse', { cx: x, cy: -110, rx: big ? 46 : 40, ry: big ? 60 : 54, fill: big ? '#fff' : ink, stroke: ink, 'stroke-width': 7 }, g);
@@ -134,7 +143,7 @@ function drawFace(ch, face, mouthOpen, blink) {
     determined: [[-125, -195, -40, -180], [40, -180, 125, -195]], shock: [[-120, -215, -40, -225], [40, -225, 120, -215]], surprised: [[-120, -215, -40, -225], [40, -225, 120, -215]] }[face];
   if (brow) brow.forEach(([a, b, c, d]) => el('path', W({ d: `M${a} ${b} L${c} ${d}`, fill: 'none', stroke: ink, 'stroke-width': 9 }), g));
   else { el('path', W({ d: 'M-120 -185 Q-80 -205 -40 -190', fill: 'none', stroke: ink, 'stroke-width': 8 }), g); el('path', W({ d: 'M40 -190 Q80 -205 120 -185', fill: 'none', stroke: ink, 'stroke-width': 8 }), g); }
-  if (!ch.glow) { el('ellipse', { cx: -130, cy: -40, rx: 34, ry: 20, fill: '#ff9aa2', opacity: 0.75 }, g); el('ellipse', { cx: 130, cy: -40, rx: 34, ry: 20, fill: '#ff9aa2', opacity: 0.75 }, g); }
+  if (!ch.glow && !ch.ice) { el('ellipse', { cx: -130, cy: -40, rx: 34, ry: 20, fill: '#ff9aa2', opacity: 0.75 }, g); el('ellipse', { cx: 130, cy: -40, rx: 34, ry: 20, fill: '#ff9aa2', opacity: 0.75 }, g); }
   if (face === 'cry' || face === 'sad' && mouthOpen < 0) {}
   if (face === 'cry') { el('path', { d: 'M-95 -60 q-10 40 0 70 q10 -30 0 -70z', fill: '#7fd3ff' }, g); el('path', { d: 'M95 -60 q-10 40 0 70 q10 -30 0 -70z', fill: '#7fd3ff' }, g); }
   if (face === 'scared' || face === 'shock') el('path', { d: 'M175 -230 q-22 40 0 60 q22 -20 0 -60z', fill: '#7fd3ff', stroke: '#2b1e16', 'stroke-width': 4 }, g);
@@ -156,6 +165,8 @@ function setProp(ch, name) {
   if (name === 'umbrella') { el('path', W({ d: 'M0 0 L0 -420', fill: 'none', 'stroke-width': 10 }), g); el('path', W({ d: 'M-230 -400 Q0 -620 230 -400 Q115 -440 0 -400 Q-115 -440 -230 -400 Z', fill: 'rgba(230,240,255,0.7)' }), g); }
   if (name === 'slippers') { [-34, 34].forEach(dx => el('path', W({ d: `M${dx - 28} 90 q0 -60 28 -60 q28 0 28 60 z`, fill: '#ffffff', 'stroke-width': 5 }), g)); [-34, 34].forEach(dx => R(g, dx - 26, 70, 52, 16, '#1d6fd6', { 'stroke-width': 3 })); }
   if (name === 'whistle') { el('rect', W({ x: -30, y: -6, width: 60, height: 34, rx: 14, fill: '#c9ccd2' }), g); }
+  if (name === 'mitten') el('path', W({ d: 'M-30 100 L-30 20 Q-30 -10 0 -10 Q30 -10 30 20 L30 100 Z M-30 40 Q-60 40 -55 10', fill: '#e63946', 'stroke-width': 5 }), g);
+  if (name === 'wood') { [0, 1, 2].forEach(k => R(g, -70, -20 + k * 34, 140, 30, '#8a5a3c', { rx: 14, 'stroke-width': 5 })); }
   if (name === 'bag') el('rect', W({ x: -60, y: 0, width: 120, height: 110, rx: 14, fill: '#8a5a3c' }), g);
 }
 
@@ -734,6 +745,81 @@ defSet('loge', (g, sc) => { // loge du gardien de l'école la nuit (ecolenuit2) 
     dr.setAttribute('transform', sc.knock && (t % 1.2) < 0.5 && Math.floor(t * 18) % 2 ? 'translate(5,0)' : ''); };
 });
 
+
+// ---- Arc « Perdus dans la neige » (neige1, 2026-12-22) : snow (montagne sous le blizzard), hut (intérieur du refuge)
+defSet('snow', (g, sc) => { // montagne enneigée sous le blizzard : sapins, pente (sc.time : 'day' | 'dusk' | 'night' ; sc.hut : refuge au loin, fenêtre éclairée ; sc.prints : traces de pieds nus qui s'arrêtent au milieu ; sc.woman : silhouette blanche au loin [x, y] ; sc.white : 0-1 voile blanc ; sc.dawn : ciel rose, blizzard fini)
+  const night = sc.time === 'night', dusk = sc.time === 'dusk';
+  R(g, -400, -200, 1900, 1700, sc.dawn ? '#f6c1a6' : night ? '#1b2440' : dusk ? '#7b8fb0' : '#b8c8dc', { stroke: 'none' });
+  if (sc.dawn) { R(g, -400, -200, 1900, 600, '#a9cbe8', { stroke: 'none', opacity: 0.8 }); el('circle', { cx: 820, cy: 760, r: 110, fill: '#fff3c4' }, g); }
+  el('path', W({ d: 'M-400 900 L-60 420 L180 700 L470 300 L760 660 L960 470 L1480 900 Z', fill: night ? '#4a5878' : '#e9f1fb' }), g);
+  el('path', { d: 'M-60 420 L30 548 L-30 530 L-110 490 Z M470 300 L560 420 L470 400 L390 420 Z M960 470 L1030 560 L950 545 L900 555 Z', fill: '#ffffff' }, g);
+  if (sc.hut) { const h = el('g', { transform: 'translate(780,1010)' }, g); R(h, -120, -90, 240, 150, '#6b4a2e', { 'stroke-width': 7 }); el('path', W({ d: 'M-150 -80 L0 -190 L150 -80 Z', fill: '#f4f9ff', 'stroke-width': 7 }), h);
+    el('circle', { cx: -40, cy: -20, r: 90, fill: 'url(#fireglow)' }, h); R(h, -70, -50, 60, 55, '#ffcf6b', { 'stroke-width': 5 }); R(h, 30, -40, 55, 100, '#3a2a1e', { 'stroke-width': 5 }); R(h, 40, -150, 30, 60, '#5a4a3e', { 'stroke-width': 5 }); }
+  for (let i = 0; i < 12; i++) { const x = -300 + i * 150 + rnd(i + 4) * 70, h = 380 + rnd(i + 8) * 360, yb = 1250 + rnd(i) * 80; if (sc.hut && x > 600 && x < 960) continue;
+    R(g, x - 16, yb - 70, 32, 80, '#4a3326', { 'stroke-width': 5 });
+    [0, 1, 2].forEach(k => { const w = 150 - k * 38, y0 = yb - 60 - k * h * 0.27; el('path', W({ d: `M${x - w} ${y0} L${x} ${y0 - h * 0.42} L${x + w} ${y0} Z`, fill: night ? '#1f3b3a' : '#2f5d4e', 'stroke-width': 6 }), g);
+      el('path', { d: `M${x - w * 0.55} ${y0 - h * 0.18} L${x} ${y0 - h * 0.42} L${x + w * 0.55} ${y0 - h * 0.18} Q${x} ${y0 - h * 0.12} ${x - w * 0.55} ${y0 - h * 0.18} Z`, fill: '#ffffff' }, g); }); }
+  R(g, -400, 1300, 1900, 900, night ? '#c9d6ea' : '#f4f9ff', { stroke: 'none' }); el('path', { d: 'M-400 1300 Q540 1230 1500 1300 L1500 1340 L-400 1340 Z', fill: night ? '#b3c3dc' : '#e3edf8' }, g);
+  if (sc.prints) { for (let k = 0; k < 7; k++) { const t = k / 6, x = lerp(250, 560, t) + (k % 2 ? 26 : -26), y = lerp(1820, 1420, t), s = lerp(1, 0.45, t);
+    el('ellipse', { cx: x, cy: y, rx: 22 * s, ry: 40 * s, fill: '#6f8db5', opacity: 0.9 }, g); [-1, 0, 1].forEach(d => el('circle', { cx: x + d * 12 * s, cy: y - 48 * s, r: 6 * s, fill: '#6f8db5' }, g)); } }
+  const wm = el('g', {}, g); if (sc.woman) { const [wx0, wy0, ws] = sc.woman; const wsc = ws || 1; const wq = el('g', { transform: `translate(${wx0},${wy0}) scale(${wsc}) translate(${-wx0},${-wy0})` }, wm); const wx = wx0, wy = wy0; el('ellipse', { cx: wx, cy: wy - 170, rx: 200, ry: 260, fill: 'url(#iceglow)', opacity: 0.6 }, wq);
+    el('path', { d: `M${wx - 50} ${wy} Q${wx - 60} ${wy - 200} ${wx} ${wy - 260} Q${wx + 60} ${wy - 200} ${wx + 50} ${wy} Z`, fill: '#c9dcf0', opacity: 0.95, stroke: '#5f7fa6', 'stroke-width': 4 }, wq); el('circle', { cx: wx, cy: wy - 285, r: 34, fill: '#dde9f6', opacity: 0.95, stroke: '#5f7fa6', 'stroke-width': 4 }, wq);
+    el('path', { d: `M${wx - 36} ${wy - 300} Q${wx} ${wy - 340} ${wx + 36} ${wy - 300} L${wx + 44} ${wy - 160} L${wx - 44} ${wy - 160} Z`, fill: '#0b0b14', opacity: 0.85 }, wq); }
+  const veil = el('rect', { x: -400, y: -200, width: 1900, height: 2400, fill: '#eef4fb', opacity: sc.white || 0 }, g);
+  g.appendChild(wm);
+  return (t) => { wm.setAttribute('opacity', 0.55 + 0.45 * Math.sin(t * 1.6)); veil.setAttribute('opacity', (sc.white || 0) * (0.85 + 0.15 * Math.sin(t * 2.3))); };
+});
+function fg_or(g) { return g; }
+
+defSet('hut', (g, sc, fg) => { // intérieur du refuge de montagne la nuit : cheminée au centre (sc.fire 0-1, défaut 1 ; sc.fireTo : le feu baisse / monte pendant la scène), fenêtre à droite avec blizzard (sc.face : visage blanc aux yeux bleus collé à la vitre ; sc.frost : givre qui monte sur la vitre), porte à gauche (sc.knock : elle tremble ; sc.open : grande ouverte, neige qui entre), photo encadrée (sc.photo : texte, ex. 'Hiver 1946'), moufle rouge accrochée (sc.mitten), tas de bûches (sc.wood 0-6), sc.dark
+  R(g, -400, -200, 1900, 1600, '#6b4a33', { stroke: 'none' });
+  for (let y = -150; y < 1320; y += 90) el('line', { x1: -400, y1: y, x2: 1500, y2: y, stroke: '#553a27', 'stroke-width': 6 }, g);
+  // porte
+  const dr = el('g', {}, g);
+  if (sc.open) { R(g, -10, 560, 330, 760, '#cfdcec', { 'stroke-width': 9 }); el('rect', { x: -10, y: 560, width: 330, height: 760, fill: 'url(#iceglow)', opacity: 0.6 }, g); R(dr, -170, 560, 170, 760, '#5a3a26', { 'stroke-width': 9 }); }
+  else { R(dr, -10, 560, 330, 760, '#5a3a26', { 'stroke-width': 9 }); [700, 940, 1180].forEach(y => R(dr, -10, y, 330, 22, '#3f2a1c', { 'stroke-width': 4 })); el('circle', W({ cx: 270, cy: 960, r: 16, fill: '#d4a017', 'stroke-width': 4 }), dr);
+    R(dr, 0, 1300, 310, 16, '#dfeaf6', { stroke: 'none', opacity: 0.8 }); }
+  // cheminée
+  R(g, 380, 520, 360, 800, '#8a8f98', { 'stroke-width': 9 }); for (let r = 0; r < 8; r++) for (let c = 0; c < 3; c++) R(g, 390 + c * 115 + (r % 2) * 50, 530 + r * 100, 110, 92, '#9aa1aa', { 'stroke-width': 4 });
+  R(g, 330, 1010, 460, 40, '#5a5f68', { 'stroke-width': 8 }); R(g, 440, 1060, 240, 260, '#1a1210', { 'stroke-width': 8 });
+  const fire = el('g', {}, g); const glow = el('ellipse', { cx: 560, cy: 1220, rx: 520, ry: 380, fill: 'url(#fireglow)' }, g);
+  // photo + moufle au-dessus de la cheminée
+  const ph = el('g', {}, g); R(ph, 450, 700, 220, 190, '#4a3222', { 'stroke-width': 7 }); R(ph, 470, 720, 180, 120, '#d9c9a3', { 'stroke-width': 4 });
+  el('circle', { cx: 525, cy: 760, r: 18, fill: '#6b5a48' }, ph); el('path', { d: 'M500 840 L505 785 L545 785 L550 840 Z', fill: '#e8e2d6' }, ph); el('circle', { cx: 590, cy: 790, r: 12, fill: '#6b5a48' }, ph); el('path', { d: 'M575 840 L578 802 L602 802 L605 840 Z', fill: '#3b3b4a' }, ph); el('circle', { cx: 606, cy: 812, r: 6, fill: '#e63946' }, ph);
+  T_(ph, 560, 872, sc.photo || 'Hiver 1946', 26, '#f4ecd8', { 'font-weight': 900 }); if (sc.photo === false) ph.style.display = 'none';
+  if (sc.mitten) { el('line', W({ x1: 700, y1: 960, x2: 700, y2: 1000, 'stroke-width': 4 }), g); el('path', W({ d: 'M680 1000 L680 1060 Q680 1080 700 1080 Q720 1080 720 1060 L720 1000 Z', fill: '#e63946', 'stroke-width': 5 }), g); }
+  // fenêtre
+  const win = el('g', {}, g); R(win, 820, 420, 300, 380, '#2a3550', { 'stroke-width': 9 });
+  const flakes = el('g', {}, win); const face = el('g', {}, win);
+  if (sc.face) { el('ellipse', { cx: 970, cy: 610, rx: 160, ry: 150, fill: 'url(#iceglow)', opacity: 0.7 }, face); el('path', { d: 'M880 800 L890 580 Q970 470 1050 580 L1060 800 Z', fill: '#0b0b14' }, face);
+    el('ellipse', W({ cx: 970, cy: 640, rx: 70, ry: 85, fill: '#e3effa', 'stroke-width': 5 }), face); [945, 995].forEach(x => { el('ellipse', { cx: x, cy: 630, rx: 22, ry: 16, fill: 'url(#iceglow)' }, face); el('ellipse', { cx: x, cy: 630, rx: 10, ry: 7, fill: '#eaf8ff', stroke: '#5fa8d3', 'stroke-width': 3 }, face); });
+    el('path', { d: 'M955 690 Q970 698 985 690', fill: 'none', stroke: '#7a9ab8', 'stroke-width': 4 }, face); }
+  const frost = el('path', { d: '', fill: '#f4f9ff', opacity: 0.85 }, win);
+  el('line', W({ x1: 970, y1: 420, x2: 970, y2: 800 }), win); el('line', W({ x1: 820, y1: 610, x2: 1120, y2: 610 }), win); R(win, 820, 420, 300, 380, 'none', { 'stroke-width': 9 });
+  // sol, banc, bûches
+  R(g, -400, 1320, 1900, 900, '#5a3e2a', { stroke: 'none' }); for (let x = -400; x < 1500; x += 140) el('line', { x1: x, y1: 1320, x2: x - 120, y2: 2200, stroke: '#4a3222', 'stroke-width': 5 }, g);
+  const nw = sc.wood === undefined ? 4 : sc.wood; for (let k = 0; k < nw; k++) R(g, 820 + (k % 3) * 70 - (k >= 3 ? -35 : 0), 1250 - Math.floor(k / 3) * 50, 66, 48, '#8a5a3c', { rx: 22, 'stroke-width': 5 });
+  const dark = el('rect', { x: -400, y: -200, width: 1900, height: 2400, fill: '#05070f', opacity: 0 }, fg);
+  const blow = el('g', {}, fg);
+  return (t, D) => { const p = t / D; const f0 = sc.fire === undefined ? 1 : sc.fire, f1 = sc.fireTo === undefined ? f0 : sc.fireTo; const fl = lerp(f0, f1, ease(p));
+    while (fire.firstChild) fire.removeChild(fire.firstChild);
+    if (fl > 0.02) { R(fire, 470, 1270, 180, 30, '#5a3a26', { rx: 12, 'stroke-width': 5 });
+      [[-60, 0.8], [0, 1.1], [60, 0.9]].forEach(([dx, k], i) => { const h = (90 + 120 * fl) * k * (0.85 + 0.15 * Math.sin(t * 9 + i * 2)), w = 40 + 20 * fl;
+        el('path', W({ d: `M${560 + dx - w} 1275 Q${560 + dx - w * 0.6} ${1275 - h * 0.6} ${560 + dx + Math.sin(t * 6 + i) * 10} ${1275 - h} Q${560 + dx + w * 0.6} ${1275 - h * 0.6} ${560 + dx + w} 1275 Z`, fill: '#ff8c1a', 'stroke-width': 5 }), fire);
+        el('path', { d: `M${560 + dx - w * 0.45} 1275 Q${560 + dx} ${1275 - h * 0.7} ${560 + dx + w * 0.45} 1275 Z`, fill: '#ffd23f' }, fire); }); }
+    else { R(fire, 470, 1270, 180, 30, '#2a1a12', { rx: 12, 'stroke-width': 5 }); el('circle', { cx: 540, cy: 1268, r: 6, fill: '#ff5d2a', opacity: 0.5 + 0.5 * Math.sin(t * 5) }, fire); }
+    glow.setAttribute('opacity', 0.15 + 0.85 * fl * (0.9 + 0.1 * Math.sin(t * 11)));
+    dark.setAttribute('opacity', (sc.dark ? 0.35 : 0) + (1 - fl) * 0.4);
+    while (flakes.firstChild) flakes.removeChild(flakes.firstChild);
+    for (let i = 0; i < 26; i++) { const x = 820 + ((rnd(i) * 300 + t * 260) % 300), y = 420 + ((rnd(i + 5) * 380 + t * 180 * (0.6 + rnd(i))) % 380); el('circle', { cx: x, cy: y, r: 4 + rnd(i + 2) * 4, fill: '#fff', opacity: 0.85 }, flakes); }
+    const fr = sc.frost ? (Array.isArray(sc.frost) ? lerp(sc.frost[0], sc.frost[1], ease(p)) : sc.frost) : 0;
+    frost.setAttribute('d', fr > 0 ? `M820 800 L820 ${800 - 380 * fr} Q900 ${780 - 380 * fr} 970 ${800 - 330 * fr} Q1040 ${770 - 380 * fr} 1120 ${800 - 360 * fr} L1120 800 Z` : '');
+    face.setAttribute('opacity', sc.face ? (Array.isArray(sc.face) ? clamp((p - sc.face[0]) / 0.15) : 1) : 0);
+    dr.setAttribute('transform', sc.knock && (t % 1.1) < 0.45 && Math.floor(t * 18) % 2 ? 'translate(6,0)' : '');
+    while (blow.firstChild) blow.removeChild(blow.firstChild);
+    if (sc.open) for (let i = 0; i < 70; i++) { const q = (rnd(i) + t * (0.5 + rnd(i + 3) * 0.6)) % 1; el('circle', { cx: 150 + q * 1100, cy: 640 + rnd(i + 9) * 650 + Math.sin(t * 3 + i) * 30 + q * 120, r: 5 + rnd(i + 1) * 6, fill: '#fff', opacity: 0.9 * (1 - q) }, blow); } };
+});
+
 // ---------------------------------------------------------------- EFFETS
 function fxLayer(sc, t, D, used) {
   const L = $('fxL'), SL = $('screenL'); while (L.firstChild) L.removeChild(L.firstChild); while (SL.firstChild) SL.removeChild(SL.firstChild);
@@ -746,6 +832,9 @@ function fxLayer(sc, t, D, used) {
     if (ty === 'lightning') { const p = (t - at * D) % 3; if (p < 0.25) el('rect', { x: 0, y: 0, width: 1080, height: 1920, fill: '#e8f0ff', opacity: p < 0.08 || (p > 0.14 && p < 0.2) ? 0.7 : 0 }, SL); }
     if (ty === 'blackout') { const p = clamp((t / D - at) / 0.15); el('rect', { x: 0, y: 0, width: 1080, height: 1920, fill: '#000', opacity: p }, SL); }
     if (ty === 'rain') for (let i = 0; i < 90; i++) { const x = rnd(i) * 1300 - 100, y = ((rnd(i + 7) * 2000 + t * 1800) % 2100) - 100; el('line', { x1: x, y1: y, x2: x - 18, y2: y + 60, stroke: '#bcd4ff', 'stroke-width': 4, opacity: 0.6 }, SL); }
+    if (ty === 'snow' || ty === 'blizzard') { const bz = ty === 'blizzard'; for (let i = 0; i < (bz ? 160 : 80); i++) { const sp = bz ? 1500 : 260; const x = ((rnd(i) * 1400 - (bz ? t * 900 : t * 40 * Math.sin(i))) % 1400 + 1400) % 1400 - 160, y = ((rnd(i + 7) * 2100 + t * sp * (0.5 + rnd(i + 2))) % 2100) - 100;
+      if (bz) el('line', { x1: x, y1: y, x2: x - 40, y2: y + 14, stroke: '#fff', 'stroke-width': 4 + rnd(i) * 5, 'stroke-linecap': 'round', opacity: 0.8 }, SL); else el('circle', { cx: x, cy: y, r: 4 + rnd(i + 3) * 7, fill: '#fff', opacity: 0.85 }, SL); } }
+    if (ty === 'frost') { el('rect', { x: 0, y: 0, width: 1080, height: 1920, fill: 'url(#vig)', opacity: 0 }, SL); el('rect', { x: -40, y: -40, width: 1160, height: 2000, fill: 'none', stroke: '#e8f4ff', 'stroke-width': 120, opacity: 0.35 + 0.1 * Math.sin(t * 2), rx: 200 }, SL); }
     if (ty === 'zzz') { const a = actors.get(f.target || 'yuki'); if (a && used.has(a.id)) for (let k = 0; k < 3; k++) { const p = (t * 0.6 + k / 3) % 1; T_(L, a.x + 150 + p * 120, a.y - 950 - p * 200, 'Z', 60 + k * 15, '#fff', { stroke: '#2b1e16', 'stroke-width': 6, 'paint-order': 'stroke', opacity: Math.sin(p * Math.PI) }); } }
     if (ty === 'sweat') { const a = actors.get(f.target || 'yuki'); if (a) { const p = (t * 1.5) % 1; el('path', { d: `M${a.x + 170} ${a.y - 900 + p * 80} q-20 36 0 54 q20 -18 0 -54z`, fill: '#7fd3ff', stroke: '#2b1e16', 'stroke-width': 4, opacity: 1 - p }, L); } }
     if (ty === 'question' || ty === 'exclaim') { const a = actors.get(f.target || 'yuki'); if (a) { const s = eout((t / D - at) * 5); T_(L, a.x + 120, a.y - 980 * (a.scale || 1), ty === 'question' ? '?' : '!', 160 * s, '#ffd23f', { stroke: '#2b1e16', 'stroke-width': 10, 'paint-order': 'stroke' }); } }
