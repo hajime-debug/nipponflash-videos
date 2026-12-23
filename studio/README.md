@@ -64,6 +64,7 @@ DÉCORS 2D « L'école la nuit » (ecolenuit1, 2026-12-18) : school_ext (collèg
 DÉCORS 2D « Perdus dans la neige » (neige1, 2026-12-22) : snow (montagne sous le blizzard : time day|dusk|night, sc.hut, sc.prints, sc.woman [x, y, échelle], sc.white 0-1, sc.dawn),
   hut (refuge : sc.fire / sc.fireTo, sc.face, sc.frost, sc.knock, sc.open, sc.photo, sc.mitten, sc.wood). Styles : guide, guide_frozen, ken_snow, hana, yukionna (yeux de glace).
   fx : snow, blizzard, frost. Sons : wind, crackle. Accessoires : mitten, wood. Voix : "neige" (femme des neiges, écho).
+  Ajouts neige2 (2026-12-23) : snow sc.shed [x, y, échelle] (remise à bois, sc.shedLabel), hut sc.chairsAt [[x, y, échelle]…] (chaises) et sc.barricade (chaises contre la porte), accessoire chair.
 FORMAT TUTO ABSURDE (16h, depuis le 2026-12-11) : modèle studio/stories/reverence.py + toon/src/shorts/reverence.tsx ; s'incliner = front.tilt (degrés, signe = facing).
 FORMAT VRAI OU FAUX : scène question avec "choices": ["VRAI", "FAUX"], "countdown": 3, "hold": 3.2, puis scène réponse ("overlay": "VRAI !" + overlay_green, ou "FAUX !" + overlay_red).
 
