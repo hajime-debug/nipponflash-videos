@@ -1,0 +1,104 @@
+{
+ "name": "ecolevf",
+ "engine": "toon",
+ "music": "school",
+ "scenes": [
+  {
+   "text": "Au Japon, il y a une école sans femme de ménage.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et pourtant, elle brille. Qui nettoie ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ou faux ? Trois affirmations sur l'école japonaise.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, Yuki, je me suis trompée. Et toi ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro un. Chaque jour, les élèves nettoient leur école.",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ou faux ? Trois… deux… un…",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ! Ça s'appelle le o-sôji.",
+   "say": "Vrai ! Ça s'appelle le o-sodji.",
+   "voice": "narr"
+  },
+  {
+   "text": "Balai, serpillière, chiffon… tout le monde s'y met.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les classes, les couloirs, et même les toilettes !",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro deux. L'année scolaire commence en septembre.",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ou faux ? Trois… deux… un…",
+   "voice": "narr"
+  },
+  {
+   "text": "Faux ! Au Japon, elle commence en avril.",
+   "voice": "narr"
+  },
+  {
+   "text": "Juste quand les cerisiers sont en fleurs.",
+   "voice": "narr"
+  },
+  {
+   "text": "La photo de classe sous les fleurs roses, c'est un classique.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et les vacances d'été ? Environ quarante jours seulement.",
+   "voice": "narr"
+  },
+  {
+   "text": "Numéro trois. Dès six ans, on va à l'école sans ses parents.",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ou faux ? Trois… deux… un…",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ! À pied, avec un gros cartable sur le dos.",
+   "voice": "narr"
+  },
+  {
+   "text": "Souvent en petit groupe avec les enfants du quartier.",
+   "voice": "narr"
+  },
+  {
+   "text": "Certains prennent même le train tout seuls !",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, l'école apprend aussi à se débrouiller.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, à six ans, je ne savais même pas plier mon pull.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu avais trouvé la fausse ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}

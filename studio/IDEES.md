@@ -36,7 +36,7 @@
 - Inemuri déjà fait (train) ; ojigi déjà fait (salut)
 - ~~Cartes de visite (meishi) tendues à deux mains~~ fait (troiserreurs, jamais, 2026-12-13) ; faits aussi : ~~téléphone dans le train~~, ~~se moucher en public~~
 - Pas de poubelles déjà fait ; tri des déchets
-- Uniformes et règles des écoles ; club après les cours (bukatsu)
+- École : ~~o-sōji (les élèves nettoient l'école), rentrée en avril sous les cerisiers + vacances d'été d'environ 40 jours, aller à l'école seul dès 6 ans~~ fait (ecolevf, vrai/faux, 2026-12-23) ; déjà faits avant : kyushoku (repas servi en classe, 08/12), chaussons ; reste : uniformes et règles, clubs après les cours (bukatsu)
 - ~~Hôtels capsules~~ fait (combien, prix, 2026-12-14) ; fait aussi : ~~melons de Yubari à 5,8 M de yens (enchères 2026)~~
 - ~~Ekiben : bentos des gares~~ fait (gares, liste, 2026-12-16) ; faits aussi : ~~certificat de retard~~, ~~tampons de gare (eki stamp)~~ ; reste : mélodies de départ (beaucoup supprimées par JR East en 2025, vérifier)
 - Hôtels avec robots, cafés à chats ou à hiboux
