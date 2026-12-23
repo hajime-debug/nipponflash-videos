@@ -22,7 +22,7 @@
 
 ## Réserve de thèmes pas encore traités (à vérifier avant usage, puis à barrer)
 - ~~Toilettes high-tech (washlet, bruit d'eau « Otohime »)~~ fait (troischoses, liste, 2026-12-11)
-- Parapluies transparents partagés ou oubliés (housses à parapluie déjà faites dans troischoses)
+- Parapluies transparents partagés ou oubliés (housses à parapluie déjà faites dans troischoses) ; ~~oubliés aux objets trouvés~~ fait (parapluie, tuto 16h, 2026-12-23)
 - ~~Gachapon et capsules~~ fait (combien, prix, 2026-12-14)
 - ~~Taxis à porte automatique~~ fait (troischoses) ; reste : chauffeurs en gants blancs
 - ~~Escalator : à gauche à Tokyo, à droite à Osaka~~ fait (vraioufaux, vrai/faux, 2026-12-12)
@@ -55,3 +55,4 @@
 - ~~Ōsōji : le grand ménage se fait fin décembre (pas au printemps) pour accueillir le dieu de l'année ; chez les voisins, le chat, le mont Fuji astiqué~~ (osoji, 20/12)
 - ~~Gâteau de Noël (Christmas cake) : shortcake fraises-crème, pas de bûche, mangé le 24 au soir, réservé longtemps à l'avance ; réserver en juillet, mille fraises, le Fuji à la fraise, tout le Japon à la cuillère~~ (gateaunoel, 21/12)
 - ~~Yuzuyu : au solstice d'hiver (tōji, 22/12) on met des yuzus dans le bain (contre le rhume, même les capybaras des zoos) ; cent yuzus, voisins et capybaras dans la baignoire, le Japon devient un onsen, le Fuji flotte comme un canard~~ (yuzuyu, 22/12)
+- ~~Parapluie oublié dans le train : les objets trouvés de la police (Tokyo, des centaines de milliers de parapluies par an, presque tous transparents, très peu réclamés, recyclés au bout de 3 mois) ; l'entrepôt, les ouvrir un par un jusqu'à l'hiver, tout le Japon en file, plus jamais de pluie~~ (parapluie, 23/12)

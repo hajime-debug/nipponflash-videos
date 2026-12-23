@@ -1,0 +1,127 @@
+{
+ "name": "parapluie",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Si tu oublies ton parapluie dans le train à Tokyo…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens en rachètent un au konbini.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, les objets oubliés sont rapportés.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ton parapluie part aux objets trouvés de la police.",
+   "voice": "narr"
+  },
+  {
+   "text": "À Tokyo, ils reçoivent des millions d'objets par an.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et des centaines de milliers de parapluies.",
+   "voice": "narr"
+  },
+  {
+   "text": "Presque tous transparents. Presque tous identiques.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et presque personne ne vient les chercher.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au bout de trois mois, ils sont recyclés.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, va chercher ton parapluie.",
+   "voice": "narr"
+  },
+  {
+   "text": "On t'ouvre un entrepôt rempli de parapluies.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tu dis : il est transparent.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le policier soupire, très poliment.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, ouvre-les un par un.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pour trouver le tien.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tu en ouvres un. Pas le tien. Un autre. Pas le tien.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le matin passe. Puis l'hiver.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il commence à pleuvoir dans l'entrepôt.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, rends tous les autres à leurs propriétaires.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tout Tokyo fait la queue devant toi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Puis tout le Japon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Les policiers font des révérences à chaque parapluie.",
+   "voice": "narr"
+  },
+  {
+   "text": "Chacun repart avec un parapluie transparent.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le ciel s'ouvre. Il ne pleut plus jamais.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu as encore les mains vides.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toi, tu as déjà perdu un parapluie ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et surtout, n'oublie jamais une chose.",
+   "voice": "narr"
+  }
+ ]
+}
