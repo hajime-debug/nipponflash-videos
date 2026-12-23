@@ -384,6 +384,28 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=amuyQmbjxzI",
    "note": "vidéo faite le jour même (manquait le matin du 22/12)"
+  },
+  "2026-12-23": {
+   "video": "ecolevf",
+   "file": "videos/ecolevf.mp4",
+   "format": "vraifaux",
+   "engine": "toon",
+   "voice": "omnivoice (narr), pauses 0.32 s ; voix vidIQ de la semaine 2026-W52 non faite : solde vidIQ 8 crédits (< 60)",
+   "duree": 74.2,
+   "themes": [
+    "o-sōji : les élèves nettoient eux-mêmes l'école (classes, couloirs, toilettes)",
+    "année scolaire qui commence en avril (cerisiers), vacances d'été d'environ 40 jours",
+    "aller à l'école sans ses parents dès 6 ans (à pied en groupe, parfois en train)"
+   ],
+   "postId": "534e8116-57c6-4c22-b1d3-6a9ec596562c",
+   "publicationIds": {
+    "youtube": "cea1bde2-eb7b-4aec-920b-0450a6cb19ed",
+    "tiktok": "f1ca7a01-2ce9-47d3-862a-c7a9561e9494"
+   },
+   "tiktok": "scheduled",
+   "youtube": "pending",
+   "youtubeReason": "quota vidIQ de 3 envois YouTube/jour atteint (12h + 16h du 23/12 + autre) ; réouverture 2026-12-24T08:00Z (minuit Pacifique) ; brouillon gardé, à publier après avec un nouveau publishAt",
+   "youtubeUrl": null
   }
  },
  "vidiqVoiceWeeks": {
