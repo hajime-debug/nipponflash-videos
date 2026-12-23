@@ -1477,6 +1477,26 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=0I9BBm8MpY8",
    "publishAt": "2026-12-22T16:00:00+01:00"
+  },
+  "2026-12-23": {
+   "video": "parapluie",
+   "file": "videos/parapluie.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 84.9,
+   "themes": [
+    "parapluie oublié dans le train : au Japon les objets oubliés vont aux objets trouvés de la police (Tokyo : des centaines de milliers de parapluies par an, presque tous transparents, très peu réclamés, recyclés au bout de 3 mois)"
+   ],
+   "postId": "8e7f3b74-d3da-4c99-b92c-20d89d2993bf",
+   "publicationIds": {
+    "tiktok": "8d59cf43-2cf5-45c5-aaf8-d4496c9caadb",
+    "youtube": "d8b0247a-78ae-4fdd-a8f5-4a744ffe3a89"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=nVjZlEfAT74",
+   "publishAt": "2026-12-23T16:00:00+01:00"
   }
  }
 }
