@@ -1,0 +1,1068 @@
+{
+ "name": "neige3",
+ "engine": "2d",
+ "music": "suspense",
+ "scenes": [
+  {
+   "set": "hut",
+   "mitten": true,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.12,
+   "fireTo": 0.06,
+   "face": true,
+   "frost": 0.4,
+   "text": "Le feu est presque éteint. Ken dort. Et elle me regarde par la fenêtre.",
+   "badge": "ÉPISODE 3",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 460,
+     "y": 1880,
+     "scale": 1.05,
+     "act": "scared",
+     "face": "scared"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.15
+    ],
+    "x": [
+     540,
+     620
+    ],
+    "y": [
+     1100,
+     1000
+    ]
+   },
+   "fx": [
+    "vignette",
+    "red",
+    "frost"
+   ],
+   "sfx": [
+    [
+     "wind",
+     0.05
+    ],
+    [
+     "heartbeat",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": true,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.1,
+   "text": "Précédemment : la femme des neiges tient une moufle rouge. Ken s'est endormi. Et elle a éteint le feu par la cheminée.",
+   "actors": [
+    {
+     "id": "ken",
+     "style": "ken_snow",
+     "x": 540,
+     "y": 1950,
+     "scale": 1.15,
+     "act": "sit+sleep",
+     "face": "sleep"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "y": [
+     1150,
+     1200
+    ]
+   },
+   "fx": [
+    "vignette",
+    "snow"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.05
+    ],
+    [
+     "wind",
+     0.4
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": true,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.1,
+   "text": "Cette fois, c'est moi qui choisis. Je montre la moufle !",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 420,
+     "y": 1860,
+     "scale": 1.05,
+     "act": "point",
+     "face": "determined"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.05,
+     1.15
+    ],
+    "x": [
+     540,
+     620
+    ],
+    "y": [
+     1150,
+     1050
+    ]
+   },
+   "fx": [
+    "vignette",
+    {
+     "type": "exclaim",
+     "at": 0.5,
+     "target": "yuki"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.1,
+   "lines": [
+    {
+     "text": "Non ! Pas celle-là ! Laisse-la où elle est !",
+     "voice": "old",
+     "who": "Mamie Hana",
+     "by": "hana"
+    }
+   ],
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 720,
+     "y": 1850,
+     "scale": 1.0,
+     "act": "hold",
+     "face": "determined",
+     "prop": "mitten"
+    },
+    {
+     "id": "hana",
+     "style": "hana",
+     "x": 250,
+     "y": 1850,
+     "scale": 1.0,
+     "act": "point",
+     "face": "shock"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.08
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "creak",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.1,
+   "face": true,
+   "frost": 0.5,
+   "text": "Trop tard. Je colle la moufle contre la vitre.",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 860,
+     "y": 1880,
+     "scale": 1.0,
+     "act": "hold",
+     "face": "scared",
+     "prop": "mitten",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.05,
+     1.2
+    ],
+    "x": [
+     700,
+     850
+    ],
+    "y": [
+     1100,
+     1000
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.1,
+   "face": true,
+   "frost": 0.5,
+   "text": "Et d'un coup… le vent s'arrête. Plus un bruit.",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 860,
+     "y": 1880,
+     "scale": 1.0,
+     "act": "idle",
+     "face": "surprised",
+     "prop": "mitten",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.1,
+     1.2
+    ],
+    "x": [
+     850,
+     900
+    ],
+    "y": [
+     1000,
+     950
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "bell_far",
+     0.4
+    ]
+   ]
+  },
+  {
+   "set": "snow",
+   "time": "night",
+   "white": 0.1,
+   "lines": [
+    {
+     "text": "Oh… la moufle de ma petite Yuki…",
+     "say": "Oh… la moufle de ma petite Youki…",
+     "voice": "neige",
+     "who": "La femme des neiges",
+     "by": "onna"
+    }
+   ],
+   "actors": [
+    {
+     "id": "onna",
+     "style": "yukionna",
+     "x": 540,
+     "y": 1950,
+     "scale": 1.35,
+     "act": "hold",
+     "face": "cry",
+     "opacity": 0.92,
+     "prop": "mitten"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "y": [
+     1250,
+     1200
+    ]
+   },
+   "fx": [
+    "snow",
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "bell_far",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.1,
+   "face": true,
+   "lines": [
+    {
+     "text": "Qui êtes-vous ? Pourquoi vous m'appelez ma fille ?",
+     "voice": "narr",
+     "who": "Yuki",
+     "by": "yuki"
+    }
+   ],
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 820,
+     "y": 1880,
+     "scale": 1.0,
+     "act": "talk",
+     "face": "scared",
+     "prop": "mitten",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.05,
+     1.15
+    ],
+    "x": [
+     760,
+     820
+    ],
+    "y": [
+     1100,
+     1050
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "snow",
+   "time": "night",
+   "white": 0.1,
+   "lines": [
+    {
+     "text": "Hiver mille neuf cent quarante-six. Ma fille de sept ans est sortie chercher du bois. Seule.",
+     "voice": "neige",
+     "who": "La femme des neiges",
+     "by": "onna"
+    }
+   ],
+   "actors": [
+    {
+     "id": "onna",
+     "style": "yukionna",
+     "x": 540,
+     "y": 1900,
+     "scale": 1.2,
+     "act": "idle",
+     "face": "sad",
+     "opacity": 0.9,
+     "prop": "mitten"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "y": [
+     1200,
+     1150
+    ]
+   },
+   "fx": [
+    "snow",
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "wind",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "snow",
+   "time": "night",
+   "white": 0.5,
+   "shed": [
+    820,
+    1360,
+    0.8
+   ],
+   "lines": [
+    {
+     "text": "Je l'ai cherchée toute la nuit. Le froid a fini par me prendre. Depuis, à chaque tempête, je l'appelle.",
+     "voice": "neige",
+     "who": "La femme des neiges",
+     "by": "onna"
+    }
+   ],
+   "actors": [
+    {
+     "id": "onna",
+     "style": "yukionna",
+     "x": 400,
+     "y": 1800,
+     "scale": 1.0,
+     "act": "walk",
+     "face": "cry",
+     "opacity": 0.8,
+     "to": [
+      620,
+      1760
+     ]
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.1
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "blizzard",
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "wind",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.1,
+   "face": true,
+   "lines": [
+    {
+     "text": "Comment vous vous appelez ?",
+     "voice": "narr",
+     "who": "Yuki",
+     "by": "yuki"
+    },
+    {
+     "text": "Fuyu.",
+     "say": "Fouyou.",
+     "voice": "neige",
+     "who": "La femme des neiges"
+    }
+   ],
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 820,
+     "y": 1880,
+     "scale": 1.0,
+     "act": "talk",
+     "face": "surprised",
+     "prop": "mitten",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.1,
+     1.2
+    ],
+    "x": [
+     820,
+     860
+    ],
+    "y": [
+     1050,
+     1000
+    ]
+   },
+   "fx": [
+    "vignette",
+    {
+     "type": "exclaim",
+     "at": 0.7,
+     "target": "yuki"
+    }
+   ],
+   "sfx": [
+    [
+     "bell_far",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.1,
+   "text": "Fuyu. Le prénom écrit derrière la photo. La femme sur la photo, c'est elle !",
+   "say": "Fouyou. Le prénom écrit derrière la photo. La femme sur la photo, c'est elle !",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 540,
+     "y": 1900,
+     "scale": 1.1,
+     "act": "shock",
+     "face": "shock",
+     "prop": "mitten"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.15
+    ],
+    "x": [
+     540,
+     560
+    ],
+    "y": [
+     1150,
+     1000
+    ]
+   },
+   "fx": [
+    "vignette",
+    "flash"
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.1,
+   "text": "Derrière moi, un bruit de glace. Ken !",
+   "actors": [
+    {
+     "id": "ken",
+     "style": "ken_snow",
+     "x": 540,
+     "y": 1950,
+     "scale": 1.15,
+     "act": "sit+sleep",
+     "face": "sleep"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "y": [
+     1200,
+     1200
+    ]
+   },
+   "fx": [
+    "vignette",
+    "frost",
+    "red"
+   ],
+   "sfx": [
+    [
+     "crash",
+     0.1
+    ],
+    [
+     "heartbeat",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.08,
+   "text": "Personne ne l'a réveillé. Ses cheveux, ses mains, ses joues : tout est blanc. Il est devenu une statue de givre.",
+   "actors": [
+    {
+     "id": "ken",
+     "style": "ken_frozen",
+     "x": 540,
+     "y": 1950,
+     "scale": 1.15,
+     "act": "sit+sleep",
+     "face": "sleep"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.05,
+     1.18
+    ],
+    "y": [
+     1200,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette",
+    "frost",
+    "red"
+   ],
+   "sfx": [
+    [
+     "crash",
+     0.05
+    ],
+    [
+     "wind",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.08,
+   "lines": [
+    {
+     "text": "Il respire encore. Si le blizzard s'arrête avant l'aube, il se réveillera. Sinon… pas avant le printemps.",
+     "voice": "old",
+     "who": "Mamie Hana",
+     "by": "hana"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hana",
+     "style": "hana",
+     "x": 360,
+     "y": 1860,
+     "scale": 1.0,
+     "act": "talk",
+     "face": "sad"
+    },
+    {
+     "id": "ken",
+     "style": "ken_frozen",
+     "x": 780,
+     "y": 1900,
+     "scale": 1.0,
+     "act": "sit+sleep",
+     "face": "sleep",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.05,
+     1.12
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette",
+    "frost"
+   ],
+   "sfx": [
+    [
+     "crackle",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.08,
+   "text": "Puis Mamie Hana s'assoit. Elle pleure.",
+   "actors": [
+    {
+     "id": "hana",
+     "style": "hana",
+     "x": 540,
+     "y": 1900,
+     "scale": 1.1,
+     "act": "sit+cry",
+     "face": "cry"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "y": [
+     1200,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "crackle",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.08,
+   "lines": [
+    {
+     "text": "Cette moufle rouge… elle est à moi. Cette nuit-là, le gardien du refuge m'a trouvée dans la neige. J'avais sept ans.",
+     "voice": "old",
+     "who": "Mamie Hana",
+     "by": "hana"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hana",
+     "style": "hana",
+     "x": 380,
+     "y": 1880,
+     "scale": 1.05,
+     "act": "sit+talk",
+     "face": "cry"
+    },
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 800,
+     "y": 1860,
+     "scale": 1.0,
+     "act": "idle",
+     "face": "shock",
+     "prop": "mitten",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.05,
+     1.15
+    ],
+    "x": [
+     540,
+     530
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette",
+    {
+     "type": "question",
+     "at": 0.7,
+     "target": "yuki"
+    }
+   ],
+   "sfx": [
+    [
+     "heartbeat",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.08,
+   "lines": [
+    {
+     "text": "Le gardien m'a donné un autre nom : Hana. Mais mon vrai prénom… Je n'ai jamais osé le dire.",
+     "voice": "old",
+     "who": "Mamie Hana",
+     "by": "hana"
+    }
+   ],
+   "actors": [
+    {
+     "id": "hana",
+     "style": "hana",
+     "x": 540,
+     "y": 1900,
+     "scale": 1.15,
+     "act": "sit+cry",
+     "face": "sad"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.05,
+     1.2
+    ],
+    "y": [
+     1150,
+     1100
+    ]
+   },
+   "fx": [
+    "vignette"
+   ],
+   "sfx": [
+    [
+     "bell_far",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 1,
+   "fire": 0.08,
+   "fireTo": 0.03,
+   "face": true,
+   "frost": [
+    0.5,
+    1.0
+   ],
+   "knock": true,
+   "lines": [
+    {
+     "text": "Yuki… rends-moi sa moufle… et viens avec moi sur le col.",
+     "say": "Youki… rends-moi sa moufle… et viens avec moi sur le col.",
+     "voice": "neige",
+     "who": "La femme des neiges"
+    }
+   ],
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 640,
+     "y": 1880,
+     "scale": 1.0,
+     "act": "scared",
+     "face": "scared",
+     "prop": "mitten",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "x": [
+     700,
+     800
+    ],
+    "y": [
+     1100,
+     1050
+    ]
+   },
+   "fx": [
+    "vignette",
+    "blizzard",
+    "red"
+   ],
+   "sfx": [
+    [
+     "wind",
+     0.05
+    ],
+    [
+     "knock",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 0,
+   "fire": 0.03,
+   "fireTo": 0.01,
+   "knock": true,
+   "dark": true,
+   "text": "Quatre heures du matin. Plus une bûche. Les chaises craquent contre la porte. Et le feu… va s'éteindre.",
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 360,
+     "y": 1860,
+     "scale": 1.0,
+     "act": "cower",
+     "face": "shock",
+     "prop": "mitten"
+    },
+    {
+     "id": "hana",
+     "style": "hana",
+     "x": 780,
+     "y": 1860,
+     "scale": 1.0,
+     "act": "scared",
+     "face": "shock",
+     "flip": true
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ],
+    "y": [
+     1150,
+     1150
+    ]
+   },
+   "fx": [
+    "vignette",
+    "red",
+    "shake",
+    "blizzard"
+   ],
+   "sfx": [
+    [
+     "creak",
+     0.1
+    ],
+    [
+     "crash",
+     0.45
+    ],
+    [
+     "heartbeat",
+     0.7
+    ]
+   ]
+  },
+  {
+   "set": "hut",
+   "mitten": false,
+   "barricade": true,
+   "wood": 0,
+   "fire": 0.02,
+   "knock": true,
+   "text": "Tu fais quoi ? Réponds un, deux ou trois en commentaire, ou propose ta propre idée. Le prochain épisode est le dernier : ton choix décide de la fin ! Abonne-toi pour voir l'épisode quatre !",
+   "choices": [
+    "Hana sort avec moi",
+    "Je lui rends la moufle",
+    "On tient jusqu'à l'aube"
+   ],
+   "choices_at": 0.04,
+   "choices_cta": "RÉPONDS 1, 2 OU 3 !",
+   "countdown": 3,
+   "hold": 3.2,
+   "actors": [
+    {
+     "id": "yuki",
+     "style": "yuki_coat",
+     "x": 540,
+     "y": 2620,
+     "scale": 1.4,
+     "act": "hold",
+     "face": "scared",
+     "prop": "mitten"
+    }
+   ],
+   "cam": {
+    "z": [
+     1.0,
+     1.04
+    ]
+   },
+   "fx": [
+    "vignette",
+    "snow"
+   ],
+   "sfx": [
+    [
+     "tick",
+     0.75
+    ]
+   ]
+  }
+ ]
+}
