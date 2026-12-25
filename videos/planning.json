@@ -416,10 +416,10 @@
   "arc": {
    "titre": "Perdus dans la neige",
    "slug": "neige",
-   "episode": 2,
+   "episode": 3,
    "totalPrevu": 4,
    "debut": "2026-12-23",
-   "finPrevue": "épisode 4 (2026-12-26) — au plus tard épisode 5",
+   "finPrevue": "épisode 4 (2026-12-27) — décalée d'un jour : aucun épisode le 25/12",
    "verite": "La femme des neiges (Yuki-onna, vraie légende japonaise) du mont Shirakami (fictif) est l'esprit de Fuyu, une mère prise dans le blizzard de l'hiver 1946 alors qu'elle cherchait sa fille de 7 ans, Yuki, partie seule chercher du bois. Fuyu est morte de froid en serrant une moufle rouge de sa fille ; depuis, à chaque grand blizzard, elle revient chercher « Yuki ». Règles : 1) quiconque s'endort dans la neige devient une statue de givre (vivant mais figé) ; les gelés se réveillent si le blizzard s'arrête avant l'aube, sinon ils restent figés jusqu'à la fin de l'hiver ; 2) elle ne peut pas entrer là où un feu brûle ; 3) elle imite la voix des gens qu'on aime pour attirer dehors ; 4) elle ne fait aucun mal à une fille qui s'appelle Yuki : elle croit que c'est sa fille et veut l'emmener sur le col (si notre Yuki la suit, elle disparaît dans la tempête) ; 5) le blizzard ne s'arrête pour de bon que si elle retrouve sa vraie fille. Vérité cachée : la petite Yuki de 1946 a survécu. Recueillie par le gardien du refuge, elle a grandi ici : c'est Mamie Hana (« Hana » est le surnom que le gardien lui a donné ; son vrai prénom est Yuki). La moufle rouge accrochée au-dessus de la cheminée est la sienne, l'autre est dans la main de la femme des neiges ; la photo « Hiver 1946 » montre Fuyu et sa fille. Mamie Hana a toujours eu trop peur d'affronter le blizzard. Comment s'en sortir : garder le feu allumé, ne pas s'endormir, ne pas suivre la voix, puis réunir la mère et la fille avant l'aube : Mamie Hana sort avec la moufle rouge et dit « Maman, c'est moi, Yuki. J'ai vécu. » ; la mère la reconnaît, comprend que sa fille a eu une longue vie, lui rend l'autre moufle, s'apaise et disparaît ; le blizzard s'arrête et M. Mori se réveille. Fins selon les votes : heureuse = réunion avant l'aube, tous sauvés ; tragique = notre Yuki suit la voix ou s'endort dans la neige et disparaît dans la tempête (Ken et Hana survivent) ; amère = ils tiennent jusqu'à l'aube près du feu, mais M. Mori reste figé jusqu'au printemps et la femme des neiges reviendra au prochain blizzard.",
    "indicesSemes": {
     "1": [
@@ -439,30 +439,40 @@
      "elle imite la voix de la mère de Ken ; Ken s'endort une seconde dans la neige (début de gel)",
      "Hana tremble, décroche la photo et la cache ; au dos, le prénom « Fuyu » (= hiver)",
      "elle ne peut pas entrer : elle monte sur le toit et fait tomber la neige dans la cheminée"
+    ],
+    "3": [
+     "la femme des neiges s'arrête devant la moufle rouge : « la moufle de ma petite Yuki »",
+     "elle raconte l'hiver 1946 : sa fille de 7 ans sortie seule chercher du bois, elle l'a cherchée jusqu'à mourir de froid ; depuis, à chaque tempête, elle l'appelle",
+     "son prénom est Fuyu (celui écrit au dos de la photo) : la femme de la photo, c'est elle",
+     "Ken, que personne n'a réveillé, devient une statue de givre (il respire ; se réveillera si le blizzard s'arrête avant l'aube)",
+     "Hana avoue à moitié : la moufle est à elle, le gardien l'a trouvée dans la neige cette nuit-là, à 7 ans, et lui a donné le nom de Hana ; elle n'a jamais osé dire son vrai prénom",
+     "4 h du matin, plus une bûche, le feu va s'éteindre ; Fuyu demande à notre Yuki de lui rendre la moufle et de venir sur le col"
     ]
    },
    "resume": [
     "Ép. 1 (aucun vote sur le genre : Yuki choisit seule « Perdus dans la neige », dit dans la vidéo) : fait réel, record de neige au sol au mont Ibuki (11,82 m, 1927) ; randonnée en raquettes sur le mont Shirakami (fictif) avec Ken et le guide M. Mori (voix deep) ; le blizzard arrive, tout devient blanc, Mori disparaît ; une voix de femme chante et appelle « Yuki… » ; Ken : « Qui connaît ton prénom, ici ? » ; Mori est assis dans la neige, endormi, couvert de givre comme une statue (il respire encore) ; autour, des traces de pieds nus qui s'arrêtent au milieu de la neige ; ils trouvent un refuge ; Mamie Hana (voix old) : « Tant que le feu brûle, elle ne peut pas entrer » ; fait réel : la Yuki-onna, femme des neiges en kimono blanc dont le souffle gèle les voyageurs ; Ken : « yuki » veut dire neige, elle a ton prénom ; photo « Hiver 1946 » (femme + petite fille) et une seule moufle rouge au-dessus de la cheminée ; la voix de Mori derrière la porte (« J'ai si froid ») : Hana : n'ouvrez pas, elle imite la voix des gens qu'on aime ; il ne reste qu'une bûche, le bois est dans la remise dehors ; visage blanc aux yeux bleus à la fenêtre : « Yuki… ma fille… viens avec moi… » ; une rafale arrache la porte, le feu s'éteint presque.",
-    "Ép. 2 (vote : les 2 commentaires, YouTube et TikTok, proposent la même combinaison « brûler les chaises PUIS aller à la remise ») : Ken brûle une chaise, le feu remonte et la femme des neiges recule ; Hana : trois chaises = dix minutes ; Yuki et Ken vont à la remise (nouveau décor snow sc.shed) ; idée TikTok : Yuki lance une chaise à la figure de la femme des neiges, la chaise passe à travers elle et tombe en glace (c'est un fantôme) ; elle dit « Yuki… comme tu as grandi… » et tient une moufle rouge identique ; Ken : elle te regarde comme une maman ; les bras pleins de bûches, Ken entend la voix de sa mère et s'endort une seconde dans la neige ; Yuki le traîne au refuge ; idée TikTok : porte barricadée avec les chaises, bûches dans le feu ; Hana : garde-le éveillé ; Yuki parle de la moufle, Hana cache la photo, au dos le prénom « Fuyu » (= hiver) ; des pas sur le toit : elle éteint le feu par la cheminée ; la neige tombe dans le foyer et Ken ferme les yeux."
+    "Ép. 2 (vote : les 2 commentaires, YouTube et TikTok, proposent la même combinaison « brûler les chaises PUIS aller à la remise ») : Ken brûle une chaise, le feu remonte et la femme des neiges recule ; Hana : trois chaises = dix minutes ; Yuki et Ken vont à la remise (nouveau décor snow sc.shed) ; idée TikTok : Yuki lance une chaise à la figure de la femme des neiges, la chaise passe à travers elle et tombe en glace (c'est un fantôme) ; elle dit « Yuki… comme tu as grandi… » et tient une moufle rouge identique ; Ken : elle te regarde comme une maman ; les bras pleins de bûches, Ken entend la voix de sa mère et s'endort une seconde dans la neige ; Yuki le traîne au refuge ; idée TikTok : porte barricadée avec les chaises, bûches dans le feu ; Hana : garde-le éveillé ; Yuki parle de la moufle, Hana cache la photo, au dos le prénom « Fuyu » (= hiver) ; des pas sur le toit : elle éteint le feu par la cheminée ; la neige tombe dans le foyer et Ken ferme les yeux.",
+    "Ép. 3 (aucun vote lisible : neige2 n'était pas encore sur YouTube, TikTok non lu faute de crédits ; Yuki choisit seule « 2 Je montre la moufle », dit « Cette fois, c'est moi qui choisis ») : Hana veut l'en empêcher ; Yuki colle la moufle rouge contre la vitre, le vent s'arrête ; la femme des neiges : « la moufle de ma petite Yuki » ; elle raconte l'hiver 1946 (sa fille de 7 ans sortie seule chercher du bois, elle l'a cherchée jusqu'à ce que le froid la prenne) ; elle s'appelle Fuyu, la femme de la photo ; personne n'a réveillé Ken : il devient une statue de givre (Hana : il se réveillera si le blizzard s'arrête avant l'aube, sinon au printemps) ; Hana pleure et avoue à moitié : la moufle est à elle, le gardien l'a trouvée dans la neige à 7 ans et l'a appelée Hana, elle n'a jamais osé dire son vrai prénom ; Fuyu : « rends-moi sa moufle et viens avec moi sur le col » ; 4 h du matin, plus une bûche, les chaises craquent, le feu va s'éteindre."
    ],
    "choix": [
-    "1 Je sors la chasser",
-    "2 Je montre la moufle",
-    "3 Je réveille Ken"
+    "1 Hana sort avec moi",
+    "2 Je lui rends la moufle",
+    "3 On tient jusqu'à l'aube"
    ],
-   "choixNotes": "1 = piège (Yuki sort, la femme des neiges l'appelle « ma fille » et l'emmène vers le col ; Ken ou Hana doit la rattraper, Yuki commence à geler — voire fin tragique anticipée si elle la suit) ; 2 = bon choix révélateur (la femme des neiges s'arrête, parle de sa fille perdue en 1946, nomme « Fuyu » ; Hana pleure et avoue à moitié) ; 3 = sûr mais amer (Ken est sauvé, mais le feu s'éteint presque et il faut tout rallumer : on perd du temps avant l'aube). Épisode 3 = avant-dernier : préciser que l'épisode 4 est le dernier.",
+   "choixNotes": "ÉPISODE 4 = FINAL. 1 = bonne fin (heureuse) : Hana sort avec Yuki et la moufle, dit « Maman, c'est moi, Yuki. J'ai vécu. » ; Fuyu la reconnaît, lui rend l'autre moufle, s'apaise et disparaît ; le blizzard s'arrête avant l'aube, Ken et M. Mori se réveillent. 2 = piège (tragique) : notre Yuki sort seule rendre la moufle, Fuyu la prend pour sa fille et l'emmène sur le col ; elle disparaît dans la tempête (Hana, enfin, dit la vérité trop tard ; Ken et Mori se réveillent quand même au printemps / ou fin expliquée selon le vote). 3 = amère : ils brûlent tout ce qui reste et tiennent jusqu'à l'aube ; ils survivent, mais Ken et M. Mori restent gelés jusqu'au printemps et Fuyu reviendra au prochain blizzard ; Hana n'a jamais dit son prénom. Une idée « autre » populaire peut remplacer.",
    "personnages": {
     "yuki": "yuki_coat, voix narr (whisper pour chuchoter)",
-    "ken": "style ken_snow (bonnet jaune), voix mid ; ép. 2 : s'est endormi une seconde dans la neige (début de gel), à garder éveillé",
+    "ken": "style ken_snow (bonnet jaune), voix mid ; ép. 3 : devenu statue de givre (style ken_frozen, ajouté dans engine2d.html) — se réveille si le blizzard s'arrête avant l'aube",
     "mori": "M. Mori, guide, style guide (statue de givre : guide_frozen), voix deep ; gelé dans la neige (ép. 1)",
-    "hana": "Mamie Hana, gardienne du refuge, style hana, voix old ; en vérité la petite Yuki de 1946",
-    "onna": "la femme des neiges (Yuki-onna, esprit de Fuyu), style yukionna (kimono blanc, yeux bleus de glace), voix neige (fille 0,9 + écho, ajoutée dans tts5.py) ; ép. 2 : fantôme (une chaise passe à travers elle), tient l'autre moufle rouge, imite la mère de Ken"
+    "hana": "Mamie Hana, gardienne du refuge, style hana, voix old ; en vérité la petite Yuki de 1946 ; ép. 3 : avoue que la moufle est à elle et que le gardien l'a trouvée à 7 ans et appelée Hana, sans dire encore son vrai prénom",
+    "onna": "la femme des neiges (Yuki-onna, esprit de Fuyu), style yukionna (kimono blanc, yeux bleus de glace), voix neige (fille 0,9 + écho, ajoutée dans tts5.py) ; ép. 2 : fantôme (une chaise passe à travers elle), tient l'autre moufle rouge, imite la mère de Ken ; ép. 3 : dit s'appeler Fuyu et raconte l'hiver 1946"
    },
    "decors": [
     "snow (montagne sous le blizzard : time day/dusk/night, hut, prints, woman [x, y, échelle], white, dawn) — ajouté pour neige1",
     "hut (intérieur du refuge : fire/fireTo, face, frost, knock, open, photo, mitten, wood, dark) — ajouté pour neige1",
     "fx snow, blizzard, frost ; sons wind, crackle ; accessoires mitten, wood",
-    "ajouts neige2 : snow sc.shed [x, y, échelle] (remise à bois) ; hut sc.chairsAt, sc.barricade (chaises contre la porte) ; accessoire chair"
+    "ajouts neige2 : snow sc.shed [x, y, échelle] (remise à bois) ; hut sc.chairsAt, sc.barricade (chaises contre la porte) ; accessoire chair",
+    "ajouts neige3 : style ken_frozen (Ken en statue de givre)"
    ],
    "regles": [
     "ne t'endors pas dans la neige",
@@ -477,6 +487,14 @@
       "3 Je lui réponds"
      ],
      "gagnant": "combinaison 2 puis 1 « On brûle les chaises, puis je cours à la remise » (2 votes : 1 YouTube, 1 TikTok)"
+    },
+    "2": {
+     "choix": [
+      "1 Je sors la chasser",
+      "2 Je montre la moufle",
+      "3 Je réveille Ken"
+     ],
+     "gagnant": "aucun vote lisible — Yuki choisit seule « 2 Je montre la moufle »"
     }
    }
   },
@@ -738,11 +756,29 @@
      "youtube": "3202e6b7-71f1-42ec-bce3-cd7b4e5e526f"
     },
     "tiktok": "scheduled",
-    "youtube": "pending",
-    "youtubeUrl": null,
+    "youtube": "scheduled",
+    "youtubeUrl": "https://www.youtube.com/watch?v=hjAc6u7oDnY",
     "voice": "omni",
     "duree": 116.9,
-    "note": "Voix OmniVoice (pas de repli). Répliques de Ken refaites après retranscription (« J'ai… tellement sommeil… » mal dit → « Je suis si fatigué… j'ai sommeil… », « Toujours. » → « Oui, toujours ! ») ; « sommeil » encore un peu avalé. YouTube refusé le 23/12 vers 22:15 (quota vidIQ de 3 envois YouTube/jour atteint), brouillon gardé ; réouverture 2026-12-24 08:00 UTC, rappel programmé à 08:12 UTC (trig_01RvYLxRwxWvzz2ierg6wD7m)."
+    "note": "Voix OmniVoice (pas de repli). Répliques de Ken refaites après retranscription (« J'ai… tellement sommeil… » mal dit → « Je suis si fatigué… j'ai sommeil… », « Toujours. » → « Oui, toujours ! ») ; « sommeil » encore un peu avalé. YouTube refusé le 23/12 vers 22:15 (quota vidIQ de 3 envois YouTube/jour atteint), brouillon gardé ; réouverture 2026-12-24 08:00 UTC, rappel programmé à 08:12 UTC (trig_01RvYLxRwxWvzz2ierg6wD7m). Le rappel du 24/12 n'a rien envoyé : brouillon trouvé encore « draft » le 25/12 au soir, heure remise au 25/12 22:00 (la date d'origine était passée) et envoyé le 25/12 vers 21h20 (1er envoi YouTube vidIQ du jour) : en ligne sur YouTube le 25/12 à 22h au lieu du 24/12 à 12h."
+   },
+   "2026-12-26": {
+    "video": "neige3",
+    "file": "videos/neige3.mp4",
+    "episode": 3,
+    "arc": "Perdus dans la neige",
+    "time": "12:00",
+    "postId": "158f11d1-13e8-4794-97b7-b3dfce4c9200",
+    "publicationIds": {
+     "tiktok": "3eb9fc55-f3c8-4ae8-92e7-973df22b4c0b",
+     "youtube": "c8678bf3-9f85-4df9-99cd-a04cd663c2c0"
+    },
+    "tiktok": "scheduled",
+    "youtube": "scheduled",
+    "youtubeUrl": "https://www.youtube.com/watch?v=uRD7Asv62GA",
+    "voice": "omni",
+    "duree": 101.7,
+    "note": "Avant-dernier épisode. Voix OmniVoice (pas de repli). Répliques refaites après retranscription : « jusqu'à ce que le froid me prenne » mal dit → « Le froid a fini par me prendre », « Cette moufle… c'est la mienne » avalé → « Cette moufle rouge… elle est à moi », « Il m'a appelée Hana » mal dit → « Le gardien m'a donné un autre nom : Hana », « Sa moufle… » avalé → « Oh… la moufle… » ; « Hiver » un peu avalé (voix à écho). Nouveau style ken_frozen. YouTube envoyé le 25/12 (privé jusqu'au 26/12 12h) : 2e envoi YouTube vidIQ du jour, 1 restant (réouverture 2026-12-26 08:00 UTC)."
    }
   },
   "commentaires": {
@@ -1093,6 +1129,32 @@
     ],
     "creditsDepenses": 5,
     "soldeApres": 3
+   },
+   "2026-12-25": {
+    "episodeLu": "neige 2",
+    "luLe": "2026-12-25 21:15",
+    "tiktok": {
+     "commentaires": null,
+     "credits": 0,
+     "post": "7722824341561298209",
+     "note": "non lu : solde vidIQ de 3 crédits (il en faut 5), recharge le 2026-12-29"
+    },
+    "youtube": {
+     "commentaires": 0,
+     "credits": 0,
+     "video": "hjAc6u7oDnY",
+     "source": "API YouTube Data v3 (gratuit)",
+     "note": "neige2 n'était pas en ligne sur YouTube (envoi refusé le 23/12 par le quota, rappel du 24/12 sans effet) ; renvoyé le 25/12 vers 21h20, public à 22h : 0 commentaire. neige1 (tAUHy0_0-Jk) : aucun nouveau commentaire."
+    },
+    "votes": {
+     "1": 0,
+     "2": 0,
+     "3": 0
+    },
+    "gagnant": "aucun vote lisible : Yuki choisit seule « 2 Je montre la moufle » (dit « Cette fois, c'est moi qui choisis »)",
+    "ideesRetenues": [],
+    "creditsDepenses": 0,
+    "soldeApres": 3
    }
   },
   "reglages": {
@@ -1102,7 +1164,7 @@
    "note": "Demande de Hajime du 2026-12-10 : épisodes plus longs, plus de bulle de commentaire à l'écran.",
    "vraiesFins": "Demande de Hajime du 2026-12-15 : chaque arc a une vraie fin complète (vérité révélée, sort de chaque personnage, épilogue), choisie par le vote ; vérité cachée et fin prévue notées dès le début de l'arc."
   },
-  "alerteCredits": "2026-12-21",
+  "alerteCredits": "2026-12-25",
   "arcsTermines": [
    {
     "titre": "La gare qui n'existe pas",
@@ -1342,7 +1404,8 @@
    "note": "Arc « Perdus dans la neige » commencé le 2026-12-23 (vote du genre : aucun vote sous ecolenuit4, Yuki a choisi seule)."
   },
   "manques": {
-   "2026-12-18": "Aucun épisode de 12h le 18/12 : la tâche du 17/12 au soir n'a rien produit (aucun commit, aucun brouillon vidIQ)."
+   "2026-12-18": "Aucun épisode de 12h le 18/12 : la tâche du 17/12 au soir n'a rien produit (aucun commit, aucun brouillon vidIQ).",
+   "2026-12-25": "Aucun épisode de 12h le 25/12 : la tâche du 24/12 au soir n'a rien produit (aucun commit, aucun brouillon vidIQ) ; le rappel YouTube de neige2 du 24/12 non plus. Fin de l'arc décalée au 27/12."
   }
  },
  "tuto16": {
