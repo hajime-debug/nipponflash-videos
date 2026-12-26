@@ -61,8 +61,17 @@ except Exception as e:
     print("ASR indisponible, pas de contrôle:", e); ASR = None
 
 
+_NB = "zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf vingt".split()
+def _nb(m):  # Whisper écrit « 31 » ou « 3h » : on remet en lettres pour comparer (sinon la phrase est régénérée pour rien)
+    n = int(m.group(1)); h = " heures" if m.group(2) else ""
+    if n <= 20: return " " + _NB[n] + h + " "
+    if n < 70: d, u = divmod(n, 10); return " " + ["", "", "vingt", "trente", "quarante", "cinquante", "soixante"][d] + (" et un" if u == 1 else " " + _NB[u] if u else "") + h + " "
+    return m.group(0)
+
+
 def _words(t):
-    t = unicodedata.normalize("NFD", t.lower())
+    t = re.sub(r"(\d+)\s*(h\b)?", _nb, t.lower())
+    t = unicodedata.normalize("NFD", t)
     t = "".join(c for c in t if unicodedata.category(c) != "Mn")
     return [w for w in re.split(r"[^a-z0-9]+", t) if w]
 
@@ -102,7 +111,7 @@ def synth(text, voice, check_text=None):
 chunks, timings, t = [], [], 0.0
 GAP, PAD, LEAD = 0.12, 0.2, 0.12
 for i, sc in enumerate(story["scenes"]):
-    lines = sc.get("lines") or ([{"text": sc["text"], "say": sc.get("say", sc["text"]), "voice": sc.get("voice", "narr")}] if sc.get("text") else [])
+    lines = sc.get("lines") or ([{"text": sc["text"], "say": sc.get("say", sc["text"]), "voice": sc.get("voice", "narr"), "nocheck": sc.get("nocheck")}] if sc.get("text") else [])
     seg = [np.zeros(int((LEAD if i == 0 else 0.0) * SR), np.float32)]
     cur = len(seg[0]) / SR
     lt = []

@@ -107,7 +107,8 @@ const flatCard = (m: THREE.MeshLambertMaterial) => {
   return m;
 };
 
-export type PersonReq = { o: Outfit; okey: string; x: number; y?: number; z: number; dir?: [number, number]; seed?: number; scale?: number; view?: "front" | "side"; mirror?: boolean; roll?: number; front?: FrontOpts; side?: SideOpts; shadow?: boolean; sx?: number; sy?: number };
+export type PersonReq = { o: Outfit; okey: string; x: number; y?: number; z: number; dir?: [number, number]; seed?: number; scale?: number; view?: "front" | "side"; mirror?: boolean; roll?: number; front?: FrontOpts; side?: SideOpts; shadow?: boolean; sx?: number; sy?: number;
+  /** NipponFlash : personnage dessiné sur mesure (toile 600 x 1000, pieds à y = 975), éclairé comme les autres ; ckey = tout ce qui change le dessin */ custom?: (p: Pen, light: number) => void; ckey?: string };
 export type ImageReq = { tex: THREE.Texture; x: number; y?: number; z: number; h: number; mirror?: boolean; roll?: number; sx?: number; sy?: number; yaw?: number; shadow?: number; pivot?: number; lit?: boolean; cast?: boolean; spin?: number };
 export type CardReq = { key: string; w: number; h: number; draw: (p: Pen) => void; x: number; y: number; z: number; W: number; H: number; roll?: number; flat?: boolean; soft?: boolean; top?: boolean; opacity?: number };
 
@@ -176,7 +177,7 @@ export class Stage {
     const lx = this.sun.dot(this.right) * (mirror ? -1 : 1), light = Math.round(Math.atan2(-this.sun.y, lx) / (Math.PI / 4)) * (Math.PI / 4);
     const rnd = (o: object) => JSON.stringify(o, (_k, v) => (typeof v === "number" ? Math.round(v * 90) / 90 : v));
     const fo = { ...(q.front ?? {}), light, seed: q.seed ?? 1 }, so = { ...(q.side ?? {}), light, seed: q.seed ?? 1 };
-    const r = this.pool.req(side ? `S|${q.okey}|${rnd(so)}` : `F|${q.okey}|${rnd(fo)}`, w, h, k, (p) => (side ? bodySide(p, q.o, so) : bodyFront(p, q.o, fo)));
+    const r = q.custom ? this.pool.req(`X|${q.okey}|${q.ckey}|${light.toFixed(2)}`, w, h, k, (p) => q.custom!(p, light)) : this.pool.req(side ? `S|${q.okey}|${rnd(so)}` : `F|${q.okey}|${rnd(fo)}`, w, h, k, (p) => (side ? bodySide(p, q.o, so) : bodyFront(p, q.o, fo)));
     const i = this.ai++, a = this.actor(i); this.A.push({ r, i });
     a.mesh.position.set(q.x, y, q.z); a.mesh.rotation.set(0, Math.atan2(this.pos.x - q.x, this.pos.z - q.z), q.roll ?? 0);
     a.mesh.scale.set((mirror ? -1 : 1) * sc * (q.sx ?? 1), sc * (q.sy ?? 1), sc);

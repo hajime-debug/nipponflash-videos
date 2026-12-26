@@ -1,0 +1,117 @@
+{
+ "name": "namahage",
+ "engine": "toon",
+ "music": "ninja",
+ "scenes": [
+  {
+   "text": "Un démon frappe à la porte… et mamie lui ouvre !",
+   "voice": "narr"
+  },
+  {
+   "text": "Ça arrive au Japon, chaque trente et un décembre.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, je passe la soirée chez mamie Kiyo.",
+   "voice": "narr"
+  },
+  {
+   "text": "Dehors, il neige. Dedans, on grille du poisson au feu.",
+   "voice": "narr"
+  },
+  {
+   "text": "Soudain, bam ! Toute la maison tremble.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deux géants entrent. Masques à cornes, manteaux de paille.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et dans leur main… un énorme couteau !",
+   "voice": "narr"
+  },
+  {
+   "text": "Vite, je plonge dans le placard.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il y a des enfants qui pleurent, ici ?",
+   "voice": "mechant"
+  },
+  {
+   "text": "Il me trouve en deux secondes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors, il ouvre un vieux carnet.",
+   "voice": "narr"
+  },
+  {
+   "text": "Toutes mes bêtises de l'année sont dedans !",
+   "voice": "narr"
+  },
+  {
+   "text": "Yuki ! Tu joues au lit jusqu'à trois heures du matin !",
+   "voice": "mechant"
+  },
+  {
+   "text": "Mais… comment il sait ça ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Et papi, au lieu de le chasser, lui sert du saké !",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, ce ne sont pas des démons.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ce sont des dieux : les Namahage.",
+   "say": "Ce sont des dieux : les Namahagué.",
+   "voice": "narr"
+  },
+  {
+   "text": "Leur nom veut dire : arracher les cloques.",
+   "voice": "narr"
+  },
+  {
+   "text": "Celles des paresseux, qui restent collés au feu !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et sous le masque ? Un voisin !",
+   "voice": "narr"
+  },
+  {
+   "text": "Voilà pourquoi il sait tout.",
+   "voice": "narr"
+  },
+  {
+   "text": "Je promets d'être sage. Et ils repartent dans la nuit.",
+   "voice": "narr"
+  },
+  {
+   "text": "La paille qu'ils perdent, on la garde : elle porte bonheur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et le plus fou ? Il existe un examen officiel du Namahage !",
+   "say": "Et le plus fou ? Il existe un examen officiel du Namahagué !",
+   "voice": "narr"
+  },
+  {
+   "text": "Avec des cours, et soixante minutes d'épreuve !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, il lirait quoi dans ton carnet ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}
