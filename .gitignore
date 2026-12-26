@@ -5,3 +5,4 @@ studio/out/
 studio/toon/node_modules/
 studio/toon/out/
 studio/toon/public/
+__pycache__/
