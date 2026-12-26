@@ -1648,6 +1648,36 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=nVjZlEfAT74",
    "publishAt": "2026-12-23T16:00:00+01:00"
+  },
+  "2026-12-27": {
+   "video": "cerf",
+   "file": "videos/cerf.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omni",
+   "duree": 80.9,
+   "themes": [
+    "cerfs de Nara : 1 687 cerfs (juillet 2026), protégés, légende du dieu sur un cerf blanc, biscuits shika senbei, montrer ses mains vides"
+   ],
+   "note": {
+    "accroche": 8.5,
+    "clarte_sans_son": 8.5,
+    "variete": 8.5,
+    "decors": 8.5,
+    "jeu": 8.5,
+    "humour": 8.5,
+    "lisibilite": 8.5,
+    "exactitude": 9
+   },
+   "postId": "753293f4-0fc3-4299-88d9-7b12e42a7bea",
+   "publicationIds": {
+    "tiktok": "3df68d7a-1cad-426a-abd1-7fdf7b1083f9",
+    "youtube": "8500468c-0332-460a-bc9a-c6e094541fa2"
+   },
+   "tiktok": "scheduled",
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=RFRXy6xUi-I",
+   "publishAt": "2026-12-27T16:00:00+01:00"
   }
  }
 }
