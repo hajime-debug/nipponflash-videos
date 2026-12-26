@@ -89,14 +89,26 @@ MOTEUR TOON = moteur de la vidéo de 18h depuis le 2026-12-10 (choix de Hajime :
    4. toon/sons/<nom>.py (copier troiserreurs.py : bruitages sur say("mot"), coupe_musique sur la bascule, mixe -14 LUFS).
    5. ./toon/make_toon.sh rendu <nom>  (~1,1 s par image : ≈ 40 min pour 70 s ; setsid nohup + log) -> out/NipponFlash_<nom>.mp4
    6. Contrôle final : une planche d'images extraites du mp4 (ffmpeg) + durée ; ré-encoder à crf 22 (~25 Mo) avant de le copier dans videos/.
-  ÉCONOMIE (demande de Hajime du 2026-12-10 : « ne brûle pas mes tokens, le plus court possible, bonne qualité ») :
-   - lire seulement SKILL_shorts-animes.md + troiserreurs.tsx/.py comme modèles (pas les exemples supermarche/prison, très longs) ;
-   - réutiliser les décors et personnages de troiserreurs.tsx (copier-adapter), au plus 2 tours de planches d'images ;
-   - pas d'agent vérificateur ; pendant la voix et le rendu, attendre avec sleep 590 (timeout 600000) au lieu de petits sleeps ;
-   - PLUS COURT (demande de Hajime) : le flou d'objectif est le plus cher. Il est allégé dans look/lensblur.ts (24+12 taps) ET coupé par
-     défaut (mettre "lens": true dans le ShortDef pour le remettre) : ~1,1 s par image, ≈ 40 min pour 70 s, image presque identique.
-     --scale, les ombres ou le bloom ne changent rien ; multisampling 0 donne des images vides (ne pas faire).
-   - Voix : make_toon.sh lance OmniVoice à 10 étapes au lieu de 16 et 2 essais max par phrase (même retranscription au test), ~25 s par phrase.
-   - Gagner du temps : lancer la voix, puis ./toon/make_toon.sh estime <nom> et écrire le .tsx PENDANT que la voix calcule
-     (vérifier avec npx tsc --noEmit, pas d'images pendant la voix : ça la ralentit) ; images de contrôle juste après la voix, puis rendu.
+  PRIORITÉ QUALITÉ (demande de Hajime du 2026-12-26, remplace les anciennes règles « ÉCONOMIE ») : « les meilleures vidéos possibles, même si ça prend des tokens ».
+   - la qualité passe avant la vitesse : 22 à 40 plans, 4 lieux ou plus, décors riches, personnages qui jouent, jusqu'à 4 tours de planches d'images ;
+   - voix OmniVoice à 16 étapes et 4 essais (NF_OMNI_STEPS=16 NF_OMNI_TRIES=4), retranscrite puis phrases ratées refaites ;
+   - un agent au regard neuf note les planches et le script AVANT le rendu ; tout ce qui est sous 8/10 est corrigé ;
+   - attendre les longs calculs avec sleep 590 (timeout 600000). Le flou « lens » reste désactivé (testé le 26/12 : aucune différence visible, rendu plus lent) ;
+     multisampling 0 donne des images vides (ne pas faire).
+   - gagner du temps sans perdre en qualité : ./toon/make_toon.sh estime <nom> permet d'écrire et de vérifier le .tsx pendant que la voix calcule.
   Ne jamais faire npm update (versions figées). Le moteur 3D en blocs (render2.js) reste disponible en secours si le moteur toon échoue.
+
+DÉCORS ET PERSONNAGES RÉUTILISABLES (toon/src/decors/, depuis le 2026-12-26, vidéo cerf) :
+  nara.ts : parc (pagode, torii, stand de biscuits à x = 9, salon de thé rouge à x = -10), legende (nuit violette, nuages d'or), gare (portiques),
+    cabinet (avocat), nuit (prairie étoilée), trone (paravent doré, trône de biscuits), etang (pavillon au couchant) ; briques : arbre, cedre, torii, pagode,
+    lanternePierre, panneau, toile, pileBiscuits. cerf.ts : cerfProfil (marche, galop, tête au sol, couché, objet en bouche, cavalier), cerfFace (costume, lunettes, médaille).
+  toon.ts : hands: [gauche, droite] (mains libres, en mètres depuis les pieds), Outfit.antlers / antK / shades, bodyFour (à quatre pattes ou couché).
+
+LEÇONS QUALITÉ (15 lignes au plus, à relire avant chaque vidéo) :
+  - Écrire les plans dans un tableau [nom, début, lieu, caméra] (voir shorts/cerf.tsx) : on règle un cadrage sans toucher à la mise en scène.
+  - À 42° de champ, la largeur visible vaut 0,43 x la distance : à 5 m, 2,1 m. Deux personnages côte à côte = caméra à 5 m ou plus.
+  - Un second rôle animal qui regarde, mâche et réagit fait plus rire qu'un décor : lui donner un mot qui revient (« BISCUIT ! ») et le rappeler à la chute.
+  - Objets tenus : carte posée à la position de la main (hands), z + 0,3 ; objet en bouche : option « objet » du cerf.
+  - Vérifier les chiffres à la date du jour : l'agent a trouvé un recensement plus récent (1 687 cerfs en juillet 2026, pas 1 465).
+  - Regarder aussi la PREMIÈRE image de chaque plan (fraction 0,1), pas seulement le milieu : un personnage y traversait encore le décor.
+  - Corriger un seul plan après le rendu : npx remotion render … --frames=a-b --muted, puis l'insérer avec ffmpeg trim/concat (2 min au lieu de 45).
