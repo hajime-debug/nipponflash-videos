@@ -430,6 +430,40 @@
    "tiktok": "scheduled",
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=yxtbxpyX8WQ"
+  },
+  "2026-12-27": {
+   "video": "excuses",
+   "file": "videos/excuses.mp4",
+   "format": "liste",
+   "engine": "toon",
+   "voice": "omnivoice (narr), 16 étapes ; 6 phrases réécrites ou régénérées",
+   "duree": 80.1,
+   "themes": [
+    "train parti 20 s trop tôt (Tsukuba Express, Minami-Nagareyama, 14 nov. 2017)",
+    "employé de Kobe parti 3 min trop tôt acheter son bento, 26 fois en 7 mois (juin 2018), conférence de presse",
+    "glace passée de 60 à 70 yens après 25 ans (avril 2016) : une centaine d'employés s'inclinent à la télé, ventes +10 % en avril",
+    "s'excuser au Japon : reconnaître la gêne, pas forcément la faute"
+   ],
+   "note": {
+    "agent": "regard neuf sur images, 2 passages",
+    "accroche": 9,
+    "clarte_sans_son": 9,
+    "variete": 8,
+    "decors": 8,
+    "jeu": 8,
+    "envie_de_rester": 8,
+    "lisibilite": 8,
+    "exactitude": 9
+   },
+   "postId": "ad71d766-5728-4eea-bc60-b429af99f463",
+   "publicationIds": {
+    "tiktok": "636e2987-8f82-48a8-8b8f-2554fb57b602",
+    "youtube": "945bae6c-baf0-48f0-829f-097ffb042156"
+   },
+   "tiktok": "scheduled",
+   "youtube": "pending",
+   "youtubeReason": "quota vidIQ de 3 envois YouTube/jour atteint le 26/12 (ecolevf, namahage, cerf) ; remise à zéro le 27/12 à 09h00 ; envoi prévu à 09h20 par un rappel de la session du 26/12, brouillon prêt pour 18h00",
+   "youtubeUrl": null
   }
  },
  "vidiqVoiceWeeks": {

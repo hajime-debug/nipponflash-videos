@@ -121,3 +121,5 @@ LEÇONS QUALITÉ (15 lignes au plus, à relire avant chaque vidéo) :
   - Voix : si la retranscription rate deux fois, changer la phrase (« pleurnichards » -> « enfants qui pleurent ») au lieu de régénérer.
   - Refaire une phrase : modifier la story, supprimer build_<nom>/voice_brut.wav et timings*.json, relancer « voix » (le reste est en cache).
   - Un objet important reste sur le même personnage : le démon rouge lit le carnet, c'est donc lui qui se démasque.
+  - api.card garde le dessin en cache par sa clé : tout ce qui change (chrono, prix, niveau) doit être DANS la clé, sinon l'image reste figée dans la vidéo
+    alors que les images fixes sont justes (chrono bloqué à 0:00 dans « excuses »).
