@@ -25,7 +25,7 @@ Style: Flash,DejaVu Sans,20,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-WHO_COL = {"mechant": "&H004040FF&", "oldman": "&H0080C0FF&", "creepy": "&H004040FF&", "deep": "&H00FFE070&", "old": "&H0080FFB0&", "kid": "&H00FFA0FF&", "mid": "&H0070C8FF&", "high": "&H00FFB0E0&", "robot": "&H00FFFF60&"}
+WHO_COL = {"neige": "&H00FFD890&", "mechant": "&H004040FF&", "oldman": "&H0080C0FF&", "creepy": "&H004040FF&", "deep": "&H00FFE070&", "old": "&H0080FFB0&", "kid": "&H00FFA0FF&", "mid": "&H0070C8FF&", "high": "&H00FFB0E0&", "robot": "&H00FFFF60&"}
 L = []
 for sc, t in zip(story["scenes"], tm):
     for ln in t["lines"]:
@@ -80,10 +80,10 @@ for sc, t in zip(story["scenes"], tm):
         n = len(sc["choices"])
         for k, ch in enumerate(sc["choices"]):
             y = 640 + k * 175 - (n - 3) * 80
-            a = at + k * 0.45
+            a = at + k * sc.get("choices_step", 0.45)  # choices_step : secondes entre deux panneaux (calés sur la voix)
             L.append(f"Dialogue: 6,{ts(a)},{ts(end0)},Choice,,0,0,0,,{{\\pos(540,{y})\\3c{cols[k % 4]}\\fscx40\\fscy40\\t(0,140,\\fscx108\\fscy108)\\t(140,220,\\fscx100\\fscy100)}} {k + 1}  {ch.upper()} ")
         cta = sc.get("choices_cta", "RÉPONDS EN COMMENTAIRE !")
-        a = at + n * 0.45
+        a = at + n * sc.get("choices_step", 0.45)
         L.append(f"Dialogue: 6,{ts(a)},{ts(end0)},Big,,0,0,0,,{{\\pos(540,{640 + n * 175 - (n - 3) * 80 + 20})\\fs58\\c&H00FFFFFF&\\t(0,400,\\fscx106\\fscy106)\\t(400,800,\\fscx100\\fscy100)}}{cta}")
     if sc.get("countdown"):  # compte à rebours N..1 à la fin de la scène (laisse le temps de répondre)
         n = int(sc["countdown"]); a = end0 - n

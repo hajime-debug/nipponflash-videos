@@ -3,13 +3,16 @@
 .jp{font-family:"Noto Sans CJK JP","Noto Serif CJK JP",sans-serif}</style></head><body>
 <svg id="svg" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
 <defs>
-  <radialGradient id="vig" cx="0.5" cy="0.45" r="0.75"><stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.85"/></radialGradient>
-  <radialGradient id="redvig" cx="0.5" cy="0.45" r="0.75"><stop offset="0.4" stop-color="#b00000" stop-opacity="0"/><stop offset="1" stop-color="#b00000" stop-opacity="0.75"/></radialGradient>
+  <radialGradient id="vig" cx="0.5" cy="0.45" r="0.95"><stop offset="0.4" stop-color="#05060f" stop-opacity="0"/><stop offset="0.7" stop-color="#05060f" stop-opacity="0.12"/><stop offset="1" stop-color="#05060f" stop-opacity="0.42"/></radialGradient>
+  <radialGradient id="redvig" cx="0.5" cy="0.45" r="0.95"><stop offset="0" stop-color="#c01010" stop-opacity="0.06"/><stop offset="1" stop-color="#c01010" stop-opacity="0.4"/></radialGradient>
   <radialGradient id="lampglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6c9" stop-opacity="0.75"/><stop offset="1" stop-color="#fff6c9" stop-opacity="0"/></radialGradient>
   <radialGradient id="redglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ff4b3a" stop-opacity="0.8"/><stop offset="1" stop-color="#ff4b3a" stop-opacity="0"/></radialGradient>
   <radialGradient id="iceglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#bfe8ff" stop-opacity="0.9"/><stop offset="1" stop-color="#bfe8ff" stop-opacity="0"/></radialGradient>
   <radialGradient id="fireglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffb347" stop-opacity="0.85"/><stop offset="1" stop-color="#ff7b00" stop-opacity="0"/></radialGradient>
   <linearGradient id="fogg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd8ff" stop-opacity="0"/><stop offset="1" stop-color="#cfd8ff" stop-opacity="0.35"/></linearGradient>
+  <radialGradient id="flakeg" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff" stop-opacity="0.75"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloC" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#c9ecff" stop-opacity="0.75"/><stop offset="0.5" stop-color="#9fd4ff" stop-opacity="0.35"/><stop offset="1" stop-color="#9fd4ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloW" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffd98a" stop-opacity="0.75"/><stop offset="0.5" stop-color="#ffb35a" stop-opacity="0.35"/><stop offset="1" stop-color="#ffb35a" stop-opacity="0"/></radialGradient>
 </defs>
 <g id="world"><g id="setL"></g><g id="actL"></g><g id="fgL"></g><g id="fxL"></g></g>
 <g id="screenL"></g>
@@ -58,6 +61,15 @@ const STYLES = {
   ken_frozen: { hair: '#cfe6f5', hairStyle: 'spiky', shirt: '#cfe6f5', jacket: '#bcd9ee', pants: '#a9c6de', shoes: '#a9c6de', cap: '#d9ecf8', capBand: '#ffffff', skin: '#d6e9f7' }, // Ken en statue de givre (neige3)
   hana:      { hair: '#e0e0e0', hairStyle: 'bun', shirt: '#5a3e6b', jacket: '#7a4e3a', skirt: '#3a2e3a', legs: '#3a2e3a', shoes: '#2b1e16', hunch: 0.6, skin: '#f2c9a5' }, // vieille gardienne du refuge
   yukionna:  { hair: '#0b0b14', hairStyle: 'long', shirt: '#f4f9ff', collar: '#bcd9ee', stripe: '#8fb3d9', skirt: '#f4f9ff', legs: '#f4f9ff', shoes: '#f4f9ff', skin: '#e3effa', iceEyes: true }, // la femme des neiges
+  // Final de l'arc (neige4, 2026-12-26) : gant-moufle (mittenF / mittenB : couleur), écharpe (scarf), kimono flottant (kimono), cheveux au vent (flow)
+  yuki_givre: { hair: '#8fa3b8', hairStyle: 'long', shirt: '#b9cfe2', collar: '#ffffff', skirt: '#8fa9c6', legs: '#8fa9c6', shoes: '#e6f2fb', skin: '#d3e7f6', cheeks: '#9cc8ea', flow: 1 },
+  yuki_vent:  { hair: '#3a2418', hairStyle: 'long', shirt: '#d62828', collar: '#ffffff', skirt: '#2b3a67', legs: '#2b3a67', shoes: '#ffffff', flow: 1, scarf: '#ffd23f' },
+  hana_out:   { hair: '#eeeeee', hairStyle: 'bun', shirt: '#7b4fa0', jacket: '#8a55b0', skirt: '#4a3560', legs: '#4a3560', shoes: '#5a3a26', hunch: 0.6, skin: '#f2c9a5', scarf: '#ffb347', mittenF: '#e63946' },
+  fuyu:       { hair: '#0b0b14', hairStyle: 'long', shirt: '#f4f9ff', kimono: '#f4f9ff', obi: '#7fb2dd', skin: '#dcecfa', iceEyes: true, flow: 1, mittenF: '#e63946' },
+  fuyu_douce: { hair: '#1c1622', hairStyle: 'long', shirt: '#f4f9ff', kimono: '#f7f4ff', obi: '#e58fa3', skin: '#f7e3d6', flow: 1, mittenF: '#e63946' },
+  petite:     { hair: '#1b1b1b', hairStyle: 'bob', shirt: '#c98a4b', jacket: '#c98a4b', skirt: '#5a4632', legs: '#5a4632', shoes: '#3a2a1e', scale: 0.6, scarf: '#f4ecd8', mittenF: '#e63946', mittenB: '#e63946' },
+  petite_givre: { hair: '#4d5a78', hairStyle: 'bob', shirt: '#cfe3f4', jacket: '#cfe3f4', skirt: '#a9c6de', legs: '#a9c6de', shoes: '#a9c6de', skin: '#dceefb', cheeks: '#a9d0ee', scale: 0.6, scarf: '#ffffff', mittenF: '#e63946' },
+  gardien46:  { hair: '#3a2a1e', hairStyle: 'short', shirt: '#4a5a3a', jacket: '#5f7048', pants: '#4a3f35', shoes: '#2b1e16', beard: '#3a2a1e', cap: '#7a5a3a', capBand: '#c9a878', visor: '#5a4028' },
   shadow:    { hair: '#0b0b10', hairStyle: 'long', shirt: '#0b0b10', pants: '#0b0b10', shoes: '#0b0b10', skin: '#0b0b10', glowEyes: true, outline: '#0b0b10' },
 };
 
@@ -85,6 +97,7 @@ function hairFront(g, st) {
       el('path', W({ d: 'M-212 -160 Q-230 -60 -190 -40 L-185 -150 Z', fill: c }), g); el('path', W({ d: 'M212 -160 Q230 -60 190 -40 L185 -150 Z', fill: c }), g); break;
   }
 }
+const mittenPath = 'M-38 -30 L38 -30 L40 40 Q40 78 0 78 Q-40 78 -40 40 L-40 22 Q-78 26 -72 -8 Q-66 -22 -38 -6 Z';
 function makeChar(id, styleName) {
   const st = Object.assign({}, STYLES[styleName] || STYLES.yuki);
   const skin = st.skin || SKIN;
@@ -102,7 +115,10 @@ function makeChar(id, styleName) {
   const headBack = el('g', {}, upper); hairBack(headBack, st);
   const arm = (sx) => { const g = el('g', {}, upper); const a = el('g', {}, g);
     el('rect', W({ x: -32, y: 0, width: 64, height: 215, rx: 30, fill: st.jacket || st.shirt }), a);
-    el('circle', W({ cx: 0, cy: 218, r: 34, fill: st.gloves || skin }), a);
+    if (st.kimono) { el('path', W({ d: 'M-36 -6 Q0 -30 36 -6 L84 196 Q0 226 -84 196 Z', fill: st.kimono }), a); el('path', { d: 'M-70 172 Q0 200 70 172', fill: 'none', stroke: st.obi, 'stroke-width': 9 }, a); }
+    const mt = sx > 0 ? st.mittenF : st.mittenB;
+    if (mt) { el('path', W({ d: mittenPath, fill: mt, transform: 'translate(0,212)' }), a); R(a, -40, 178, 80, 26, '#ffffff', { rx: 12, 'stroke-width': 5 }); }
+    else el('circle', W({ cx: 0, cy: 218, r: 34, fill: st.gloves || skin }), a);
     const prop = el('g', { transform: 'translate(0,235)' }, a); return { g, a, prop, sx }; };
   const armB = arm(-1);
   const torso = el('g', {}, upper);
@@ -110,6 +126,12 @@ function makeChar(id, styleName) {
   if (st.jacket) { el('path', W({ d: 'M-55 -585 L0 -470 L55 -585 Z', fill: st.shirt }), torso); if (st.tie) el('path', W({ d: 'M-14 -560 L14 -560 L22 -420 L0 -395 L-22 -420 Z', fill: st.tie }), torso); }
   if (st.stripe) el('rect', W({ x: -129, y: -440, width: 258, height: 44, fill: st.stripe }), torso);
   if (st.collar) el('path', W({ d: 'M-90 -590 L0 -530 L90 -590 L60 -560 L0 -510 L-60 -560 Z', fill: st.collar }), torso);
+  if (st.kimono) { legs.forEach(l => l.style.display = 'none');
+    el('path', W({ d: 'M-125 -570 Q-150 -400 -190 -40 Q-150 0 -110 -30 Q-60 20 -10 -24 Q50 22 100 -28 Q150 8 190 -40 Q150 -400 125 -570 Q0 -610 -125 -570 Z', fill: st.kimono }), torso);
+    el('path', { d: 'M-120 -330 Q-128 -180 -160 -60 M118 -330 Q128 -180 158 -60 M10 -330 Q30 -180 20 -50', fill: 'none', stroke: st.obi, 'stroke-width': 6, opacity: 0.6 }, torso);
+    el('path', W({ d: 'M-70 -592 L30 -400 M70 -592 L-10 -440', fill: 'none', stroke: st.obi, 'stroke-width': 22 }), torso);
+    el('path', W({ d: 'M-134 -430 Q0 -405 134 -430 L140 -330 Q0 -305 -140 -330 Z', fill: st.obi }), torso); }
+  if (st.scarf) { el('path', W({ d: 'M-105 -596 Q0 -520 105 -596 L112 -540 Q0 -462 -112 -540 Z', fill: st.scarf }), torso); el('path', W({ d: 'M40 -520 L96 -540 L112 -390 L56 -380 Z', fill: st.scarf }), torso); }
   const armF = arm(1);
   const head = el('g', {}, upper);
   el('ellipse', W({ cx: -208, cy: -100, rx: 24, ry: 40, fill: skin }), head); el('ellipse', W({ cx: 208, cy: -100, rx: 24, ry: 40, fill: skin }), head);
@@ -121,6 +143,13 @@ function makeChar(id, styleName) {
   const cane = st.cane ? el('g', {}, root) : null;
   if (cane) { el('path', W({ d: 'M0 0 L0 -470 Q0 -520 -45 -520', fill: 'none', stroke: '#6b3e1e', 'stroke-width': 18 }), cane); }
   const ch = { id, st, root, shadow, body, lower, upper, legs, armB, armF, head, headBack, face, cane, faceKey: '', propKey: '', glow: !!st.glowEyes, ice: !!st.iceEyes };
+  { // vue de dos ("back": true) : calotte de cheveux par-dessus le visage
+    const bk = el('g', {}, head); bk.style.display = 'none'; ch.back = bk;
+    if (st.hairStyle === 'long') el('path', W({ d: 'M-208 -150 Q-200 -335 0 -335 Q200 -335 208 -150 Q222 40 180 170 Q90 190 0 178 Q-90 190 -180 170 Q-222 40 -208 -150 Z', fill: st.hair }), bk);
+    else el('ellipse', W({ cx: 0, cy: -140, rx: 212, ry: 196, fill: st.hair }), bk);
+    el('path', { d: 'M-60 -290 Q-90 -120 -70 60 M50 -300 Q70 -120 60 70', fill: 'none', stroke: '#ffffff', 'stroke-width': 8, opacity: 0.14 }, bk);
+    if (st.hairStyle === 'bun') el('circle', W({ cx: 0, cy: -300, r: 78, fill: st.hair }), bk);
+    if (st.cap) { el('path', W({ d: 'M-206 -190 Q-206 -360 0 -360 Q206 -360 206 -190 Z', fill: st.cap }), bk); el('rect', W({ x: -210, y: -226, width: 420, height: 40, fill: st.capBand || st.cap }), bk); } }
   actors.set(id, ch); return ch;
 }
 // visages : yeux + sourcils + bouche redessinés seulement quand l'expression change (la bouche bouge pour parler)
@@ -132,6 +161,7 @@ function drawFace(ch, face, mouthOpen, blink) {
   const eye = (x) => {
     if (blink || face === 'sleep') { el('path', W({ d: `M${x - 38} -105 Q${x} -88 ${x + 38} -105`, fill: 'none', stroke: ink }), g); return; }
     if (face === 'happy' || face === 'laugh') { el('path', W({ d: `M${x - 40} -95 Q${x} -150 ${x + 40} -95`, fill: 'none', stroke: ink, 'stroke-width': 10 }), g); return; }
+    if (ch.ice && ch.st.kimono) { const big = face === 'shock' || face === 'surprised', an = face === 'angry'; el('ellipse', { cx: x, cy: -110, rx: 96, ry: 74, fill: 'url(#iceglow)' }, g); el('path', W({ d: an ? (x < 0 ? `M${x - 50} -140 L${x + 46} -108 Q${x} -66 ${x - 50} -140 Z` : `M${x + 50} -140 L${x - 46} -108 Q${x} -66 ${x + 50} -140 Z`) : `M${x - 48} -108 Q${x} ${big ? -178 : -156} ${x + 48} -108 Q${x} ${big ? -50 : -72} ${x - 48} -108 Z`, fill: '#eefaff', stroke: '#2b5f8f', 'stroke-width': 7 }), g); el('circle', { cx: x, cy: an ? -110 : -110, r: big ? 13 : 20, fill: '#2f9be0' }, g); return; }
     if (ch.ice) { el('ellipse', { cx: x, cy: -110, rx: 80, ry: 56, fill: 'url(#iceglow)' }, g); el('ellipse', { cx: x, cy: -110, rx: 30, ry: 20, fill: '#eaf8ff', stroke: '#5fa8d3', 'stroke-width': 5 }, g); return; }
     if (ch.glow) { el('ellipse', { cx: x, cy: -110, rx: 34, ry: 22, fill: '#ff3b3b' }, g); el('ellipse', { cx: x, cy: -110, rx: 70, ry: 50, fill: 'url(#redglow)' }, g); return; }
     const big = (face === 'shock' || face === 'scared' || face === 'surprised');
@@ -144,7 +174,7 @@ function drawFace(ch, face, mouthOpen, blink) {
     determined: [[-125, -195, -40, -180], [40, -180, 125, -195]], shock: [[-120, -215, -40, -225], [40, -225, 120, -215]], surprised: [[-120, -215, -40, -225], [40, -225, 120, -215]] }[face];
   if (brow) brow.forEach(([a, b, c, d]) => el('path', W({ d: `M${a} ${b} L${c} ${d}`, fill: 'none', stroke: ink, 'stroke-width': 9 }), g));
   else { el('path', W({ d: 'M-120 -185 Q-80 -205 -40 -190', fill: 'none', stroke: ink, 'stroke-width': 8 }), g); el('path', W({ d: 'M40 -190 Q80 -205 120 -185', fill: 'none', stroke: ink, 'stroke-width': 8 }), g); }
-  if (!ch.glow && !ch.ice) { el('ellipse', { cx: -130, cy: -40, rx: 34, ry: 20, fill: '#ff9aa2', opacity: 0.75 }, g); el('ellipse', { cx: 130, cy: -40, rx: 34, ry: 20, fill: '#ff9aa2', opacity: 0.75 }, g); }
+  if (!ch.glow && !ch.ice) { const ck = ch.st.cheeks || '#ff9aa2'; el('ellipse', { cx: -130, cy: -40, rx: 34, ry: 20, fill: ck, opacity: 0.75 }, g); el('ellipse', { cx: 130, cy: -40, rx: 34, ry: 20, fill: ck, opacity: 0.75 }, g); }
   if (face === 'cry' || face === 'sad' && mouthOpen < 0) {}
   if (face === 'cry') { el('path', { d: 'M-95 -60 q-10 40 0 70 q10 -30 0 -70z', fill: '#7fd3ff' }, g); el('path', { d: 'M95 -60 q-10 40 0 70 q10 -30 0 -70z', fill: '#7fd3ff' }, g); }
   if (face === 'scared' || face === 'shock') el('path', { d: 'M175 -230 q-22 40 0 60 q22 -20 0 -60z', fill: '#7fd3ff', stroke: '#2b1e16', 'stroke-width': 4 }, g);
@@ -167,6 +197,7 @@ function setProp(ch, name) {
   if (name === 'slippers') { [-34, 34].forEach(dx => el('path', W({ d: `M${dx - 28} 90 q0 -60 28 -60 q28 0 28 60 z`, fill: '#ffffff', 'stroke-width': 5 }), g)); [-34, 34].forEach(dx => R(g, dx - 26, 70, 52, 16, '#1d6fd6', { 'stroke-width': 3 })); }
   if (name === 'whistle') { el('rect', W({ x: -30, y: -6, width: 60, height: 34, rx: 14, fill: '#c9ccd2' }), g); }
   if (name === 'mitten') el('path', W({ d: 'M-30 100 L-30 20 Q-30 -10 0 -10 Q30 -10 30 20 L30 100 Z M-30 40 Q-60 40 -55 10', fill: '#e63946', 'stroke-width': 5 }), g);
+  if (name === 'moufle') { const q = el('g', { transform: `translate(0,30) rotate(${ch.propRot === undefined ? 66 : ch.propRot}) scale(1.7)` }, g); el('path', W({ d: mittenPath, fill: '#e63946', 'stroke-width': 5 }), q); R(q, -42, -40, 84, 28, '#ffffff', { rx: 12, 'stroke-width': 4 }); }
   if (name === 'wood') { [0, 1, 2].forEach(k => R(g, -70, -20 + k * 34, 140, 30, '#8a5a3c', { rx: 14, 'stroke-width': 5 })); }
   if (name === 'chair') { R(g, -60, -10, 120, 18, '#a06a42', { 'stroke-width': 5 }); R(g, -60, -110, 16, 100, '#a06a42', { 'stroke-width': 4 }); R(g, 44, -110, 16, 100, '#a06a42', { 'stroke-width': 4 }); R(g, -60, -110, 120, 16, '#a06a42', { 'stroke-width': 4 }); R(g, -60, 8, 14, 90, '#8a5a3c', { 'stroke-width': 4 }); R(g, 46, 8, 14, 90, '#8a5a3c', { 'stroke-width': 4 }); }
   if (name === 'bag') el('rect', W({ x: -60, y: 0, width: 120, height: 110, rx: 14, fill: '#8a5a3c' }), g);
@@ -175,6 +206,7 @@ function setProp(ch, name) {
 // ---------------------------------------------------------------- POSES
 // angles des bras en degrés (0 = le long du corps, -180 = levé), jambes, rebond, inclinaison
 function pose(ch, act, T, mv) {
+  if (act.startsWith('kneel+')) { const P = pose(ch, act.slice(6), T, mv); P.legScale = 0.42; P.dy = 148; P.legF = 0; P.legB = 0; P.bob *= 0.4; return P; }
   if (act.startsWith('sit+')) { const P = pose(ch, act.slice(4), T, mv); P.legScale = 0.42; P.dy = 148 + Math.min(0, P.dy) * 0.3; P.legF = 0; P.legB = 0; P.bob *= 0.4; return P; }
   const P = { legScale: 1, bob: Math.sin(T * 2.4) * 5, armF: 6, armB: -6, armFb: 0, legF: 0, legB: 0, tilt: 0, head: Math.sin(T * 1.7) * 2, sx: 1, sy: 1, dy: 0, shake: 0, rot: 0 };
   switch (act) {
@@ -195,6 +227,17 @@ function pose(ch, act, T, mv) {
     case 'sit': P.legScale = 0.42; P.dy = 148; break;
     case 'fall': P.rot = -clamp(T * 2.5) * 80; P.dy = clamp(T * 2.5) * 120; P.armF = -120; P.armB = 120; break;
     case 'cry': P.armF = -140; P.armB = 140; P.head = 8; P.bob = Math.sin(T * 12) * 4; break;
+    case 'push': P.armF = 82 + Math.sin(T * 9) * 5; P.armB = 72; P.tilt = 12; P.legB = -22; P.legF = 14; P.shake = Math.sin(T * 26) * 3; break;
+    case 'reach': P.armF = 92 + Math.sin(T * 3) * 4; P.tilt = 5; break;
+    case 'offer': P.armF = 66 + Math.sin(T * 2.4) * 4; P.armB = 6; break;
+    case 'hug': P.armF = 70 + Math.sin(T * 1.6) * 2; P.armB = 48; P.head = 10; P.tilt = 4; P.bob = Math.sin(T * 1.6) * 4; break;
+    case 'carry': P.armF = -52; P.armB = 52; P.head = 8; break;
+    case 'whisper': P.armF = 152; P.head = 9; P.tilt = 7; break;
+    case 'wade': { const s = Math.sin(T * 5.2); P.legF = s * 24; P.legB = -s * 24; P.armF = 58 + s * 14; P.armB = -20 + s * 16; P.bob = Math.abs(Math.cos(T * 5.2)) * 16; P.tilt = 13; P.head = -7; break; }
+    case 'shiver': P.armF = -118; P.armB = 118; P.shake = Math.sin(T * 46) * 5; P.head = 5; P.sy = 0.97; break;
+    case 'kneel': P.legScale = 0.42; P.dy = 148; P.armF = 12; P.armB = -12; P.head = 14; P.tilt = 6; P.bob *= 0.5; break;
+    case 'drag': P.armF = -20; P.armB = -78 + Math.sin(T * 6) * 5; P.tilt = 12; { const s = Math.sin(T * 6); P.legF = s * 20; P.legB = -s * 20; P.bob = Math.abs(s) * 10; } break;
+    case 'menace': P.armF = 118 + Math.sin(T * 5) * 8; P.armB = -118 - Math.sin(T * 5) * 8; P.sy = 1.03; P.head = Math.sin(T * 8) * 3; break;
     case 'nod': P.head = Math.sin(T * 6) * 8; break;
     case 'run_scared': { const s = Math.sin(T * 14); P.legF = s * 34; P.legB = -s * 34; P.armF = -150 + s * 10; P.armB = 150 - s * 10; P.bob = Math.abs(Math.cos(T * 14)) * 26; break; }
   }
@@ -832,7 +875,7 @@ defSet('hut', (g, sc, fg) => { // intérieur du refuge de montagne la nuit : che
 // ---------------------------------------------------------------- EFFETS
 function fxLayer(sc, t, D, used) {
   const L = $('fxL'), SL = $('screenL'); while (L.firstChild) L.removeChild(L.firstChild); while (SL.firstChild) SL.removeChild(SL.firstChild);
-  (sc.fx || []).forEach((f, fi) => { const ty = typeof f === 'string' ? f : f.type; const at = (f.at || 0);
+  (sc.fx || []).forEach((f, fi) => { const ty = typeof f === 'string' ? f : f.type; const at = (typeof f === 'object' && f.at) || 0;
     if (t / D < at) return;
     if (ty === 'vignette') el('rect', { x: 0, y: 0, width: 1080, height: 1920, fill: 'url(#vig)' }, SL);
     if (ty === 'red') el('rect', { x: 0, y: 0, width: 1080, height: 1920, fill: 'url(#redvig)', opacity: 0.4 + 0.4 * Math.abs(Math.sin(t * 4)) }, SL);
@@ -843,7 +886,13 @@ function fxLayer(sc, t, D, used) {
     if (ty === 'rain') for (let i = 0; i < 90; i++) { const x = rnd(i) * 1300 - 100, y = ((rnd(i + 7) * 2000 + t * 1800) % 2100) - 100; el('line', { x1: x, y1: y, x2: x - 18, y2: y + 60, stroke: '#bcd4ff', 'stroke-width': 4, opacity: 0.6 }, SL); }
     if (ty === 'snow' || ty === 'blizzard') { const bz = ty === 'blizzard'; for (let i = 0; i < (bz ? 160 : 80); i++) { const sp = bz ? 1500 : 260; const x = ((rnd(i) * 1400 - (bz ? t * 900 : t * 40 * Math.sin(i))) % 1400 + 1400) % 1400 - 160, y = ((rnd(i + 7) * 2100 + t * sp * (0.5 + rnd(i + 2))) % 2100) - 100;
       if (bz) el('line', { x1: x, y1: y, x2: x - 40, y2: y + 14, stroke: '#fff', 'stroke-width': 4 + rnd(i) * 5, 'stroke-linecap': 'round', opacity: 0.8 }, SL); else el('circle', { cx: x, cy: y, r: 4 + rnd(i + 3) * 7, fill: '#fff', opacity: 0.85 }, SL); } }
-    if (ty === 'frost') { el('rect', { x: 0, y: 0, width: 1080, height: 1920, fill: 'url(#vig)', opacity: 0 }, SL); el('rect', { x: -40, y: -40, width: 1160, height: 2000, fill: 'none', stroke: '#e8f4ff', 'stroke-width': 120, opacity: 0.35 + 0.1 * Math.sin(t * 2), rx: 200 }, SL); }
+    if (ty === 'frost') { for (let i = 0; i < 26; i++) { const side = i % 4, u = rnd(i + 31), L0 = (70 + rnd(i + 3) * 170) * (0.92 + 0.08 * Math.sin(t * 2 + i)), w = 26 + rnd(i + 5) * 46; const cx = side === 0 ? 0 : side === 1 ? 1080 : u * 1080, cy = side === 2 ? 0 : side === 3 ? 1920 : u * 1920, dx = side === 0 ? L0 : side === 1 ? -L0 : (rnd(i + 9) - 0.5) * 120, dy = side === 2 ? L0 : side === 3 ? -L0 : (rnd(i + 9) - 0.5) * 120; const vx = side < 2 ? 0 : w, vy = side < 2 ? w : 0;
+      el('path', { d: `M${cx - vx} ${cy - vy} L${cx + dx} ${cy + dy} L${cx + vx} ${cy + vy} Z`, fill: '#eaf6ff', opacity: 0.55 }, SL); el('path', { d: `M${cx} ${cy} L${cx + dx * 0.8} ${cy + dy * 0.8}`, stroke: '#ffffff', 'stroke-width': 4, opacity: 0.7 }, SL); } }
+    if (ty === 'bigflakes') for (let i = 0; i < 16; i++) { const x = ((rnd(i + 40) * 1500 - t * (f.v || 220) * (0.6 + rnd(i))) % 1500 + 1500) % 1500 - 200, y = ((rnd(i + 50) * 2200 + t * 300 * (0.5 + rnd(i + 2))) % 2200) - 140; el('circle', { cx: x, cy: y, r: 16 + rnd(i + 3) * 26, fill: 'url(#flakeg)' }, SL); }
+    if (ty === 'tint') el('rect', { x: 0, y: 0, width: 1080, height: 1920, fill: f.color || '#ff9a3c', opacity: f.o || 0.15 }, SL);
+    if (ty === 'whiteout') { const p = clamp((t / D - at) / (f.len || 0.2)); el('rect', { x: 0, y: 0, width: 1080, height: 1920, fill: '#f6fbff', opacity: f.out ? 1 - p : p }, SL); }
+    if (ty === 'shards') { const q = t - at * D; if (q < 1.6) for (let i = 0; i < 34; i++) { const a = rnd(i) * 6.28, v = 300 + rnd(i + 2) * 700, x = (f.x || 540) + Math.cos(a) * v * q, y = (f.y || 900) + Math.sin(a) * v * q + 900 * q * q, r = 14 + rnd(i + 4) * 34; el('path', W({ d: `M0 ${-r} L${r * 0.7} ${r * 0.3} L${-r * 0.5} ${r * 0.7} Z`, fill: i % 2 ? '#d8f0ff' : '#ffffff', 'stroke-width': 4, transform: `translate(${x},${y}) rotate(${q * 300 + i * 50})`, opacity: clamp(1.6 - q) }), SL); } }
+    if (ty === 'sparks') for (let i = 0; i < 26; i++) { const q = (rnd(i) + t * (0.12 + rnd(i + 3) * 0.12)) % 1; el('circle', { cx: 540 + (rnd(i + 6) - 0.5) * 1000 + Math.sin(t * 2 + i) * 40, cy: 1500 - q * 1300, r: 5 + rnd(i + 8) * 7, fill: f.color || '#ffe9a8', opacity: Math.sin(q * Math.PI) * 0.9 }, SL); }
     if (ty === 'zzz') { const a = actors.get(f.target || 'yuki'); if (a && used.has(a.id)) for (let k = 0; k < 3; k++) { const p = (t * 0.6 + k / 3) % 1; T_(L, a.x + 150 + p * 120, a.y - 950 - p * 200, 'Z', 60 + k * 15, '#fff', { stroke: '#2b1e16', 'stroke-width': 6, 'paint-order': 'stroke', opacity: Math.sin(p * Math.PI) }); } }
     if (ty === 'sweat') { const a = actors.get(f.target || 'yuki'); if (a) { const p = (t * 1.5) % 1; el('path', { d: `M${a.x + 170} ${a.y - 900 + p * 80} q-20 36 0 54 q20 -18 0 -54z`, fill: '#7fd3ff', stroke: '#2b1e16', 'stroke-width': 4, opacity: 1 - p }, L); } }
     if (ty === 'question' || ty === 'exclaim') { const a = actors.get(f.target || 'yuki'); if (a) { const s = eout((t / D - at) * 5); T_(L, a.x + 120, a.y - 980 * (a.scale || 1), ty === 'question' ? '?' : '!', 160 * s, '#ffd23f', { stroke: '#2b1e16', 'stroke-width': 10, 'paint-order': 'stroke' }); } }
@@ -884,7 +933,15 @@ window.renderAt = (idx, t, D) => {
     const P = pose(ch, act === 'walk' || act === 'run' || act === 'run_scared' ? act : act, t + k * 0.7, moving);
     let flip = a.flip; if (a.to && a.flip === undefined) flip = a.to[0] < (a.x ?? 540);
     applyPose(ch, P, x, y, a.scale || 1, flip);
-    ch.root.setAttribute('opacity', a.opacity !== undefined ? (Array.isArray(a.opacity) ? lerp(a.opacity[0], a.opacity[1], clamp(p)) : a.opacity) : 1); // "opacity": 0.4 ou [1, 0.3] (fondu)
+    const oa = a.opAt || [0, 1];
+    ch.root.setAttribute('opacity', a.opacity !== undefined ? (Array.isArray(a.opacity) ? lerp(a.opacity[0], a.opacity[1], clamp((p - oa[0]) / (oa[1] - oa[0]))) : a.opacity) : 1);
+    { const tu = (a.turn2 !== undefined ? lerp(a.turn || 0, a.turn2, ease((p - (a.turnAt || 0.5)) / 0.12)) : (a.turn || 0)); ch.face.setAttribute('transform', `translate(${tu * 52},${(a.look || 0) * 26}) scale(${1 - Math.abs(tu) * 0.08},1)`); }
+    { const bk = a.back === true || (typeof a.back === 'number' && p < a.back); ch.back.style.display = bk ? '' : 'none'; ch.face.style.display = bk ? 'none' : ''; }
+    if (a.halo) { if (!ch.halo) { ch.halo = el('ellipse', { cx: 0, cy: -470, rx: 560, ry: 720 }); ch.root.insertBefore(ch.halo, ch.root.firstChild); } ch.halo.setAttribute('fill', `url(#${a.halo})`); ch.halo.style.display = ''; } else if (ch.halo) ch.halo.style.display = 'none';
+    if (ch.st.flow && ch.headBack.firstChild) { const w = a.wind === undefined ? 1 : a.wind, q = t * (3 + 3 * w), k1 = Math.sin(q) * 26 * w, k2 = Math.sin(q + 1.3) * 36 * w, bl = 150 * w * (flip ? -1 : 1);
+      ch.headBack.firstChild.setAttribute('d', `M-200 -170 Q-215 40 ${-175 + bl * 0.5 + k1} ${150 - 20 * w} L${-120 + bl + k2} ${230 - 30 * w} L${-60 + bl * 0.8 + k1} ${170} L${10 + bl * 1.2 + k2} ${250 - 40 * w} L${70 + bl + k1} ${175 - 10 * w} L${150 + bl * 1.3 + k2} ${215 - 60 * w} L${175 + bl * 0.6 + k1} ${130 - 20 * w} Q215 40 200 -170 Z`); }
+    // // "opacity": 0.4 ou [1, 0.3] (fondu)
+    if (a.rot) ch.root.setAttribute('transform', ch.root.getAttribute('transform') + ` rotate(${Array.isArray(a.rot) ? lerp(a.rot[0], a.rot[1], ease(p)) : a.rot},0,-450)`); ch.shadow.style.display = a.noShadow ? 'none' : '';
     ch.x = x; ch.y = y; ch.scale = a.scale || 1;
     const blink = ((t + k * 1.3) % 3.1) < 0.11;
     const mo = (talking === key) ? 0.25 + 0.75 * Math.abs(Math.sin(absT * 16 + Math.sin(absT * 7))) : 0;
@@ -893,7 +950,9 @@ window.renderAt = (idx, t, D) => {
   });
   // caméra
   const c = sc.cam || {}; const cp = ease(c.ease === 'linear' ? t / D : t / D);
-  const cx = lerp(...pair(c.x, 540), cp), cy = lerp(...pair(c.y, 960), cp), z = lerp(...pair(c.z, 1), cp);
+  const cq = c.at ? ease((t / D - c.at[0]) / (c.at[1] - c.at[0])) : cp, sw = c.sway || 0; // cam.at : [début, fin] du mouvement ; cam.sway : caméra portée
+  const cx = lerp(...pair(c.x, 540), cq) + Math.sin(t * 1.1) * 7 * sw, cy = lerp(...pair(c.y, 960), cq) + Math.cos(t * 1.4) * 7 * sw, z = lerp(...pair(c.z, 1), cq);
+  $('setL').style.filter = sc.dof ? `blur(${sc.dof}px)` : '';
   let sx = 0, sy = 0; if ((sc.fx || []).includes('shake')) { sx = Math.sin(t * 50) * 14; sy = Math.cos(t * 43) * 10; }
   $('world').setAttribute('transform', `translate(${540 + sx},${960 + sy}) scale(${z}) translate(${-cx},${-cy})`);
   fxLayer(sc, t, D, used);
@@ -902,4 +961,5 @@ window.renderAt = (idx, t, D) => {
   return null;
 };
 window.ready = true;
-</script></body></html>
+</script>
+<script src="decors_neige4.js"></script></body></html>

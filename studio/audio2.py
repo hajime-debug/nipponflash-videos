@@ -117,6 +117,14 @@ def music(style):
                 for k in range(8):
                     if (b + k) % 5 == 4: continue
                     add(out, t0 + k * beat / 2, shamisen(mf(root + 12 + insen[phr[(b * 8 + k) % 16]]), beat), 0.12)
+    elif style == "silence": return out
+    elif style == "douce":  # piano lent et nappe claire pour les retrouvailles et les épilogues (neige4)
+        beat = 60 / 66; bar = 4 * beat; nb = int(DUR / bar) + 1; prog = [(60, False), (55, False), (57, True), (53, False)]; mel = [16, 14, 12, 7, 9, 12, 14, 12, 16, 19, 16, 14, 12, 9, 7, 12]
+        for b in range(nb):
+            t0 = b * bar; root, mi = prog[b % 4]; third = 3 if mi else 4
+            add(out, t0, pad([mf(root - 12), mf(root), mf(root + third), mf(root + 7)], bar * 1.08), 0.07); add(out, t0, bass(mf(root - 24), bar), 0.15)
+            for k in range(8): add(out, t0 + k * beat / 2, pluck(mf(root + [0, 7, 12, 12 + third, 19, 12 + third, 12, 7][k]), 1.6, 0.4), 0.07)
+            for k in range(4): add(out, t0 + k * beat, bell(mf(60 + mel[(b * 4 + k) % 16] + 12), 2.2), 0.055)
     elif style in ("suspense", "action"):
         # suspense : nappe grave mineure, pulsation lente type battement, cloches lointaines ; action : même base, plus rapide avec taiko
         bpm = 70 if style == "suspense" else 132; beat = 60 / bpm; bar = 4 * beat; nb = int(DUR / bar) + 1
@@ -234,6 +242,17 @@ def s_crackle():  # feu de bois qui crépite (neige1)
     t = T(2.0); r = np.random.default_rng(23); out = lp(r.standard_normal(len(t)), 300) * 0.12
     for t0 in r.uniform(0, 1.9, 22): out += hp(r.standard_normal(len(t)), 2500) * np.exp(-np.maximum(0, t - t0) * 120) * (t >= t0) * r.uniform(0.3, 0.9)
     return out * 0.9
+def s_berceuse():  # berceuse de Fuyu, mélodie originale à la boîte à musique (neige4)
+    out = np.zeros(int(SR * 6.2))
+    for m, t0 in [(76, 0), (79, .55), (81, 1.1), (79, 1.65), (76, 2.2), (74, 2.75), (72, 3.3), (74, 4.0), (76, 4.5), (72, 5.0)]: add(out, t0, bell(mf(m), 1.6) * 0.5 + pluck(mf(m - 12), 1.6, 0.3) * 0.3)
+    return out
+def s_ice():  # glace qui se fend (neige4)
+    t = T(0.9); r = np.random.default_rng(31); out = np.zeros(len(t))
+    for t0 in np.sort(r.uniform(0, 0.55, 16)): f = r.uniform(1800, 5200); out += np.sin(2 * np.pi * f * (t - t0)) * np.exp(-np.maximum(0, t - t0) * 45) * (t >= t0) * r.uniform(0.3, 1)
+    return out * 0.6 + hp(r.standard_normal(len(t)), 3500) * np.exp(-t * 14) * 0.5
+def s_crunch():  # deux pas dans la neige (neige4)
+    t = T(0.9); r = np.random.default_rng(33); n = bp(r.standard_normal(len(t)), 500, 3800); e = sum(np.exp(-np.maximum(0, t - a) * 16) * (t >= a) for a in (0, 0.45))
+    return n * e * (0.5 + 0.5 * np.abs(np.sin(t * 160)))
 def s_static():
     t = T(1.0); return hp(np.random.default_rng(9).standard_normal(len(t)), 2000) * 0.25 * (0.6 + 0.4 * np.sign(np.sin(t * 40)))
 def s_bell_far(): return bell(mf(70), 3.0) * 0.5 + bell(mf(77), 3.0) * 0.25
@@ -268,7 +287,7 @@ SFX = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 SFXV = {"whoosh": 0.35, "pop": 0.45, "ding": 0.35, "fail": 0.5, "poof": 0.5, "meow": 0.4, "boing": 0.45, "slurp": 0.55, "cheer": 0.6,
         "sparkle": 0.4, "drum": 0.55, "swish": 0.45, "punch": 0.6, "splash": 0.5, "gasp": 0.6, "tick": 0.35, "bell_shrine": 0.4,
         "sneeze": 0.6, "crash": 0.55, "scratch": 0.5, "rise": 0.4, "wave": 0.35, "horn": 0.4,
-        "heartbeat": 0.7, "thunder": 0.6, "boom": 0.6, "creak": 0.35, "door": 0.5, "static": 0.3, "bell_far": 0.35, "step": 0.5, "click": 0.5, "engine": 0.45, "knock": 0.8}
+        "heartbeat": 0.7, "thunder": 0.6, "boom": 0.6, "creak": 0.35, "door": 0.5, "static": 0.3, "bell_far": 0.35, "step": 0.5, "click": 0.5, "engine": 0.45, "knock": 0.8, "berceuse": 0.55, "ice": 0.55, "crunch": 0.35}
 cache = {}
 sfx = np.zeros(N)
 for i, (sc, t) in enumerate(zip(story["scenes"], tm)):
@@ -280,5 +299,15 @@ for i, (sc, t) in enumerate(zip(story["scenes"], tm)):
         add(sfx, when, sig, SFXV.get(name, 0.4))
 sfx = np.clip(sfx, -1, 1)
 sf.write(f"{B}/sfx.wav", sfx.astype(np.float32), SR)
-sf.write(f"{B}/music.wav", music(story.get("music", "upbeat")).astype(np.float32), SR)
+# "music" dans une scène : change de style à partir de cette scène (fondu 0,5 s) ; "silence" = vrai silence
+seg, cur = [], story.get("music", "upbeat")
+for sc, t in zip(story["scenes"], tm):
+    if sc.get("music", cur) != cur or not seg: cur = sc.get("music", cur); seg.append([cur, t["start"]])
+mus = np.zeros(N); tt = np.arange(N) / SR; styles = {}
+for i, (st, a) in enumerate(seg):
+    b = seg[i + 1][1] if i + 1 < len(seg) else DUR + 9; fi = 0.5
+    env = np.clip((tt - a) / fi + (1 if i == 0 else 0), 0, 1) * np.clip((b - tt) / fi, 0, 1)
+    if st not in styles: styles[st] = music(st)
+    mus += styles[st] * env
+sf.write(f"{B}/music.wav", mus.astype(np.float32), SR)
 print("audio ok", round(DUR, 1), "s")

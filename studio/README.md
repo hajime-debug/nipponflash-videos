@@ -65,6 +65,15 @@ DÉCORS 2D « Perdus dans la neige » (neige1, 2026-12-22) : snow (montagne sous
   hut (refuge : sc.fire / sc.fireTo, sc.face, sc.frost, sc.knock, sc.open, sc.photo, sc.mitten, sc.wood). Styles : guide, guide_frozen, ken_snow, hana, yukionna (yeux de glace).
   fx : snow, blizzard, frost. Sons : wind, crackle. Accessoires : mitten, wood. Voix : "neige" (femme des neiges, écho).
   Ajouts neige2 (2026-12-23) : snow sc.shed [x, y, échelle] (remise à bois, sc.shedLabel), hut sc.chairsAt [[x, y, échelle]…] (chaises) et sc.barricade (chaises contre la porte), accessoire chair.
+DÉCORS 2D du final (neige4, 2026-12-26), fichier 2d/decors_neige4.js (chargé par engine2d.html ; ajouter les futurs décors dans un fichier du même genre) :
+  giant (géante au-dessus du refuge, sc.out), door (refuge vu vers la porte : sc.open / openAt, clock, day, pile), hearth (foyer : fire / fireTo), slope (montée : mirror, hut, time),
+  ridge (col, lune, Jizô : storm et dawn 0-1 ou [a, b], alt = contrechamp), refuge (extérieur : time night|day|old (sépia 1946), prints, printsN, light, open, sign, signFr, bed),
+  mantel (photos et moufles : mittens 0-2, photos, day, moonlight), mittens (join, dawn), grip (main de givre ; release).
+  Acteur : "turn" -1..1 (tourne le visage ; turn2 / turnAt ; toujours vers l'avant du personnage, flip inverse), "back" true ou fraction (de dos), "halo" haloC|haloW (détache de la nuit), "wind",
+    "rot" (couché), "opAt" (fenêtre du fondu "opacity"), "noShadow". act : wade push reach offer hug carry whisper drag shiver kneel menace. prop : moufle.
+  Styles : yuki_vent, yuki_givre, hana_out, fuyu, fuyu_douce, petite, petite_givre, gardien46 ; options kimono, obi, scarf, flow (cheveux au vent), mittenF / mittenB.
+  Caméra : cam.at [a, b] (moment du zoom), cam.sway ; "dof": n (décor flou). fx : bigflakes, whiteout, shards, sparks, tint. Vignettes adoucies, sans cadre arrondi.
+  Son : "music" dans UNE scène change de style à partir d'elle ("silence" = vrai silence, "douce" = piano des retrouvailles) ; sons berceuse, ice, crunch. "choices_step" : panneaux calés sur la voix.
 FORMAT TUTO ABSURDE (16h, depuis le 2026-12-11) : modèle studio/stories/reverence.py + toon/src/shorts/reverence.tsx ; s'incliner = front.tilt (degrés, signe = facing).
 FORMAT VRAI OU FAUX : scène question avec "choices": ["VRAI", "FAUX"], "countdown": 3, "hold": 3.2, puis scène réponse ("overlay": "VRAI !" + overlay_green, ou "FAUX !" + overlay_red).
 
@@ -123,3 +132,5 @@ LEÇONS QUALITÉ (15 lignes au plus, à relire avant chaque vidéo) :
   - Un objet important reste sur le même personnage : le démon rouge lit le carnet, c'est donc lui qui se démasque.
   - api.card garde le dessin en cache par sa clé : tout ce qui change (chrono, prix, niveau) doit être DANS la clé, sinon l'image reste figée dans la vidéo
     alors que les images fixes sont justes (chrono bloqué à 0:00 dans « excuses »).
+  - (2D 12h) Regarder les planches AVEC les sous-titres (ffmpeg ass=) : l'étiquette du nom (y 1165-1245) cachait 15 bouches ; remonter le cadre. Un bébé, un objet clé ou une petite voix : "who": None.
+  - (2D 12h) Compter 17 caractères par seconde + 0,2 s par scène : viser 1750 caractères pour 32 scènes. Whisper « small » saute souvent le 1er mot : vérifier avec « medium » avant de refaire.
