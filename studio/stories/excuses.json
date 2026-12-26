@@ -1,0 +1,116 @@
+{
+ "name": "excuses",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Un train part vingt secondes trop tôt… et la compagnie s'excuse !",
+   "voice": "narr"
+  },
+  {
+   "text": "C'est arrivé près de Tokyo.",
+   "voice": "narr"
+  },
+  {
+   "text": "Aucun voyageur ne s'était plaint. Aucun !",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, j'étais sur le quai. Je n'ai rien vu.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxième excuse. À Kobe, mon collègue a faim.",
+   "say": "Deuxième excuse. À Kobé, mon collègue a faim.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il file acheter son bento… trois minutes avant la pause.",
+   "voice": "narr"
+  },
+  {
+   "text": "Trois minutes ! Moi, j'en prends dix.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il l'a fait vingt-six fois, en sept mois.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors, ses chefs convoquent la télé !",
+   "voice": "narr"
+  },
+  {
+   "text": "Quatre messieurs se lèvent… et s'inclinent très bas.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et lui perd une demi-journée de salaire.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisième excuse : ma glace préférée.",
+   "voice": "narr"
+  },
+  {
+   "text": "Soixante yens, le même prix pendant vingt-cinq ans.",
+   "say": "Soixante yènes, le même prix pendant vingt-cinq ans.",
+   "voice": "narr"
+  },
+  {
+   "text": "Un matin, horreur : elle augmente de dix yens.",
+   "say": "Un matin, horreur : elle augmente de dix yènes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Huit centimes d'euro !",
+   "voice": "narr"
+  },
+  {
+   "text": "Cent employés s'alignent devant l'usine.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et ils s'inclinent, à la télé, pendant une minute.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, je pleure dans ma glace.",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, là-bas, s'excuser ne veut pas dire « je suis coupable ».",
+   "say": "En fait, là-bas, s'excuser ne veut pas dire : je suis coupable.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ça veut dire : « je t'ai gêné, et je le sais ».",
+   "say": "Ça veut dire : je t'ai gêné, et je le sais.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et le plus fou ? La glace s'est vendue encore mieux !",
+   "voice": "narr"
+  },
+  {
+   "text": "Dix pour cent de plus, dès le premier mois.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et la marque a promis une chose.",
+   "voice": "narr"
+  },
+  {
+   "text": "À chaque nouvelle hausse, elle s'inclinera… encore plus bas !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu t'excuses trop pour quoi ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}

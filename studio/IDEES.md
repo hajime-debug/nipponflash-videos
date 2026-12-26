@@ -43,6 +43,18 @@
 - ~~Argent : plateau à monnaie en caisse, billets neufs au mariage (shūgi), montant impair (30 000 yens, un nombre pair se coupe en deux), billets usés ou pliés aux funérailles (kōden)~~ fait (argent, jamais, 2026-12-22)
 - Saisons : ~~kotatsu en hiver~~ fait (kotatsu, histoire, 2026-12-15) ; ~~Noël au Japon (KFC depuis 1974, 25 déc. non férié, soirée du 24 en amoureux)~~ et ~~cloche du Nouvel An (joya no kane, 108 coups)~~ faits (noeljapon, vrai/faux, 2026-12-17) ; ~~osechi (≈ 29 300 yens), hatsumode (offrande de 5 yens, go-en), 1er thon de l'année (510 M de yens, 2026)~~ faits (nouvelan, prix, 2026-12-20) ; reste : otoshidama (enveloppes d'argent ; nengajō fait en tuto 16h, 19/12), ~~gâteau de Noël aux fraises~~ (fait en tuto 16h, 21/12), Setsubun (lancer de haricots), fukubukuro (sacs surprises)
 
+- ~~Namahage d'Oga (31 décembre) : dieux masqués qui entrent dans les maisons, carnet des bêtises, paille porte-bonheur, examen officiel~~ fait (namahage, histoire, 2026-12-26)
+- ~~Excuses : train parti 20 s trop tôt (2017), employé de Kobe parti 3 min trop tôt au bento (2018), glace à +10 yens et 100 employés qui s'inclinent (2016)~~ fait (excuses, liste, 2026-12-27)
+
+### Ajoutées le 2026-12-26 (à vérifier avant usage)
+- FUKUBUKURO (à sortir le 1er ou 2 janvier) : on dort dehors pour acheter un sac… sans savoir ce qu'il y a dedans ; restes de tissu d'Echigoya à l'époque d'Edo, sacs à prix fou des grands magasins (format prix)
+- NAKI SUMO (avril) : le concours où le bébé qui pleure le premier gagne ; des lutteurs les portent, des masques leur font peur (format histoire)
+- MUJIN HANBAI : des stands de légumes sans vendeur, on paie dans une boîte ; gyoza et vêtements vendus sans personne (format vraifaux)
+- OTOSHIDAMA (début janvier) : combien d'argent reçoit un enfant au Nouvel An, et pourquoi le billet doit être plié et neuf (format prix)
+- SETSUBUN (à sortir le 2 ou 3 février) : on jette des haricots sur papa déguisé en démon et on mange un sushi géant en silence face à une direction (format jamais ou histoire)
+- FEU VERT « BLEU » : au Japon le feu vert s'appelle « bleu », et la loi a choisi un vert le plus bleu possible (format vraifaux)
+- FAUX PLATS EN CIRE (sampuru) des vitrines : atelier de Gujō Hachiman, un faux ramen coûte plus cher qu'un vrai (format prix)
+
 ## Tuto absurde 16h (format « si tu… la plupart des gens… mais c'est une erreur, 3 étapes », fin qui boucle)
 - ~~Révérences (ojigi) : guerre des révérences~~ (reverence, 12/12)
 - ~~Omiyage : les souvenirs pour les collègues, tout le Japon en voyage~~ (omiyage, 13/12)

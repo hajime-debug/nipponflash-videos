@@ -103,6 +103,10 @@ DÉCORS ET PERSONNAGES RÉUTILISABLES (toon/src/decors/, depuis le 2026-12-26, v
     cabinet (avocat), nuit (prairie étoilée), trone (paravent doré, trône de biscuits), etang (pavillon au couchant) ; briques : arbre, cedre, torii, pagode,
     lanternePierre, panneau, toile, pileBiscuits. cerf.ts : cerfProfil (marche, galop, tête au sol, couché, objet en bouche, cavalier), cerfFace (costume, lunettes, médaille).
   toon.ts : hands: [gauche, droite] (mains libres, en mètres depuis les pieds), Outfit.antlers / antK / shades, bodyFour (à quatre pattes ou couché).
+  (vidéos namahage et excuses) village_neige, maison_irori (foyer), lieux_divers (placard, chambre la nuit, sanctuaire, salle d'examen),
+    ville_travail (gare, bureau, bentos, presse, konbini, usine, salon), commun (neige, toits, sapins, plan), namahage (masque, personnage), salut_face (révérence de face, k = 0 à 1,7).
+  api.person({ custom, ckey }) : personnage dessiné sur mesure (toile 600 x 1000) avec lumière et ombre. toon/scripts/plans_nf.py <nom> 2 : liste des plans + images de contrôle.
+  toon/scripts/ambiances.py : ambiances (vent, feu, murmure, train, oiseaux…) en plus de sons.py. En mode "sit", les options arms marchent depuis le 26/12.
 
 LEÇONS QUALITÉ (15 lignes au plus, à relire avant chaque vidéo) :
   - Écrire les plans dans un tableau [nom, début, lieu, caméra] (voir shorts/cerf.tsx) : on règle un cadrage sans toucher à la mise en scène.
@@ -112,3 +116,8 @@ LEÇONS QUALITÉ (15 lignes au plus, à relire avant chaque vidéo) :
   - Vérifier les chiffres à la date du jour : l'agent a trouvé un recensement plus récent (1 687 cerfs en juillet 2026, pas 1 465).
   - Regarder aussi la PREMIÈRE image de chaque plan (fraction 0,1), pas seulement le milieu : un personnage y traversait encore le décor.
   - Corriger un seul plan après le rendu : npx remotion render … --frames=a-b --muted, puis l'insérer avec ffmpeg trim/concat (2 min au lieu de 45).
+  - Rien entre la caméra et l'action : piliers, bouilloire, vapeur cachaient les visages. Masquer l'objet dans les plans où il gêne.
+  - Mots minutés : un mot après « … » démarre trop tôt ; caler le plan sur le mot suivant (say("mamie"), pas say("et mamie")).
+  - Voix : si la retranscription rate deux fois, changer la phrase (« pleurnichards » -> « enfants qui pleurent ») au lieu de régénérer.
+  - Refaire une phrase : modifier la story, supprimer build_<nom>/voice_brut.wav et timings*.json, relancer « voix » (le reste est en cache).
+  - Un objet important reste sur le même personnage : le démon rouge lit le carnet, c'est donc lui qui se démasque.
