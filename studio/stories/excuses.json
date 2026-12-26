@@ -8,7 +8,7 @@
    "voice": "narr"
   },
   {
-   "text": "C'est arrivé près de Tokyo.",
+   "text": "C'est arrivé près de Tokyo. Et ce n'est que la première !",
    "voice": "narr"
   },
   {
@@ -58,16 +58,15 @@
    "voice": "narr"
   },
   {
-   "text": "Un matin, horreur : elle augmente de dix yens.",
-   "say": "Un matin, horreur : elle augmente de dix yènes.",
+   "text": "Un matin, horreur : le prix passe à soixante-dix !",
    "voice": "narr"
   },
   {
-   "text": "Huit centimes d'euro !",
+   "text": "Huit centimes d'euro de plus !",
    "voice": "narr"
   },
   {
-   "text": "Cent employés s'alignent devant l'usine.",
+   "text": "Une centaine d'employés s'alignent devant l'usine.",
    "voice": "narr"
   },
   {
@@ -79,12 +78,12 @@
    "voice": "narr"
   },
   {
-   "text": "En fait, là-bas, s'excuser ne veut pas dire « je suis coupable ».",
-   "say": "En fait, là-bas, s'excuser ne veut pas dire : je suis coupable.",
+   "text": "En fait, au Japon, s'excuser ne veut pas toujours dire : je suis coupable.",
+   "say": "En fait, au Japon, s'excuser ne veut pas toujours dire : je suis coupable.",
    "voice": "narr"
   },
   {
-   "text": "Ça veut dire : « je t'ai gêné, et je le sais ».",
+   "text": "Ça veut dire : je t'ai gêné, et je le sais.",
    "say": "Ça veut dire : je t'ai gêné, et je le sais.",
    "voice": "narr"
   },

@@ -5,7 +5,7 @@ from ambiances import *
 N = "excuses"; H = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 W = json.load(open(f"{H}/src/shorts/{N}-words.json")); duree = W[-1]["b"] + 1.3
 s = Short(N, f"{H}/src/shorts/{N}-words.json", duree); s.musique(f"{H}/../build_{N}/music.wav"); say = s.say
-e = {k: say(*(v if isinstance(v, tuple) else (v,))) for k, v in dict(comp="la compagnie", exc="s'excuse", arr="C'est arrivé", auc="Aucun voyageur", auc2="Aucun !", quai="Moi, j'étais", n2="Deuxième", faim="faim", file="Il file", bent="son bento", m3="trois minutes", tm=("Trois minutes", 2), dix="Moi, j'en", v26="Il l'a fait", vs="vingt-six", chef="Alors, ses", quat="Quatre", incl="s'inclinent", lui="Et lui", demi="demi-journée", n3="Troisième", soix="Soixante", mat="Un matin", horr="horreur", aug="elle augmente", huit="Huit", cent="Cent", ils="Et ils", incl2=("s'inclinent", 2), alat="à la télé", pleu="Moi, je pleure", fait="En fait", coup="coupable", veut="Ça veut", gene="gêné", fou="Et le plus", vend="vendue", pc="Dix pour", prom="Et la marque", chaq="À chaque", elle="elle s'inclinera", bas="encore plus", toi="Et toi", com="en commentaire", abo="Abonne-toi").items()}
+e = {k: say(*(v if isinstance(v, tuple) else (v,))) for k, v in dict(comp="la compagnie", exc="s'excuse", arr="C'est arrivé", auc="Aucun voyageur", auc2="Aucun !", quai="Moi, j'étais", n2="Deuxième", faim="faim", file="Il file", bent="son bento", m3="trois minutes", tm=("Trois minutes", 2), dix="Moi, j'en", v26="Il l'a fait", vs="vingt-six", chef="Alors, ses", quat="Quatre", incl="s'inclinent", lui="Et lui", demi="demi-journée", n3="Troisième", soix="Soixante", mat="Un matin", horr="horreur", aug="le prix passe", huit="Huit", cent="Une centaine", ils="Et ils", incl2=("s'inclinent", 2), alat="à la télé", pleu="Moi, je pleure", fait="En fait", coup="coupable", veut="Ça veut", gene="gêné", fou="Et le plus", vend="vendue", pc="Dix pour", prom="Et la marque", chaq="À chaque", elle="elle s'inclinera", bas="encore plus", toi="Et toi", com="en commentaire", abo="Abonne-toi").items()}
 A = lambda a, b, f, *g: s.bruit(e[a], f(e[b] - e[a], *g))
 # ambiances
 s.bruit(0, murmure(e["n2"], .09)); s.bruit(e["arr"], oiseaux(e["n2"] - e["arr"], .07)); A("n2", "bent", ronron, 100, .03); A("bent", "tm", murmure, .1); A("tm", "chef", ronron, 100, .03); A("chef", "lui", murmure, .14)
@@ -27,9 +27,9 @@ s.bruit(e["n3"] - .05, souffle(.3, 600, 2600, .35)); s.bruit(e["n3"] + .7, etinc
 for k in range(3): s.bruit(e["soix"] + k * .56, pop(800 + 200 * k, .5))
 s.bruit(e["horr"], choc(.8, .4)); s.bruit(e["aug"] + .3, caisse(.4)); s.bruit(e["aug"] + .32, choc(.9, .4)); s.bruit(e["huit"] + .1, cloche(2637, .4, .22))
 for k in range(8): s.bruit(e["cent"] + .05 + k * .15, pas(.4))
-s.bruit(e["incl2"] - .08, tissu(1.0)); s.bruit(e["incl2"] + .4, gong(.5)); s.bruit(e["alat"], tic(.5))
+s.bruit(e["incl2"] - .08, tissu(1.0)); s.bruit(e["incl2"] + .4, gong(.5)); s.bruit(e["alat"] + .45, tic(.5))
 s.bruit(e["pleu"] + .7, sanglot(.28)); s.bruit(e["pleu"] + 1.3, sanglot(.24)); s.bruit(e["pleu"] + .9, goutte(.4))
-s.coupe_musique(e["fait"] - .12, e["veut"] - .05); s.bruit(e["fait"] + .5, choc(.8, .35)); s.bruit(e["fait"] + .62, goutte(.5)); s.bruit(e["coup"] - .33, tampon()); s.bruit(e["coup"] + .2, souffle(.3, 900, 3800, .4)); s.bruit(e["veut"] + .2, tissu(.6)); s.bruit(e["gene"], cloche(1046, .8, .22)); s.bruit(e["gene"] + .2, etincelles(.6, .15))
+s.coupe_musique(e["fait"] - .12, e["veut"] - .05); s.bruit(e["fait"] + .5, choc(.8, .35)); s.bruit(e["fait"] + .62, goutte(.5)); s.bruit(e["coup"] - .33, tampon()); s.bruit(e["coup"] - .1, souffle(.3, 900, 3800, .4)); s.bruit(e["veut"] + .2, tissu(.6)); s.bruit(e["gene"], cloche(1046, .8, .22)); s.bruit(e["gene"] + .2, etincelles(.6, .15))
 s.bruit(e["vend"], foule(1.1, .5)); s.bruit(e["vend"], caisse(.35))
 for k in range(6): s.bruit(e["pc"] + .08 + k * .11, bop(420 + 80 * k, .07, 1.3, .36))
 s.bruit(e["pc"] + .8, caisse(.45)); s.bruit(e["prom"] + .5, pop(700, .4))
