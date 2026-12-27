@@ -1,0 +1,117 @@
+{
+ "name": "routevf",
+ "engine": "toon",
+ "music": "disco",
+ "scenes": [
+  {
+   "text": "Au Japon, le feu vert est bleu !",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ou faux ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ! Enfin… presque.",
+   "voice": "narr"
+  },
+  {
+   "text": "Autrefois, un seul mot voulait dire bleu et vert.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors, tout le monde dit : le feu bleu.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et en 1973, le Japon choisit le vert le plus bleu possible !",
+   "say": "Et en mille neuf cent soixante-treize, le Japon choisit le vert le plus bleu possible !",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxième ! Je veux acheter une voiture.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le vendeur me demande : tu vas la garer où ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Sans place de parking, pas de voiture ! Vrai ou faux ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai, presque partout !",
+   "voice": "narr"
+  },
+  {
+   "text": "Il faut un certificat, signé par la police.",
+   "voice": "narr"
+  },
+  {
+   "text": "Un policier peut même venir voir ta place.",
+   "voice": "narr"
+  },
+  {
+   "text": "Dans mon salon, ça ne compte pas.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pourtant, elle rentre pile entre le canapé et le chat !",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisième ! Cette feuille jaune et verte, c'est pour faire joli.",
+   "voice": "narr"
+  },
+  {
+   "text": "Vrai ou faux ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Faux ! Elle dit : attention, je débute.",
+   "voice": "narr"
+  },
+  {
+   "text": "Elle est obligatoire pendant un an.",
+   "voice": "narr"
+  },
+  {
+   "text": "Moi, je l'ai aussi collée sur mon front.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et si tu me coupes la route, tu paies une amende !",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, la loi va encore plus loin.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il pleut. Une grande flaque. Et un piéton bien habillé…",
+   "voice": "narr"
+  },
+  {
+   "text": "Éclabousser quelqu'un, c'est interdit !",
+   "voice": "narr"
+  },
+  {
+   "text": "Six mille yens d'amende, environ trente-quatre euros.",
+   "say": "Six mille yènes d'amende, environ trente-quatre euros.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et sous la boue, c'était qui ? Le policier !",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu avais trouvé la fausse ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}
