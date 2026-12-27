@@ -241,7 +241,7 @@ const DEF_LIGHT = rad(-120);
 
 // ---------------- faces ----------------
 export type Expr = "neutral" | "stern" | "grin" | "laugh" | "whistle" | "nervous" | "shock" | "relief" | "relief_open" | "dazed"
-  | "pained" | "smile" | "smile_closed" | "lick" | "sly" | "proud" | "flat" | "wow" | "sad";
+  | "fige" | "pained" | "smile" | "smile_closed" | "lick" | "sly" | "proud" | "flat" | "wow" | "sad";
 type EyeK = "dot" | "small" | "lid" | "slit" | "happy" | "dash" | "squeeze" | "shock" | "shockHalf" | "spiral";
 type MouthK = "dash" | "frown" | "smirk" | "smile" | "smileWide" | "grin" | "laugh" | "o" | "O" | "wave" | "teeth" | "lick";
 /** eyes [back, front], brows [inner, outer] offsets in u (+ = down), mouth kind */
@@ -256,6 +256,8 @@ const FACE: Record<Expr, { eye: [EyeK, EyeK]; brow: [number, number]; mouth: Mou
   relief: { eye: ["happy", "happy"], brow: [-2, 1], mouth: "smileWide" },
   relief_open: { eye: ["happy", "happy"], brow: [-2, 1], mouth: "grin" },
   dazed: { eye: ["spiral", "spiral"], brow: [-3, 2], mouth: "wave" },
+  /** NipponFlash : yeux écarquillés, bouche close (ne pas cligner, ne pas bouger) */
+  fige: { eye: ["shock", "shock"], brow: [-7, -6], mouth: "dash" },
   pained: { eye: ["squeeze", "lid"], brow: [-3, 2], mouth: "teeth" },
   smile: { eye: ["dot", "dot"], brow: [0, -1], mouth: "smirk" },
   smile_closed: { eye: ["happy", "happy"], brow: [0, -1], mouth: "smile" },

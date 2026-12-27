@@ -1,0 +1,141 @@
+{
+ "name": "fauxramen",
+ "engine": "toon",
+ "music": "island",
+ "scenes": [
+  {
+   "text": "Si tu croques dans un ramen en plastique au Japon…",
+   "say": "Si tu croques dans un ramène en plastique au Japon…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens recrachent et s'excusent.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tu viens de mordre une œuvre d'art.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, beaucoup de restaurants exposent de faux plats en vitrine.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ils sont fabriqués et peints à la main.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et un faux peut coûter dix fois le vrai.",
+   "voice": "narr"
+  },
+  {
+   "text": "Un pionnier a même trompé sa femme… avec une omelette en cire.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, ne recrache rien.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mâche. Souris.",
+   "voice": "narr"
+  },
+  {
+   "text": "Dis que c'est délicieux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ta dent reste dans l'œuf.",
+   "voice": "narr"
+  },
+  {
+   "text": "Commande quand même un dessert.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, remplace le plat.",
+   "voice": "narr"
+  },
+  {
+   "text": "Car il y a un trou dans la vitrine.",
+   "voice": "narr"
+  },
+  {
+   "text": "Allonge-toi dans un grand bol.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pose un œuf sur ton ventre.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et ne cligne plus jamais des yeux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le patron te colle un prix : neuf cents yens.",
+   "say": "Le patron te colle un prix : neuf cents yènes.",
+   "voice": "narr"
+  },
+  {
+   "text": "C'est vexant. Le curry coûte plus cher.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, attends la nuit.",
+   "voice": "narr"
+  },
+  {
+   "text": "La lumière s'éteint. Et là, le sushi éternue.",
+   "voice": "narr"
+  },
+  {
+   "text": "Lui aussi, il avait croqué.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le curry est coincé ici depuis vingt ans.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et l'omelette ? C'est la femme du pionnier.",
+   "voice": "narr"
+  },
+  {
+   "text": "À minuit, tout le menu danse.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au lever du soleil, plus personne ne bouge.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu serais quel plat ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Attention, un touriste arrive. Il a très faim.",
+   "voice": "narr"
+  },
+  {
+   "text": "Dis-lui vite quoi faire…",
+   "voice": "narr"
+  }
+ ]
+}

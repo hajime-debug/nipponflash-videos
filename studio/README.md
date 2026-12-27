@@ -117,6 +117,10 @@ DÉCORS ET PERSONNAGES RÉUTILISABLES (toon/src/decors/, depuis le 2026-12-26, v
   api.person({ custom, ckey }) : personnage dessiné sur mesure (toile 600 x 1000) avec lumière et ombre. toon/scripts/plans_nf.py <nom> 2 : liste des plans + images de contrôle.
   toon/scripts/ambiances.py : ambiances (vent, feu, murmure, train, oiseaux…) en plus de sons.py. En mode "sit", les options arms marchent depuis le 26/12.
 
+  (vidéo fauxramen, 28/12) sampuru.ts : rue() (restaurant à vitrine, contrechamp), restaurant(), atelier(), maison1932(), musee(), etalage() (vitrine géante), dessus() (table vue de dessus) ; faux plats
+    en volume (bolRamen, curryRiz, omurice, plateauSushi, parfait, tempuraDon, sodaMelon, gyoza). plats_vivants.ts : viv({ k, ouvre, jambes, … }) = des gens déguisés en plats, yukiMord, yukiJoues, yukiTrou, bolDessus, epouse.
+    Expression « fige » (yeux écarquillés, bouche close) ; capSize = taille des sous-titres ; toon/scripts/plans_tableau.sh <nom> "0.12 0.8" = images de contrôle d'un short écrit avec un tableau PLANS.
+
 LEÇONS QUALITÉ (15 lignes au plus, à relire avant chaque vidéo) :
   - Écrire les plans dans un tableau [nom, début, lieu, caméra] (voir shorts/cerf.tsx) : on règle un cadrage sans toucher à la mise en scène.
   - À 42° de champ, la largeur visible vaut 0,43 x la distance : à 5 m, 2,1 m. Deux personnages côte à côte = caméra à 5 m ou plus.
@@ -127,8 +131,8 @@ LEÇONS QUALITÉ (15 lignes au plus, à relire avant chaque vidéo) :
   - Corriger un seul plan après le rendu : npx remotion render … --frames=a-b --muted, puis l'insérer avec ffmpeg trim/concat (2 min au lieu de 45).
   - Rien entre la caméra et l'action : piliers, bouilloire, vapeur cachaient les visages. Masquer l'objet dans les plans où il gêne.
   - Mots minutés : un mot après « … » démarre trop tôt ; caler le plan sur le mot suivant (say("mamie"), pas say("et mamie")).
-  - Voix : si la retranscription rate deux fois, changer la phrase (« pleurnichards » -> « enfants qui pleurent ») au lieu de régénérer.
-  - Refaire une phrase : modifier la story, supprimer build_<nom>/voice_brut.wav et timings*.json, relancer « voix » (le reste est en cache).
+  - Voix : phrase ratée deux fois = la réécrire, pas la régénérer. Pour refaire : modifier la story, supprimer build_<nom>/voice_brut.wav et timings*.json, relancer « voix » (cache par numéro de scène : décaler lines/ si on en ajoute une).
+  - (fauxramen) Fond de plan éclairé au jour = « nuit » grise : baisser lit/shade à 0,3. Écrire la CONSIGNE de chaque étape en titre (« NE CLIGNE PLUS ! »), sinon l'étape est floue sans le son.
   - Un objet important reste sur le même personnage : le démon rouge lit le carnet, c'est donc lui qui se démasque.
   - api.card garde le dessin en cache par sa clé : tout ce qui change (chrono, prix, niveau) doit être DANS la clé, sinon l'image reste figée dans la vidéo
     alors que les images fixes sont justes (chrono bloqué à 0:00 dans « excuses »).

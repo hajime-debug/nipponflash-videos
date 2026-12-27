@@ -34,7 +34,7 @@ export type ShortDef = {
   id: string; frames: number; shots: Shot[]; words: Word[]; audio?: string;
   moods: Record<string, Mood>; light: { f: number; mood: string; dur?: number }[];
   sun: V3; load?: () => Promise<any>; build: (root: THREE.Group, assets: any) => WorldFn;
-  ink?: { widthNear?: number; widthFar?: number; creaseScale?: number }; captionY?: number; maxCap?: number;
+  ink?: { widthNear?: number; widthFar?: number; creaseScale?: number }; captionY?: number; maxCap?: number; /** taille des sous-titres (92 par défaut) */ capSize?: number;
   /** flou d'objectif (blur des plans) : coûteux sans carte graphique (rendu 2,5 fois plus lent) ; désactivé par défaut pour NipponFlash */ lens?: boolean;
   /** NipponFlash : gros titres en haut de l'écran (images a -> b), ex. « N°1 », « FAIT RÉEL » ; col = jaune (défaut), vert, rouge */
   titles?: { a: number; b: number; txt: string; col?: string; y?: number; size?: number }[];
@@ -325,7 +325,7 @@ const Captions: React.FC<{ d: ShortDef }> = ({ d }) => {
   const c = list.find((x) => { if (t < x.a - 0.02 || t >= x.b - 0.02) return false; const cut = d.shots.find((h) => h.a / FPS > x.e - 0.12 && h.a / FPS < x.b); return !cut || f < cut.a; }); // un sous-titre fini ne déborde pas sur le plan suivant
   if (!c) return null;
   const e = (t - c.a + 0.02) * FPS, k = e < 1 ? 0.86 : e < 2 ? 1.05 : e < 3 ? 1.02 : 1;
-  const st: React.CSSProperties = { position: "absolute", left: 60, right: 60, top: camAt(d.shots, f).shot.capY ?? d.captionY ?? 1330, textAlign: "center", fontFamily: "'Titre','Arial Black',sans-serif", fontWeight: 800, fontSize: 92, lineHeight: 1.05, letterSpacing: "0.005em", transform: `scale(${k})`, whiteSpace: "nowrap" };
+  const st: React.CSSProperties = { position: "absolute", left: 60, right: 60, top: camAt(d.shots, f).shot.capY ?? d.captionY ?? 1330, textAlign: "center", fontFamily: "'Titre','Arial Black',sans-serif", fontWeight: 800, fontSize: d.capSize ?? 92, lineHeight: 1.05, letterSpacing: "0.005em", transform: `scale(${k})`, whiteSpace: "nowrap" };
   return (<>
     <div style={{ ...st, color: "#241726", WebkitTextStroke: "20px #241726", textShadow: "0 7px 0 #241726" }}>{c.txt}</div>
     <div style={{ ...st, color: "#ffffff" }}>{c.txt}</div>

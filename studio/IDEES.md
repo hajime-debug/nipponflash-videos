@@ -53,7 +53,7 @@
 - OTOSHIDAMA (début janvier) : combien d'argent reçoit un enfant au Nouvel An, et pourquoi le billet doit être plié et neuf (format prix)
 - SETSUBUN (à sortir le 2 ou 3 février) : on jette des haricots sur papa déguisé en démon et on mange un sushi géant en silence face à une direction (format jamais ou histoire)
 - FEU VERT « BLEU » : au Japon le feu vert s'appelle « bleu », et la loi a choisi un vert le plus bleu possible (format vraifaux)
-- FAUX PLATS EN CIRE (sampuru) des vitrines : atelier de Gujō Hachiman, un faux ramen coûte plus cher qu'un vrai (format prix)
+- ~~FAUX PLATS EN CIRE (sampuru) des vitrines~~ fait (fauxramen, tuto 16h, 2026-12-28)
 
 ## Tuto absurde 16h (format « si tu… la plupart des gens… mais c'est une erreur, 3 étapes », fin qui boucle)
 - ~~Révérences (ojigi) : guerre des révérences~~ (reverence, 12/12)
@@ -69,4 +69,5 @@
 - ~~Yuzuyu : au solstice d'hiver (tōji, 22/12) on met des yuzus dans le bain (contre le rhume, même les capybaras des zoos) ; cent yuzus, voisins et capybaras dans la baignoire, le Japon devient un onsen, le Fuji flotte comme un canard~~ (yuzuyu, 22/12)
 - ~~Parapluie oublié dans le train : les objets trouvés de la police (Tokyo, des centaines de milliers de parapluies par an, presque tous transparents, très peu réclamés, recyclés au bout de 3 mois) ; l'entrepôt, les ouvrir un par un jusqu'à l'hiver, tout le Japon en file, plus jamais de pluie~~ (parapluie, 23/12)
 - ~~Cerfs de Nara (racket de biscuits) : cerfs libres et protégés, légende du dieu sur un cerf blanc, montrer ses mains vides quand il n'y a plus de biscuits ; contrat mangé, avocat cerf, Yuki devient cheffe du troupeau~~ (cerf, 27/12)
+- ~~Faux plats en plastique (sampuru) : si tu croques dans un ramen en plastique ; faits main, dix fois le prix du vrai, le pionnier qui a trompé sa femme avec une omelette en cire (1932) ; remplacer le plat dans la vitrine, la nuit tous les plats sont des gens, l'omelette est la femme du pionnier~~ (fauxramen, 28/12)
 - En réserve (pas encore faits) : chaussons des toilettes gardés aux pieds devant tout le restaurant ; corbeaux de Tokyo et filets à poubelles ; fukubukuro (sacs surprises, pour le 1er ou le 2 janvier) ; toshikoshi soba (nouilles du 31/12, à finir avant minuit)
