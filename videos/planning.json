@@ -790,11 +790,11 @@
      "youtube": "52748859-a338-4307-a4a1-70f28e85b621"
     },
     "tiktok": "scheduled",
-    "youtube": "pending",
-    "youtubeUrl": null,
+    "youtube": "scheduled",
+    "youtubeUrl": "https://www.youtube.com/watch?v=YT4PSbj6z1c",
     "voice": "omni",
     "duree": 119.7,
-    "note": "ÉPISODE FINAL, fin heureuse. YouTube refusé le 26/12 vers 23h10 (quota vidIQ de 3 envois/jour), brouillon gardé ; rappel le 27/12 à 09h10 (trig_01UhvWR6cb3GGsybqzySzeLx). Voix OmniVoice 16 étapes / 4 essais (pas de repli) ; répliques changées après retranscription : « berceuse » → « chanson », « Dors » → « Fais dodo », « Debout » → « Réveille-toi », « Maman… j'ai vécu » → « C'est moi, maman… J'ai vécu ! » ; « et Ken » est lu « et-ken ». Deux regards neufs avant le rendu (notes 6 à 8, puis 6,5 à 8 ; corrections faites ensuite, sans troisième note)."
+    "note": "ÉPISODE FINAL, fin heureuse. YouTube refusé le 26/12 vers 23h10 (quota vidIQ de 3 envois/jour), brouillon gardé ; rappel le 27/12 à 09h10 (trig_01UhvWR6cb3GGsybqzySzeLx). Voix OmniVoice 16 étapes / 4 essais (pas de repli) ; répliques changées après retranscription : « berceuse » → « chanson », « Dors » → « Fais dodo », « Debout » → « Réveille-toi », « Maman… j'ai vécu » → « C'est moi, maman… J'ai vécu ! » ; « et Ken » est lu « et-ken ». Deux regards neufs avant le rendu (notes 6 à 8, puis 6,5 à 8 ; corrections faites ensuite, sans troisième note). YouTube envoyé le 27/12 via le rappel de 09h10 (heure de publication remise à 12:00) : « rateLimitExceeded » pendant les 5 premiers essais automatiques, réussi au 6e avant 10h20 ; privé jusqu'à 12h."
    }
   },
   "commentaires": {
