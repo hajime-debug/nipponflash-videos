@@ -114,6 +114,7 @@ DÉCORS ET PERSONNAGES RÉUTILISABLES (toon/src/decors/, depuis le 2026-12-26, v
   toon.ts : hands: [gauche, droite] (mains libres, en mètres depuis les pieds), Outfit.antlers / antK / shades, bodyFour (à quatre pattes ou couché).
   (vidéos namahage et excuses) village_neige, maison_irori (foyer), lieux_divers (placard, chambre la nuit, sanctuaire, salle d'examen),
     ville_travail (gare, bureau, bentos, presse, konbini, usine, salon), commun (neige, toits, sapins, plan), namahage (masque, personnage), salut_face (révérence de face, k = 0 à 1,7).
+  (vidéo routevf) decors/route.ts : carrefour, concession, salonAuto, place, campagne sous la pluie, voiture(), feuTricolore, feuilleTex.
   (vidéo ramen160) plats.ts : 25 dessins 2D prêts pour api.card ou decalque() (ramen entier, mordu, vu de dessus ou nouilles flottantes, bière, omelette, sushis, curry, parfait,
     laitue, feuille de cire, louche, moule, pinceau, étiquette de prix, bougie, clef, dent, loupe…) ; rue_vitrines.ts (rue commerçante à vitrines, salle de ramen, ens(), noren(), lanterne(), velo()),
     gujo.ts (ville au bord du canal avec château, atelier de faux plats), nuit1932.ts (chambre à tatamis, immeuble « à louer »). Un THREE.Group par lieu, visible seulement dans ses plans.
@@ -128,8 +129,7 @@ DÉCORS ET PERSONNAGES RÉUTILISABLES (toon/src/decors/, depuis le 2026-12-26, v
 LEÇONS QUALITÉ (15 lignes au plus, à relire avant chaque vidéo) :
   - Écrire les plans dans un tableau [nom, début, lieu, caméra] (voir shorts/cerf.tsx) : on règle un cadrage sans toucher à la mise en scène.
   - À 42° de champ, la largeur visible vaut 0,43 x la distance : à 5 m, 2,1 m. Deux personnages côte à côte = caméra à 5 m ou plus.
-  - Un second rôle animal qui regarde, mâche et réagit fait plus rire qu'un décor : lui donner un mot qui revient (« BISCUIT ! ») et le rappeler à la chute.
-  - Objets tenus : carte posée à la position de la main (hands), z + 0,3 ; objet en bouche : option « objet » du cerf.
+  - Un second rôle animal qui regarde, mâche et réagit fait plus rire qu'un décor : lui donner un mot qui revient (« BISCUIT ! ») et le rappeler à la chute. Objets tenus : carte posée à la position de la main (hands), z + 0,3 ; objet en bouche : option « objet » du cerf.
   - Vérifier les chiffres à la date du jour : l'agent a trouvé un recensement plus récent (1 687 cerfs en juillet 2026, pas 1 465).
   - Regarder aussi la PREMIÈRE image de chaque plan (fraction 0,1), pas seulement le milieu : un personnage y traversait encore le décor.
   - Corriger un seul plan après le rendu : npx remotion render … --frames=a-b --muted, puis l'insérer avec ffmpeg trim/concat (2 min au lieu de 45).
@@ -138,6 +138,7 @@ LEÇONS QUALITÉ (15 lignes au plus, à relire avant chaque vidéo) :
   - Voix : phrase ratée deux fois = la réécrire, pas la régénérer. Pour refaire : modifier la story, supprimer build_<nom>/voice_brut.wav et timings*.json, relancer « voix » (cache par numéro de scène : décaler lines/ si on en ajoute une).
   - (fauxramen) Fond de plan éclairé au jour = « nuit » grise : baisser lit/shade à 0,3. Écrire la CONSIGNE de chaque étape en titre (« NE CLIGNE PLUS ! »), sinon l'étape est floue sans le son.
   - Un objet important reste sur le même personnage : le démon rouge lit le carnet, c'est donc lui qui se démasque.
+  - (routevf) RÉSERVER le thème dans planning.json (push) dès qu'il est choisi, après un git pull : deux tâches ont fait le même faux ramen le 27/12. Vrai/faux : question + numéro affichés à chaque quiz.
   - api.card garde le dessin en cache par sa clé : tout ce qui change (chrono, prix, niveau) doit être DANS la clé, sinon l'image reste figée dans la vidéo
     alors que les images fixes sont justes (chrono bloqué à 0:00 dans « excuses »).
   - (2D 12h) Regarder les planches AVEC les sous-titres (ffmpeg ass=) : l'étiquette du nom (y 1165-1245) cachait 15 bouches ; remonter le cadre. Un bébé, un objet clé ou une petite voix : "who": None.

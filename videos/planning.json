@@ -469,11 +469,32 @@
    "file": "videos/routevf.mp4",
    "format": "vraifaux",
    "engine": "toon",
+   "voice": "omnivoice (narr), 16 étapes ; 3 phrases réécrites",
+   "duree": 71.3,
    "themes": [
-    "EN COURS (réservé le 27/12 à 09h05) : la route au Japon — feu vert « bleu », preuve de parking pour acheter une voiture, feuille du débutant, amende pour éclabousser un piéton"
+    "feu vert appelé « bleu » (ao), le vert le plus bleu possible depuis 1973",
+    "preuve de place de parking pour acheter une voiture (shako shomei, loi de 1962)",
+    "feuille du débutant obligatoire 1 an, 6 000 yens si on lui coupe la route",
+    "éclabousser un piéton = 6 000 yens (article 71)"
    ],
-   "tiktok": "en_cours",
-   "youtube": "en_cours",
+   "note": {
+    "agent": "regard neuf sur images, 2 passages ; 8 défauts restants corrigés après la note",
+    "accroche": 8.5,
+    "clarte_sans_son": 8,
+    "variete": 8.5,
+    "decors": 8,
+    "jeu": 8,
+    "envie_de_rester": 8,
+    "lisibilite": 7.5,
+    "exactitude": 9
+   },
+   "postId": "215dd0e0-2322-488a-bc80-80d6cd669825",
+   "publicationIds": {
+    "tiktok": "d5a8bfee-466a-4314-821f-48e1d94d88e8",
+    "youtube": "d35b4568-ce8d-493f-8d1d-6489f3749e1f"
+   },
+   "tiktok": "scheduled",
+   "youtube": "pending : quota vidIQ de 3 envois YouTube atteint le 27/12, remis à zéro le 28/12 à 09h00",
    "youtubeUrl": null
   }
  },

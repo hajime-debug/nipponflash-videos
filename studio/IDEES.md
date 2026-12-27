@@ -52,7 +52,7 @@
 - MUJIN HANBAI : des stands de légumes sans vendeur, on paie dans une boîte ; gyoza et vêtements vendus sans personne (format vraifaux)
 - OTOSHIDAMA (début janvier) : combien d'argent reçoit un enfant au Nouvel An, et pourquoi le billet doit être plié et neuf (format prix)
 - SETSUBUN (à sortir le 2 ou 3 février) : on jette des haricots sur papa déguisé en démon et on mange un sushi géant en silence face à une direction (format jamais ou histoire)
-- ~~FEU VERT « BLEU » + route japonaise (place de parking obligatoire, feuille du débutant, éclabousser un piéton = amende)~~ réservé (routevf, vrai/faux, 2026-12-28)
+- ~~FEU VERT « BLEU » + route japonaise (place de parking obligatoire, feuille du débutant, éclabousser un piéton = amende)~~ fait (routevf, vrai/faux, 2026-12-28)
 - VIDÉO PRÊTE, NON PROGRAMMÉE : ramen160 (videos/ramen160.mp4, prix, 76 s, le faux ramen à 160 euros) : même thème que fauxramen (tuto 16h du 28/12), faite en même temps par hasard ; attend la décision de Hajime (ne pas publier sans son accord)
 - ~~FAUX PLATS EN CIRE (sampuru) des vitrines~~ fait (fauxramen, tuto 16h, 2026-12-28)
 
