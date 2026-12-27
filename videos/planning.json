@@ -1774,6 +1774,38 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=RFRXy6xUi-I",
    "publishAt": "2026-12-27T16:00:00+01:00"
+  },
+  "2026-12-28": {
+   "video": "fauxramen",
+   "file": "videos/fauxramen.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "voice": "omnivoice (narr), 16 étapes",
+   "duree": 84.1,
+   "themes": [
+    "faux plats en plastique (sampuru) : faits main, un faux peut coûter dix fois le vrai, un pionnier (Takizō Iwasaki) a trompé sa femme avec une omelette en cire (1932)"
+   ],
+   "note": {
+    "agent": "regard neuf sur images, 2 passages ; notes du 2e, avant les dernières corrections (nuit plus sombre, étiquette PLASTIQUE, avertissement)",
+    "accroche": 8,
+    "clarte_sans_son": 7,
+    "variete": 8,
+    "decors": 8,
+    "jeu": 7.5,
+    "humour": 8,
+    "lisibilite": 7,
+    "exactitude": 9
+   },
+   "postId": "a3a1d32d-354b-435a-a3a2-ef0938ca7d38",
+   "publicationIds": {
+    "tiktok": "33395a64-fb6a-4518-a2d9-0d0718862d53",
+    "youtube": "73df8d3e-a171-4b37-87cc-560f8a3d3676"
+   },
+   "tiktok": "scheduled",
+   "youtube": "pending",
+   "youtubeReason": "quota vidIQ de 3 envois YouTube/jour atteint ; remise à zéro le 27/12 à 09h00, nouvel essai prévu ensuite ; brouillon prêt pour le 28/12 à 16h00",
+   "youtubeUrl": null,
+   "publishAt": "2026-12-28T16:00:00+01:00"
   }
  }
 }
