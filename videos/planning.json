@@ -1813,9 +1813,8 @@
     "youtube": "73df8d3e-a171-4b37-87cc-560f8a3d3676"
    },
    "tiktok": "scheduled",
-   "youtube": "pending",
-   "youtubeReason": "quota vidIQ de 3 envois YouTube/jour atteint ; remise à zéro le 27/12 à 09h00, nouvel essai prévu ensuite ; brouillon prêt pour le 28/12 à 16h00",
-   "youtubeUrl": null,
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=32c1efqOMis",
    "publishAt": "2026-12-28T16:00:00+01:00"
   }
  }
