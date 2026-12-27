@@ -1,0 +1,115 @@
+{
+ "name": "ramen160",
+ "engine": "toon",
+ "music": "upbeat",
+ "scenes": [
+  {
+   "text": "Je croque dans ce ramen… et ma dent fait crac !",
+   "say": "Je croque dans ce ramène… et ma dent fait crac !",
+   "voice": "narr"
+  },
+  {
+   "text": "Il est en plastique. Et il coûte une fortune !",
+   "voice": "narr"
+  },
+  {
+   "text": "À ton avis ? Vingt, soixante ou cent soixante euros ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Au Japon, plein de restaurants mettent de faux plats en vitrine.",
+   "voice": "narr"
+  },
+  {
+   "text": "Des nouilles qui flottent. Une bière qui ne coule jamais !",
+   "voice": "narr"
+  },
+  {
+   "text": "Le patron découvre mes traces de dents.",
+   "voice": "narr"
+  },
+  {
+   "text": "Tu l'as cassé ? Tu le répares !",
+   "voice": "mid"
+  },
+  {
+   "text": "Me voilà à Gujo Hachiman, la capitale du faux plat.",
+   "say": "Me voilà à Goujo Hatchimane, la capitale du faux plat.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ici, un artisan travaille encore la cire, dans l'eau chaude.",
+   "voice": "narr"
+  },
+  {
+   "text": "Il tire, il plie, il roule… et voilà une laitue !",
+   "say": "Il tire, il plie, il roule. Et voilà, une laitue !",
+   "voice": "narr"
+  },
+  {
+   "text": "Il la coupe : même l'intérieur a l'air vrai !",
+   "voice": "narr"
+  },
+  {
+   "text": "À mon tour ! Ma laitue ressemble à une chaussette.",
+   "voice": "narr"
+  },
+  {
+   "text": "Pour le ramen, on moule de vrais ingrédients.",
+   "voice": "narr"
+  },
+  {
+   "text": "Puis on peint tout à la main, même le gras du porc.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors, son prix ? Cent soixante euros !",
+   "voice": "narr"
+  },
+  {
+   "text": "Pour ce prix, je mange vingt-cinq vrais bols !",
+   "voice": "narr"
+  },
+  {
+   "text": "En fait, tout commence avec une bougie.",
+   "voice": "narr"
+  },
+  {
+   "text": "Selon la légende, la cire tombe sur le tatami, comme une fleur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Alors en 1932, Takizo Iwasaki copie l'omelette de sa femme.",
+   "say": "Alors, en mille neuf cent trente-deux, Takizo Iwassaki copie l'omelette de sa femme.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et on raconte qu'elle n'a pas vu la différence !",
+   "voice": "narr"
+  },
+  {
+   "text": "Aujourd'hui, son entreprise est numéro un au Japon.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et sept clients sur dix n'achètent pas leurs faux plats…",
+   "voice": "narr"
+  },
+  {
+   "text": "Ils les prennent en location, comme un appartement !",
+   "voice": "narr"
+  },
+  {
+   "text": "Ce soir, le patron m'offre un vrai bol. Enfin… je crois.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, tu avais deviné ? Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  }
+ ]
+}

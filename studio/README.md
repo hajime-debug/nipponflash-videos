@@ -114,6 +114,10 @@ DÉCORS ET PERSONNAGES RÉUTILISABLES (toon/src/decors/, depuis le 2026-12-26, v
   toon.ts : hands: [gauche, droite] (mains libres, en mètres depuis les pieds), Outfit.antlers / antK / shades, bodyFour (à quatre pattes ou couché).
   (vidéos namahage et excuses) village_neige, maison_irori (foyer), lieux_divers (placard, chambre la nuit, sanctuaire, salle d'examen),
     ville_travail (gare, bureau, bentos, presse, konbini, usine, salon), commun (neige, toits, sapins, plan), namahage (masque, personnage), salut_face (révérence de face, k = 0 à 1,7).
+  (vidéo ramen160) plats.ts : 25 dessins 2D prêts pour api.card ou decalque() (ramen entier, mordu, vu de dessus ou nouilles flottantes, bière, omelette, sushis, curry, parfait,
+    laitue, feuille de cire, louche, moule, pinceau, étiquette de prix, bougie, clef, dent, loupe…) ; rue_vitrines.ts (rue commerçante à vitrines, salle de ramen, ens(), noren(), lanterne(), velo()),
+    gujo.ts (ville au bord du canal avec château, atelier de faux plats), nuit1932.ts (chambre à tatamis, immeuble « à louer »). Un THREE.Group par lieu, visible seulement dans ses plans.
+  toon/scripts/silences_nf.py <nom> 0.46 "Mot#rang:pause" : après l'étape voix, ramène les silences trop longs à 0,46 s et ajoute une pause avant une révélation (82 s -> 75 s sans accélérer la voix).
   api.person({ custom, ckey }) : personnage dessiné sur mesure (toile 600 x 1000) avec lumière et ombre. toon/scripts/plans_nf.py <nom> 2 : liste des plans + images de contrôle.
   toon/scripts/ambiances.py : ambiances (vent, feu, murmure, train, oiseaux…) en plus de sons.py. En mode "sit", les options arms marchent depuis le 26/12.
 

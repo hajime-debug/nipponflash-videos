@@ -464,6 +464,18 @@
    "youtube": "pending",
    "youtubeReason": "quota vidIQ de 3 envois YouTube/jour atteint le 26/12 (ecolevf, namahage, cerf) ; remise à zéro le 27/12 à 09h00 ; envoi prévu à 09h20 par un rappel de la session du 26/12, brouillon prêt pour 18h00",
    "youtubeUrl": null
+  },
+  "2026-12-28": {
+   "video": "routevf",
+   "file": "videos/routevf.mp4",
+   "format": "vraifaux",
+   "engine": "toon",
+   "themes": [
+    "EN COURS (réservé le 27/12 à 09h05) : la route au Japon — feu vert « bleu », preuve de parking pour acheter une voiture, feuille du débutant, amende pour éclabousser un piéton"
+   ],
+   "tiktok": "en_cours",
+   "youtube": "en_cours",
+   "youtubeUrl": null
   }
  },
  "vidiqVoiceWeeks": {
