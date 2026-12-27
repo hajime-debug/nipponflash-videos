@@ -461,9 +461,8 @@
     "youtube": "945bae6c-baf0-48f0-829f-097ffb042156"
    },
    "tiktok": "scheduled",
-   "youtube": "pending",
-   "youtubeReason": "quota vidIQ de 3 envois YouTube/jour atteint le 26/12 (ecolevf, namahage, cerf) ; remise à zéro le 27/12 à 09h00 ; envoi prévu à 09h20 par un rappel de la session du 26/12, brouillon prêt pour 18h00",
-   "youtubeUrl": null
+   "youtube": "scheduled",
+   "youtubeUrl": "https://www.youtube.com/watch?v=m51-_ZYaqi8"
   },
   "2026-12-28": {
    "video": "routevf",
