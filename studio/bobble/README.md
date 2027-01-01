@@ -42,6 +42,11 @@ En tête : sources en commentaire ; `MUSIQUE` (suspense, action, upbeat, school�
 - Sous-titres placés tout seuls loin des visages ; `capFixe` seulement si besoin.
 Ajouter à engine.js les décors, objets et looks qui manquent à l'histoire (même trait : contour épais #16121c, couleurs franches, ombre simple) et les lister ici.
 
+## Série de 12h (choix 1, 2, 3)
+Panneaux de choix, à mettre dans le dernier plan (w = DEMI-largeur, 430 au plus ; 18 caractères au plus) :
+`textes=[dict(t="TU FAIS QUOI ?", y=250, size=102)] + [dict(t=f"{i+1}. {c}", y=480+i*190, size=66, box=b, c="#fff", w=430, rot=-1, at=.1+i*.15) for i, (c, b) in enumerate((("OUVRIR LA PORTE", "#e23b4e"), ("FUIR PAR LE TOIT", "#2f7fe0"), ("SE CACHER", "#2fa84f")))]`
+avec Yuki en bas : x=540, y=2250, s=1.9. Laisser les choix 3 s à l'écran : FIN = 3.
+
 ## À vérifier sur les planches
 - On comprend l'histoire sans lire les sous-titres ; chaque plan montre ce qui est dit.
 - Jamais deux plans de suite avec le même décor ET le même cadrage. Aucun visage caché, aucun titre qui touche le bord.
