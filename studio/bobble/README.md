@@ -1,0 +1,52 @@
+# BOBBLE : le style de TOUTES les vidéos NipponFlash depuis le 01/01/2027
+
+Remplace le moteur toon et le skill « shorts-animes » (retirés à la demande de Hajime : « fais les vidéos dans le style qui fonctionne »).
+Modèle à copier : `bobble/histoires/cheveux.py` (36 plans, 62 s).
+
+## Pourquoi ce style (analyse du 01/01/2027)
+Les dessins 2D français à grosse tête ronde et membres en bâton font des centaines de milliers de vues avec les mêmes sujets que nous
+(anecdotes du Japon de @skylenox : 357 000 vues ; @1mindetableau 425 000 ; @protegetoncerveau 540 000 ; @eldafruityfr 1,1 M). Ce ne sont que des gagnants :
+c'est une bonne piste, pas une garantie. Nos anciennes vidéos : 170 à 570 vues sur TikTok, toujours pareil, quel que soit le nombre de vidéos.
+Ce qu'ils ont en commun :
+1. un nouveau plan toutes les 1,5 à 2,5 s (30 à 36 plans par minute) ;
+2. 2e personne : « Imagine. C'est ton premier jour… » : le spectateur VIT l'histoire, on ne récite pas une liste de faits ;
+3. accroche paradoxale en moins de 4 s, compréhensible sans le son, avec un titre court en haut ;
+4. une question qui reste ouverte jusqu'à la fin ; le meilleur détail est gardé pour les 10 dernières secondes ;
+5. expressions énormes qui changent d'un coup, un petit gag visuel toutes les 5 s environ ;
+6. sous-titres mot à mot, 150 à 185 mots par minute ;
+7. pas de « abonne-toi » parlé : une vraie question au spectateur, facile à répondre, et fin nette.
+
+## Fabriquer une vidéo (30 à 40 min de calcul, presque tout pour la voix)
+Depuis studio/ (venv OmniVoice : /home/claude/omni, voir ../README.md, VOIX OMNIVOICE ; playwright déjà installé) :
+```
+pip install --break-system-packages soundfile numpy scipy
+python3 bobble/monter.py <nom> estime    # durées estimées + planches, avant la voix
+python3 bobble/monter.py <nom> voix      # voix + mots minutés (~1 min par phrase ; relancer ne refait que les phrases changées)
+python3 bobble/monter.py <nom> planche   # planches avec les vrais temps : build_<nom>/planche_0.jpg …
+python3 bobble/monter.py <nom> video     # 3 min -> out/NipponFlash_<nom>.mp4 (1080x1920, 30 i/s, -14 LUFS)
+```
+Lancer `voix` avec setsid nohup et préparer les planches pendant le calcul, mais attendre la fin de `voix` avant `planche` et `video` (`estime` écrase mots.json).
+Voix : VITESSE 1.05 à 1.14. Durée finale entre 61 et 75 s.
+
+## Écrire bobble/histoires/<nom>.py
+En tête : sources en commentaire ; `MUSIQUE` (suspense, action, upbeat, school…), `VOIX` ("narr"), `VITESSE`, `FIN`. Puis `PLANS = [dict(...), …]` :
+- `dit` : texte du plan (la coupe tombe sur son premier mot). `say` : prononciation (chiffres en lettres). `lie=True` : la phrase continue au plan suivant.
+  `pause` : silence après la phrase. `voix` : mechant, oldman, deep, mid.
+- `bg` : ecole, classe, couloir, bain, chambre, tribunal, ville, rue, sanctuaire, eclat (rayons : c1, c2, cy), uni (c1, c2) ; `flou`.
+- `acteurs` : dict(look, x, y = pieds, s = taille, p = [[début 0-1, pose, humeur, regard], …], to, flip, talk, sit, shake, wave, over).
+  Tailles : 1.4 en pied, 2.1 buste, 2.7 gros plan, 4.6 très gros plan (y = 3010). Tête à environ y - 418 x s.
+  Looks : yuki (héroïne), yukiN, yukiJ, fille, queue, garcon, hero, prof, directeur, juge, maman, salary, papi, mamie, police.
+  Poses et humeurs : tables POSE et MOOD de engine.js. Changer d'humeur DANS le plan, sur le mot important.
+- `objets` : dict(k = nom dans PROP ou SVG écrit à la main, x, y, s, rot, at, to, spin). `textes` : dict(t, y, size, c, box, w, at), 102 px au plus pour 13 lettres.
+- `emo` (!, ?, x, ok, coeur, coeurbrise, colere), `fx` (secousse, vitesse, flash, sombre, pluie, confettis), `cam` (z, x, y, snap), `sfx` [(nom, 0-1, volume)].
+- Sous-titres placés tout seuls loin des visages ; `capFixe` seulement si besoin.
+Ajouter à engine.js les décors, objets et looks qui manquent à l'histoire (même trait : contour épais #16121c, couleurs franches, ombre simple) et les lister ici.
+
+## À vérifier sur les planches
+- On comprend l'histoire sans lire les sous-titres ; chaque plan montre ce qui est dit.
+- Jamais deux plans de suite avec le même décor ET le même cadrage. Aucun visage caché, aucun titre qui touche le bord.
+- Sourcils : vers le haut au milieu = triste ou inquiet, vers le bas = en colère.
+- Retranscrire la voix (faster-whisper) : un mot mal compris est un mot à remplacer. Cas vus : « les teindre » entendu « l'éteindre » ; 2017 entendu 2016, réglé avec say « dissète ».
+
+## Interdits
+Copier un personnage, un dessin ou un texte d'un autre créateur ; inventer un fait, un chiffre ou un vote ; présenter une scène imaginée comme le vrai témoignage d'une personne réelle.

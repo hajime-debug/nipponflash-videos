@@ -1,3 +1,5 @@
+STYLE ACTUEL : BOBBLE (voir studio/bobble/README.md). Ce qui suit sur le moteur 3D et Estelle est de l'archive, sauf VOIX OMNIVOICE, SÉRIE INTERACTIVE et LEÇONS QUALITÉ.
+
 Studio NipponFlash : moteur 3D (three.js + Playwright), ./make.sh <nom> produit out/NipponFlash_<nom>.mp4
 Dépendances : npm i three ; pip install --break-system-packages kokoro-onnx soundfile numpy pillow ; ffmpeg.
 Voix par défaut = VOIX C « Estelle » (Kyutai Pocket TTS, CC-BY 4.0) : python3 -m venv /home/claude/ptts && /home/claude/ptts/bin/pip install pocket-tts soundfile faster-whisper librosa
@@ -77,56 +79,14 @@ DÉCORS 2D du final (neige4, 2026-12-26), fichier 2d/decors_neige4.js (chargé p
 FORMAT TUTO ABSURDE (16h, depuis le 2026-12-11) : modèle studio/stories/reverence.py + toon/src/shorts/reverence.tsx ; s'incliner = front.tilt (degrés, signe = facing).
 FORMAT VRAI OU FAUX : scène question avec "choices": ["VRAI", "FAUX"], "countdown": 3, "hold": 3.2, puis scène réponse ("overlay": "VRAI !" + overlay_green, ou "FAUX !" + overlay_red).
 
-MOTEUR TOON = moteur de la vidéo de 18h depuis le 2026-12-10 (choix de Hajime : « changer 18h tout de suite », vidéos de PLUS d'1 minute)
-  C'est le skill « shorts-animes » de Maxence Tison (mode gratuit), copié dans studio/toon/ : personnages plats dessinés (toon.ts) avec
-  contour à l'encre dans un décor 3D (three.js dans Remotion), flou, lumières par ambiance, sous-titres calés au mot, titres en haut.
-  Recette complète : studio/toon/SKILL_shorts-animes.md (à lire), exemples : studio/toon/exemples/ (supermarche.tsx, prison.tsx, objets.ts)
-  et la première vidéo NipponFlash : studio/toon/src/shorts/troiserreurs.tsx (+ stories/troiserreurs.py, toon/sons/troiserreurs.py).
-  Adaptations NipponFlash : YUKI (cheveux longs, t-shirt jaune), SALARYMAN, CHEF dans toon.ts ; titres « titles » dans engine.tsx ;
-  rendu Linux sans GPU (--gl swangle + chromium préinstallé de Playwright : remotion.media est bloqué) ; mots minutés par mots_nf.py
-  (faster-whisper aligné sur le texte, car le modèle torchaudio MMS_FA vient d'un site bloqué) ; voix OmniVoice par tts5.py comme avant.
-  Étapes (depuis /home/claude/studio, lien symbolique vers studio/ du clone) :
-   1. stories/<nom>.py -> stories/<nom>.json : UNE phrase par "scene" ({"text", "say" si chiffres/prononciation, "voice"}), "engine": "toon",
-      "music" (upbeat, school, island, disco, ninja, suspense, action). Script du skill : paradoxe ou question en 1re phrase, escalade,
-      bascule (« En fait… »), chute courte ; phrases de moins de 12 mots ; 190 à 230 mots pour 65-80 s (TikTok ne paie qu'au-delà d'1 min).
-   2. ./toon/make_toon.sh voix <nom>   (~10-15 min : voix, pauses de 0,32 s, mots minutés, musique) -> lancer avec setsid nohup, suivre le log.
-      Vérifier la voix (faster-whisper) ; durée visée > 65 s (sinon ./toon/make_toon.sh voix <nom> 0.45 pour plus de pauses, ou rallonger le script).
-   3. Écrire toon/src/shorts/<nom>.tsx (copier troiserreurs.tsx : say(), plans calés sur les mots, glissés, kicks, lumières, cartes 2D,
-      titles) et l'ajouter dans toon/src/Root.tsx (import + liste). Composition id = nom avec majuscule (troiserreurs -> Troiserreurs).
-      Contrôle : cd toon && npx tsc --noEmit ; puis ./toon/make_toon.sh images <nom> 45,155,265,... (une image par plan) et regarder
-      la planche : visage sous les sous-titres, sujet coupé, caméra dans un mur, carte hors cadre. Corriger, recommencer.
-   4. toon/sons/<nom>.py (copier troiserreurs.py : bruitages sur say("mot"), coupe_musique sur la bascule, mixe -14 LUFS).
-   5. ./toon/make_toon.sh rendu <nom>  (~1,1 s par image : ≈ 40 min pour 70 s ; setsid nohup + log) -> out/NipponFlash_<nom>.mp4
-   6. Contrôle final : une planche d'images extraites du mp4 (ffmpeg) + durée ; ré-encoder à crf 22 (~25 Mo) avant de le copier dans videos/.
-  PRIORITÉ QUALITÉ (demande de Hajime du 2026-12-26, remplace les anciennes règles « ÉCONOMIE ») : « les meilleures vidéos possibles, même si ça prend des tokens ».
-   - la qualité passe avant la vitesse : 22 à 40 plans, 4 lieux ou plus, décors riches, personnages qui jouent, jusqu'à 4 tours de planches d'images ;
-   - voix OmniVoice à 16 étapes et 4 essais (NF_OMNI_STEPS=16 NF_OMNI_TRIES=4), retranscrite puis phrases ratées refaites ;
-   - un agent au regard neuf note les planches et le script AVANT le rendu ; tout ce qui est sous 8/10 est corrigé ;
-   - attendre les longs calculs avec sleep 590 (timeout 600000). Le flou « lens » reste désactivé (testé le 26/12 : aucune différence visible, rendu plus lent) ;
-     multisampling 0 donne des images vides (ne pas faire).
-   - gagner du temps sans perdre en qualité : ./toon/make_toon.sh estime <nom> permet d'écrire et de vérifier le .tsx pendant que la voix calcule.
-  Ne jamais faire npm update (versions figées). Le moteur 3D en blocs (render2.js) reste disponible en secours si le moteur toon échoue.
-
-DÉCORS ET PERSONNAGES RÉUTILISABLES (toon/src/decors/, depuis le 2026-12-26, vidéo cerf) :
-  nara.ts : parc (pagode, torii, stand de biscuits à x = 9, salon de thé rouge à x = -10), legende (nuit violette, nuages d'or), gare (portiques),
-    cabinet (avocat), nuit (prairie étoilée), trone (paravent doré, trône de biscuits), etang (pavillon au couchant) ; briques : arbre, cedre, torii, pagode,
-    lanternePierre, panneau, toile, pileBiscuits. cerf.ts : cerfProfil (marche, galop, tête au sol, couché, objet en bouche, cavalier), cerfFace (costume, lunettes, médaille).
-  toon.ts : hands: [gauche, droite] (mains libres, en mètres depuis les pieds), Outfit.antlers / antK / shades, bodyFour (à quatre pattes ou couché).
-  (vidéos namahage et excuses) village_neige, maison_irori (foyer), lieux_divers (placard, chambre la nuit, sanctuaire, salle d'examen),
-    ville_travail (gare, bureau, bentos, presse, konbini, usine, salon), commun (neige, toits, sapins, plan), namahage (masque, personnage), salut_face (révérence de face, k = 0 à 1,7).
-  (vidéo routevf) decors/route.ts : carrefour, concession, salonAuto, place, campagne sous la pluie, voiture(), feuTricolore, feuilleTex.
-  (vidéo ramen160) plats.ts : 25 dessins 2D prêts pour api.card ou decalque() (ramen entier, mordu, vu de dessus ou nouilles flottantes, bière, omelette, sushis, curry, parfait,
-    laitue, feuille de cire, louche, moule, pinceau, étiquette de prix, bougie, clef, dent, loupe…) ; rue_vitrines.ts (rue commerçante à vitrines, salle de ramen, ens(), noren(), lanterne(), velo()),
-    gujo.ts (ville au bord du canal avec château, atelier de faux plats), nuit1932.ts (chambre à tatamis, immeuble « à louer »). Un THREE.Group par lieu, visible seulement dans ses plans.
-  toon/scripts/silences_nf.py <nom> 0.46 "Mot#rang:pause" : après l'étape voix, ramène les silences trop longs à 0,46 s et ajoute une pause avant une révélation (82 s -> 75 s sans accélérer la voix).
-  api.person({ custom, ckey }) : personnage dessiné sur mesure (toile 600 x 1000) avec lumière et ombre. toon/scripts/plans_nf.py <nom> 2 : liste des plans + images de contrôle.
-  toon/scripts/ambiances.py : ambiances (vent, feu, murmure, train, oiseaux…) en plus de sons.py. En mode "sit", les options arms marchent depuis le 26/12.
-
-  (vidéo fauxramen, 28/12) sampuru.ts : rue() (restaurant à vitrine, contrechamp), restaurant(), atelier(), maison1932(), musee(), etalage() (vitrine géante), dessus() (table vue de dessus) ; faux plats
-    en volume (bolRamen, curryRiz, omurice, plateauSushi, parfait, tempuraDon, sodaMelon, gyoza). plats_vivants.ts : viv({ k, ouvre, jambes, … }) = des gens déguisés en plats, yukiMord, yukiJoues, yukiTrou, bolDessus, epouse.
-    Expression « fige » (yeux écarquillés, bouche close) ; capSize = taille des sous-titres ; toon/scripts/plans_tableau.sh <nom> "0.12 0.8" = images de contrôle d'un short écrit avec un tableau PLANS.
+STYLE DE TOUTES LES VIDÉOS (12h, 16h, 18h) DEPUIS LE 2027-01-01 = BOBBLE (studio/bobble/, lire studio/bobble/README.md EN ENTIER avant chaque vidéo)
+  Demande de Hajime du 2027-01-01 : « change la qualité des vidéos, le style pour que ça soit le meilleur, enlève le skill, fais les vidéos dans le style qui fonctionne ».
+  Dessin 2D à grosse tête ronde, un plan toutes les 1,5 à 2,5 s, histoire à la 2e personne, réponse gardée pour la fin. Rendu en 3 minutes.
+  Le moteur toon (studio/toon/), le skill « shorts-animes » et le moteur 2D de la série (studio/2d/) sont RETIRÉS : ne plus les utiliser. Leurs fichiers restent seulement comme archives.
+  Analyser une vidéo d'un autre créateur : méthode « watch » (yt-dlp + images clés + transcription), jamais vidIQ (consigne de Hajime). Si TikTok est bloqué par le réseau, le dire et ne pas contourner.
 
 LEÇONS QUALITÉ (15 lignes au plus, à relire avant chaque vidéo) :
+  (les leçons sur toon, api.card, caméra en mètres et 2D ne valent plus que pour les archives)
   - Écrire les plans dans un tableau [nom, début, lieu, caméra] (voir shorts/cerf.tsx) : on règle un cadrage sans toucher à la mise en scène.
   - À 42° de champ, la largeur visible vaut 0,43 x la distance : à 5 m, 2,1 m. Deux personnages côte à côte = caméra à 5 m ou plus.
   - Un second rôle animal qui regarde, mâche et réagit fait plus rire qu'un décor : lui donner un mot qui revient (« BISCUIT ! ») et le rappeler à la chute. Objets tenus : carte posée à la position de la main (hands), z + 0,3 ; objet en bouche : option « objet » du cerf.

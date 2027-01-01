@@ -12,13 +12,15 @@
 - **Erreurs de touriste** (POV) : le sac réutilisable au konbini (5,8 M), le premier jour chez Don Quijote (2,5 M).
 
 ## Formats NipponFlash (on alterne)
-0. MOTEUR (depuis 2026-12-10) : vidéos de 18h au moteur toon (studio/toon), 65 à 80 s (TikTok ne paie qu'au-delà d'1 min).
+0. STYLE (depuis 2027-01-01) : BOBBLE pour toutes les vidéos (studio/bobble/README.md), 61 à 75 s.
 1. HISTOIRE « Dans ce lieu, tout le monde… sauf moi » (format d'origine) : au plus 1 histoire sur 2.
 2. LISTE « 3 choses au Japon qui devraient exister partout » : Yuki découvre 3 choses, avec un FAIT RÉEL pour chacune.
 3. « NE FAIS JAMAIS ÇA au Japon » : 3 erreurs de Yuki, avec la vraie règle à chaque fois.
 4. « VRAI OU FAUX ? » : 3 affirmations, compte à rebours de 3 s puis la réponse.
 5. « COMBIEN ÇA COÛTE au Japon ? » : le spectateur devine le prix avant la réponse (prix vérifiés et datés).
 6. INTERACTIF (1 jour sur 2) : série « Yuki au Japon : c'est toi qui décides ! », voir README.
+
+- ~~Règles d'école absurdes : cheveux noirs obligatoires (Osaka 2017, Tokyo 2022)~~ fait (cheveux, histoire bobble, 2027-01-02)
 
 ## Réserve de thèmes pas encore traités (à vérifier avant usage, puis à barrer)
 - ~~Toilettes high-tech (washlet, bruit d'eau « Otohime »)~~ fait (troischoses, liste, 2026-12-11)
