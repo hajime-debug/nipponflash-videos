@@ -1,0 +1,142 @@
+{
+ "name": "fukubukuro",
+ "engine": "toon",
+ "music": "disco",
+ "scenes": [
+  {
+   "text": "Si tu dors sur un trottoir pour un pull hideux au Japon…",
+   "say": "Si tu dors sur un trottoir pour un pull hideux au Japon…",
+   "voice": "narr"
+  },
+  {
+   "text": "la plupart des gens pleurent et le cachent au placard.",
+   "voice": "narr"
+  },
+  {
+   "text": "Mais c'est une erreur.",
+   "voice": "narr"
+  },
+  {
+   "text": "Ton pull vient d'un fukubukuro.",
+   "say": "Ton pull vient d'un foukou-boukouro.",
+   "voice": "narr"
+  },
+  {
+   "text": "C'est un sac surprise, vendu au Nouvel An.",
+   "voice": "narr"
+  },
+  {
+   "text": "Certains font la queue toute la nuit.",
+   "voice": "narr"
+  },
+  {
+   "text": "Souvent, sans savoir ce qu'il y a dedans.",
+   "voice": "narr"
+  },
+  {
+   "text": "On raconte qu'un marchand de kimonos y vendait ses restes.",
+   "voice": "narr"
+  },
+  {
+   "text": "À Shibuya, on a même vu des inconnus échanger leurs ratés dehors.",
+   "say": "À Chibouya, on a même vu des inconnus échanger leurs ratés dehors.",
+   "voice": "narr"
+  },
+  {
+   "text": "Donc, il y a trois étapes.",
+   "voice": "narr"
+  },
+  {
+   "text": "Premièrement, brandis ton pull comme un trophée.",
+   "voice": "narr"
+  },
+  {
+   "text": "Un monsieur craque. Il te donne sa chaussure.",
+   "voice": "narr"
+  },
+  {
+   "text": "Une seule.",
+   "voice": "narr"
+  },
+  {
+   "text": "C'est déjà mieux que le pull.",
+   "voice": "narr"
+  },
+  {
+   "text": "Deuxièmement, ne t'arrête plus d'échanger.",
+   "voice": "narr"
+  },
+  {
+   "text": "La chaussure devient un grille-pain.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le grille-pain devient un sumo.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et le sumo devient un train.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le conducteur cherchait un ami.",
+   "voice": "narr"
+  },
+  {
+   "text": "Gare ton train au parking à vélos.",
+   "voice": "narr"
+  },
+  {
+   "text": "Troisièmement, échange-toi toi-même.",
+   "voice": "narr"
+  },
+  {
+   "text": "Entre dans un sac, et souris.",
+   "voice": "narr"
+  },
+  {
+   "text": "Une mamie attend toute la nuit pour toi.",
+   "voice": "narr"
+  },
+  {
+   "text": "Elle ouvre. Elle te regarde. Elle pleure.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et elle te cache au placard.",
+   "voice": "narr"
+  },
+  {
+   "text": "Le sumo y est déjà.",
+   "voice": "narr"
+  },
+  {
+   "text": "Au matin, elle t'échange contre un pull hideux.",
+   "voice": "narr"
+  },
+  {
+   "text": "Elle l'adore.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et toi, c'était quoi, ton pire cadeau ?",
+   "voice": "narr"
+  },
+  {
+   "text": "Dis-le en commentaire !",
+   "voice": "narr"
+  },
+  {
+   "text": "Abonne-toi pour la suite !",
+   "voice": "narr"
+  },
+  {
+   "text": "Tiens, il reste un sac sur le trottoir.",
+   "voice": "narr"
+  },
+  {
+   "text": "Et tu sais déjà ce qui arrive…",
+   "voice": "narr"
+  }
+ ]
+}

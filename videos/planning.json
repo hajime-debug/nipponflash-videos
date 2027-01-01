@@ -1837,6 +1837,17 @@
    "youtube": "scheduled",
    "youtubeUrl": "https://www.youtube.com/watch?v=32c1efqOMis",
    "publishAt": "2026-12-28T16:00:00+01:00"
+  },
+  "2027-01-02": {
+   "video": "fukubukuro",
+   "file": "videos/fukubukuro.mp4",
+   "format": "tuto",
+   "engine": "toon",
+   "themes": [
+    "fukubukuro : sacs surprises du Nouvel An, file toute la nuit, origine (marchand de kimonos, restes de tissu), échanges entre inconnus à Shibuya"
+   ],
+   "tiktok": "en fabrication",
+   "youtube": "en fabrication"
   }
  }
 }
