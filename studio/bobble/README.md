@@ -1,7 +1,7 @@
 # BOBBLE : le style de TOUTES les vidéos NipponFlash depuis le 01/01/2027
 
 Remplace le moteur toon et le skill « shorts-animes » (retirés à la demande de Hajime : « fais les vidéos dans le style qui fonctionne »).
-Modèle à copier : `bobble/histoires/cheveux.py` (36 plans, 62 s).
+Modèle à copier : `bobble/histoires/cheveux.py` (38 plans, 63 s).
 
 ## Pourquoi ce style (analyse du 01/01/2027)
 Les dessins 2D français à grosse tête ronde et membres en bâton font des centaines de milliers de vues avec les mêmes sujets que nous
@@ -22,6 +22,11 @@ Ce qu'ils ont en commun :
 - Le mieux regardé : troiserreurs, « Ne fais JAMAIS ça au Japon » (69 %), aussi notre meilleur TikTok du mois (423 vues). Ensuite chaussons (61 %), argent (58 %), nengajo (58 %), poubelles (55 %), omiyage (55 %) :
   une ERREUR que le spectateur pourrait faire lui-même. Le moins bien : les devinettes de prix (27 à 34 %).
 - Donc : partir le plus souvent possible d'une erreur ou d'un interdit vécu par « toi », et rester près de 62 s plutôt que 80.
+- COURBES DE DÉPART (nos 3 vidéos mesurées seconde par seconde) : la perte se joue entre la 5e et la 9e seconde, juste après l'accroche.
+  « nouvelan » passe de 102 % à 60 % quand Yuki dit « devine trois prix… Prix numéro un ». « argent » passe de 110 % à 80 % sur « Numéro un ». « troiserreurs » perd trois fois moins (109 % à 98 % entre 3 et 7 s) : le téléphone sonne tout de suite et elle fait la bêtise.
+  Deuxième perte : les 6 dernières secondes (« Bilan », « Dis-le en commentaire », « Abonne-toi ») : 48 % à 13 %.
+- RÈGLES qui en découlent : jamais « numéro 1 » ni annonce de liste ; le problème arrive AVANT la 5e seconde ; une nouvelle surprise entre 5 et 9 s ; aucun « bilan » ; la dernière phrase est la question, puis la vidéo s'arrête.
+- Silences : plus de trou de 0,6 s entre les phrases (monter.py coupe maintenant les blancs), VITESSE 1.0 : voix naturelle mais sans temps mort.
 - Petit échantillon (1 000 vues par vidéo) : des pistes à vérifier, pas des preuves.
 
 ## Fabriquer une vidéo (30 à 40 min de calcul, presque tout pour la voix)
@@ -34,7 +39,7 @@ python3 bobble/monter.py <nom> planche   # planches avec les vrais temps : build
 python3 bobble/monter.py <nom> video     # 3 min -> out/NipponFlash_<nom>.mp4 (1080x1920, 30 i/s, -14 LUFS)
 ```
 Lancer `voix` avec setsid nohup et préparer les planches pendant le calcul, mais attendre la fin de `voix` avant `planche` et `video` (`estime` écrase mots.json).
-Voix : VITESSE 1.05 à 1.14. Durée finale entre 61 et 75 s.
+Voix : VITESSE 0.98 à 1.08. Durée finale entre 61 et 75 s.
 
 ## Écrire bobble/histoires/<nom>.py
 En tête : sources en commentaire ; `MUSIQUE` (suspense, action, upbeat, school…), `VOIX` ("narr"), `VITESSE`, `FIN`. Puis `PLANS = [dict(...), …]` :
@@ -59,7 +64,7 @@ avec Yuki en bas : x=540, y=2250, s=1.9. Laisser les choix 3 s à l'écran : FIN
 - On comprend l'histoire sans lire les sous-titres ; chaque plan montre ce qui est dit.
 - Jamais deux plans de suite avec le même décor ET le même cadrage. Aucun visage caché, aucun titre qui touche le bord.
 - Sourcils : vers le haut au milieu = triste ou inquiet, vers le bas = en colère.
-- Retranscrire la voix (faster-whisper) : un mot mal compris est un mot à remplacer. Cas vus : « les teindre » entendu « l'éteindre » ; 2017 entendu 2016, réglé avec say « dissète ».
+- Retranscrire la voix (faster-whisper) : un mot mal compris est un mot à remplacer. Cas vus : « les teindre » entendu « l'éteindre » ; 2017 entendu 2016, réglé avec say « dissète » ; « mille yens » entendu « millions », réglé avec say « yènes ».
 
 ## Interdits
 Copier un personnage, un dessin ou un texte d'un autre créateur ; inventer un fait, un chiffre ou un vote ; présenter une scène imaginée comme le vrai témoignage d'une personne réelle.

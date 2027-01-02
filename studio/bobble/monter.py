@@ -23,7 +23,7 @@ if STEP == "voix":
         if re.search(r"[.!?…»]\s*$", p["dit"]) and not p.get("lie"): pa[k] = p.get("pause", 0.1); k += 1
     for i, sc in enumerate(tm):
         for l in sc["lines"]:
-            s = y[int(l["t"] * sr):int((l["t"] + l["d"]) * sr)]; nt.append(dict(t=t / VIT, d=l["d"] / VIT, text=l["text"])); out += [s, np.zeros(int(pa.get(i, .1) * VIT * sr), np.float32)]; t += l["d"] + pa.get(i, .1) * VIT
+            s = y[int(l["t"] * sr):int((l["t"] + l["d"]) * sr)]; k = np.where(np.abs(s) > .018)[0]; s = s[max(0, k[0] - int(.03 * sr)):k[-1] + int(.07 * sr)] if len(k) else s; l["d"] = len(s) / sr; nt.append(dict(t=t / VIT, d=l["d"] / VIT, text=l["text"])); out += [s, np.zeros(int(pa.get(i, .1) * VIT * sr), np.float32)]; t += l["d"] + pa.get(i, .1) * VIT
     sf.write(f"{B}/_v.wav", np.concatenate(out), sr); sh(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{B}/_v.wav", "-af", f"rubberband=tempo={VIT}:transients=crisp:formant=preserved", "-ar", str(sr), f"{B}/voix.wav"])
     os.makedirs(f"{B}/m", exist_ok=True); json.dump([dict(lines=[l]) for l in nt], open(f"{B}/m/timings.json", "w"), ensure_ascii=False); sh(["cp", f"{B}/voix.wav", f"{B}/m/voice.wav"]); sh([OMNI, f"{HERE}/mots.py", f"{B}/m", f"{B}/mots.json"]); sys.exit()
 if STEP == "estime":
