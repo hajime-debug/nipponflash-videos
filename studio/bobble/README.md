@@ -16,6 +16,14 @@ Ce qu'ils ont en commun :
 6. sous-titres mot à mot, 150 à 185 mots par minute ;
 7. pas de « abonne-toi » parlé : une vraie question au spectateur, facile à répondre, et fin nette.
 
+## Ce que disent NOS chiffres (02/01/2027, 52 vidéos du Japon publiées en décembre sur YouTube, 47 sur TikTok)
+- YouTube montre chaque Short à environ 1 000 personnes, TikTok à environ 220, puis s'arrête : le sujet et l'heure n'y changent presque rien.
+- Les gens regardent 30 à 36 s sur 75 (44 % au milieu du classement) et personne ne partage. C'est CE chiffre qu'il faut monter : viser 65 % regardés ou plus.
+- Le mieux regardé : troiserreurs, « Ne fais JAMAIS ça au Japon » (69 %), aussi notre meilleur TikTok du mois (423 vues). Ensuite chaussons (61 %), argent (58 %), nengajo (58 %), poubelles (55 %), omiyage (55 %) :
+  une ERREUR que le spectateur pourrait faire lui-même. Le moins bien : les devinettes de prix (27 à 34 %).
+- Donc : partir le plus souvent possible d'une erreur ou d'un interdit vécu par « toi », et rester près de 62 s plutôt que 80.
+- Petit échantillon (1 000 vues par vidéo) : des pistes à vérifier, pas des preuves.
+
 ## Fabriquer une vidéo (30 à 40 min de calcul, presque tout pour la voix)
 Depuis studio/ (venv OmniVoice : /home/claude/omni, voir ../README.md, VOIX OMNIVOICE ; playwright déjà installé) :
 ```
@@ -37,7 +45,7 @@ En tête : sources en commentaire ; `MUSIQUE` (suspense, action, upbeat, school�
   Tailles : 1.4 en pied, 2.1 buste, 2.7 gros plan, 4.6 très gros plan (y = 3010). Tête à environ y - 418 x s.
   Looks : yuki (héroïne), yukiN, yukiJ, fille, queue, garcon, hero, prof, directeur, juge, maman, salary, papi, mamie, police.
   Poses et humeurs : tables POSE et MOOD de engine.js. Changer d'humeur DANS le plan, sur le mot important.
-- `objets` : dict(k = nom dans PROP ou SVG écrit à la main, x, y, s, rot, at, to, spin). `textes` : dict(t, y, size, c, box, w, at), 102 px au plus pour 13 lettres.
+- `objets` : dict(k = nom dans PROP ou SVG écrit à la main, x, y, s, rot, at, to, spin, fixe=True pour un meuble : sans ça, l'objet « apparaît » au début du plan). `textes` : dict(t, y, size, c, box, w, at), 102 px au plus pour 13 lettres.
 - `emo` (!, ?, x, ok, coeur, coeurbrise, colere), `fx` (secousse, vitesse, flash, sombre, pluie, confettis), `cam` (z, x, y, snap), `sfx` [(nom, 0-1, volume)].
 - Sous-titres placés tout seuls loin des visages ; `capFixe` seulement si besoin.
 Ajouter à engine.js les décors, objets et looks qui manquent à l'histoire (même trait : contour épais #16121c, couleurs franches, ombre simple) et les lister ici.
